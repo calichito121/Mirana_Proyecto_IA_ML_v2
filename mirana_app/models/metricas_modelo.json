@@ -1,0 +1,2654 @@
+{
+  "fecha_entrenamiento": "2026-12-08T10:13:08",
+  "versiones": {
+    "python": "3.12.3",
+    "scikit_learn": "1.9.1",
+    "pandas": "3.0.6"
+  },
+  "datos": {
+    "origen": "SINTÉTICO (plantillas inventadas para este proyecto)",
+    "filas": 2717,
+    "clases": 14,
+    "duplicados_exactos": 0,
+    "nulos": 0,
+    "palabras_por_mensaje": {
+      "count": 2717.0,
+      "mean": 5.578579315421421,
+      "std": 2.0165436275531716,
+      "min": 1.0,
+      "25%": 4.0,
+      "50%": 5.0,
+      "75%": 7.0,
+      "max": 14.0
+    },
+    "terminos_frecuentes": {
+      "cancelar_cita": [
+        "cita",
+        "anular",
+        "reserva",
+        "control",
+        "cancelar",
+        "cancela"
+      ],
+      "consultar_horarios": [
+        "horarios",
+        "para",
+        "atención",
+        "hora",
+        "semana",
+        "libres"
+      ],
+      "consultar_mis_citas": [
+        "cita",
+        "tengo",
+        "citas",
+        "confirmada",
+        "hora",
+        "está"
+      ],
+      "consultar_pagos": [
+        "pago",
+        "cita",
+        "cuánto",
+        "pagos",
+        "pagado",
+        "quiero"
+      ],
+      "consultar_precios": [
+        "cuánto",
+        "consulta",
+        "aceptan",
+        "adelanto",
+        "pagar",
+        "pago"
+      ],
+      "consultar_servicios": [
+        "tienen",
+        "servicios",
+        "ofrecen",
+        "atenciones",
+        "control",
+        "hacen"
+      ],
+      "derivar_revision": [
+        "tomar",
+        "para",
+        "quiero",
+        "embarazo",
+        "tengo",
+        "puedo"
+      ],
+      "fuera_de_alcance": [
+        "cuál",
+        "quiero",
+        "cómo",
+        "reserva",
+        "para",
+        "perú"
+      ],
+      "pagar_cita": [
+        "pagar",
+        "cita",
+        "quiero",
+        "consulta",
+        "pago",
+        "adelanto"
+      ],
+      "pregunta_frecuente": [
+        "consultorio",
+        "puedo",
+        "cómo",
+        "dónde",
+        "consulta",
+        "carabayllo"
+      ],
+      "preparacion_consulta": [
+        "para",
+        "debo",
+        "consulta",
+        "control",
+        "cita",
+        "antes"
+      ],
+      "reprogramar_cita": [
+        "cita",
+        "quiero",
+        "para",
+        "cambiar",
+        "necesito",
+        "hora"
+      ],
+      "reservar_cita": [
+        "cita",
+        "para",
+        "quiero",
+        "control",
+        "necesito",
+        "consulta"
+      ],
+      "saludo_despedida": [
+        "gracias",
+        "hola",
+        "buenas",
+        "muchas",
+        "hasta",
+        "tardes"
+      ]
+    },
+    "entrenamiento": 2150,
+    "prueba": 567,
+    "prueba_desarrollo": 155,
+    "prueba_final": 111,
+    "clases_lista": [
+      "cancelar_cita",
+      "consultar_horarios",
+      "consultar_mis_citas",
+      "consultar_pagos",
+      "consultar_precios",
+      "consultar_servicios",
+      "derivar_revision",
+      "fuera_de_alcance",
+      "pagar_cita",
+      "pregunta_frecuente",
+      "preparacion_consulta",
+      "reprogramar_cita",
+      "reservar_cita",
+      "saludo_despedida"
+    ]
+  },
+  "comparacion_cv": {
+    "Naive Bayes multinomial": {
+      "cv_accuracy_media": 0.66968027086239,
+      "cv_accuracy_desv": 0.018545710909634635,
+      "cv_f1_macro_media": 0.6653956683480147,
+      "cv_f1_macro_desv": 0.021219872587698252
+    },
+    "Regresión logística": {
+      "cv_accuracy_media": 0.7213528438124397,
+      "cv_accuracy_desv": 0.029250944796896508,
+      "cv_f1_macro_media": 0.7201149860446848,
+      "cv_f1_macro_desv": 0.028656815952533252
+    },
+    "SVM lineal (calibrado)": {
+      "cv_accuracy_media": 0.7172488600724741,
+      "cv_accuracy_desv": 0.020497241998804695,
+      "cv_f1_macro_media": 0.71562437011553,
+      "cv_f1_macro_desv": 0.02288282856466389
+    },
+    "Random Forest": {
+      "cv_accuracy_media": 0.6166850854467258,
+      "cv_accuracy_desv": 0.05290578543034756,
+      "cv_f1_macro_media": 0.608830344407367,
+      "cv_f1_macro_desv": 0.06020602884653282
+    }
+  },
+  "modelo_elegido": "Regresión logística",
+  "mejores_hiperparametros": {
+    "clf__C": "100",
+    "features__caracteres__ngram_range": "(2, 4)"
+  },
+  "cv_f1_macro_modelo_final": 0.7267302950666161,
+  "particion_prueba": {
+    "accuracy": 0.7777777777777778,
+    "precision_macro": 0.7563029712811267,
+    "recall_macro": 0.7395439526267575,
+    "f1_macro": 0.7364609086410238,
+    "por_clase": {
+      "cancelar_cita": {
+        "precision": 0.8769230769230769,
+        "recall": 0.9193548387096774,
+        "f1-score": 0.8976377952755905,
+        "support": 62.0
+      },
+      "consultar_horarios": {
+        "precision": 0.7714285714285715,
+        "recall": 0.9,
+        "f1-score": 0.8307692307692308,
+        "support": 30.0
+      },
+      "consultar_mis_citas": {
+        "precision": 0.9230769230769231,
+        "recall": 0.8275862068965517,
+        "f1-score": 0.8727272727272727,
+        "support": 29.0
+      },
+      "consultar_pagos": {
+        "precision": 0.85,
+        "recall": 0.5862068965517241,
+        "f1-score": 0.6938775510204082,
+        "support": 29.0
+      },
+      "consultar_precios": {
+        "precision": 0.8679245283018868,
+        "recall": 0.696969696969697,
+        "f1-score": 0.773109243697479,
+        "support": 66.0
+      },
+      "consultar_servicios": {
+        "precision": 0.851063829787234,
+        "recall": 1.0,
+        "f1-score": 0.9195402298850575,
+        "support": 40.0
+      },
+      "derivar_revision": {
+        "precision": 1.0,
+        "recall": 0.5384615384615384,
+        "f1-score": 0.7,
+        "support": 39.0
+      },
+      "fuera_de_alcance": {
+        "precision": 0.40625,
+        "recall": 0.41935483870967744,
+        "f1-score": 0.4126984126984127,
+        "support": 31.0
+      },
+      "pagar_cita": {
+        "precision": 0.3783783783783784,
+        "recall": 0.6363636363636364,
+        "f1-score": 0.4745762711864407,
+        "support": 22.0
+      },
+      "pregunta_frecuente": {
+        "precision": 0.5294117647058824,
+        "recall": 0.47368421052631576,
+        "f1-score": 0.5,
+        "support": 19.0
+      },
+      "preparacion_consulta": {
+        "precision": 0.4857142857142857,
+        "recall": 0.5483870967741935,
+        "f1-score": 0.5151515151515151,
+        "support": 31.0
+      },
+      "reprogramar_cita": {
+        "precision": 0.8169014084507042,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.8854961832061069,
+        "support": 60.0
+      },
+      "reservar_cita": {
+        "precision": 0.8787878787878788,
+        "recall": 0.8405797101449275,
+        "f1-score": 0.8592592592592593,
+        "support": 69.0
+      },
+      "saludo_despedida": {
+        "precision": 0.9523809523809523,
+        "recall": 1.0,
+        "f1-score": 0.975609756097561,
+        "support": 40.0
+      }
+    },
+    "matriz_confusion": [
+      [
+        57,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        27,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        24,
+        3,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        17,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        46,
+        1,
+        0,
+        0,
+        14,
+        2,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        40,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        21,
+        7,
+        0,
+        0,
+        6,
+        1,
+        0,
+        2
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        3,
+        2,
+        0,
+        13,
+        1,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        9,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        17,
+        8,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        58,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        4,
+        58,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        40
+      ]
+    ]
+  },
+  "prueba_independiente_modelo": {
+    "accuracy": 0.8903225806451613,
+    "precision_macro": 0.8907719264862123,
+    "recall_macro": 0.8977272727272727,
+    "f1_macro": 0.886714235346622,
+    "por_clase": {
+      "cancelar_cita": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 12.0
+      },
+      "consultar_horarios": {
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1-score": 0.9230769230769231,
+        "support": 12.0
+      },
+      "consultar_mis_citas": {
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.9565217391304348,
+        "support": 12.0
+      },
+      "consultar_pagos": {
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "f1-score": 0.9411764705882353,
+        "support": 8.0
+      },
+      "consultar_precios": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1-score": 0.8888888888888888,
+        "support": 8.0
+      },
+      "consultar_servicios": {
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1-score": 0.9230769230769231,
+        "support": 12.0
+      },
+      "derivar_revision": {
+        "precision": 0.7692307692307693,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.8,
+        "support": 12.0
+      },
+      "fuera_de_alcance": {
+        "precision": 0.8571428571428571,
+        "recall": 0.5,
+        "f1-score": 0.631578947368421,
+        "support": 12.0
+      },
+      "pagar_cita": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1-score": 0.8888888888888888,
+        "support": 8.0
+      },
+      "pregunta_frecuente": {
+        "precision": 1.0,
+        "recall": 0.8181818181818182,
+        "f1-score": 0.9,
+        "support": 11.0
+      },
+      "preparacion_consulta": {
+        "precision": 0.9230769230769231,
+        "recall": 1.0,
+        "f1-score": 0.96,
+        "support": 12.0
+      },
+      "reprogramar_cita": {
+        "precision": 0.9,
+        "recall": 0.75,
+        "f1-score": 0.8181818181818182,
+        "support": 12.0
+      },
+      "reservar_cita": {
+        "precision": 0.8181818181818182,
+        "recall": 0.75,
+        "f1-score": 0.782608695652174,
+        "support": 12.0
+      },
+      "saludo_despedida": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 12.0
+      }
+    },
+    "matriz_confusion": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        11,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        10,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        6,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        9,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        9,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12
+      ]
+    ]
+  },
+  "prueba_independiente_solo_reglas": {
+    "accuracy": 0.8451612903225807,
+    "precision_macro": 0.8885040080692256,
+    "recall_macro": 0.8352272727272726,
+    "f1_macro": 0.8510131483423409,
+    "por_clase": {
+      "cancelar_cita": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 12.0
+      },
+      "consultar_horarios": {
+        "precision": 0.8461538461538461,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.88,
+        "support": 12.0
+      },
+      "consultar_mis_citas": {
+        "precision": 0.8461538461538461,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.88,
+        "support": 12.0
+      },
+      "consultar_pagos": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1-score": 0.8571428571428571,
+        "support": 8.0
+      },
+      "consultar_precios": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1-score": 0.8571428571428571,
+        "support": 8.0
+      },
+      "consultar_servicios": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.9090909090909091,
+        "support": 12.0
+      },
+      "derivar_revision": {
+        "precision": 0.9166666666666666,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.9166666666666666,
+        "support": 12.0
+      },
+      "fuera_de_alcance": {
+        "precision": 0.43478260869565216,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.5714285714285714,
+        "support": 12.0
+      },
+      "pagar_cita": {
+        "precision": 0.8333333333333334,
+        "recall": 0.625,
+        "f1-score": 0.7142857142857143,
+        "support": 8.0
+      },
+      "pregunta_frecuente": {
+        "precision": 1.0,
+        "recall": 0.8181818181818182,
+        "f1-score": 0.9,
+        "support": 11.0
+      },
+      "preparacion_consulta": {
+        "precision": 0.8888888888888888,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7619047619047619,
+        "support": 12.0
+      },
+      "reprogramar_cita": {
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.9565217391304348,
+        "support": 12.0
+      },
+      "reservar_cita": {
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1-score": 0.75,
+        "support": 12.0
+      },
+      "saludo_despedida": {
+        "precision": 0.9230769230769231,
+        "recall": 1.0,
+        "f1-score": 0.96,
+        "support": 12.0
+      }
+    },
+    "matriz_confusion": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        5,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        9,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12
+      ]
+    ]
+  },
+  "prueba_independiente_asistente_reglas_mas_ml": {
+    "accuracy": 0.9161290322580645,
+    "precision_macro": 0.9265323961752533,
+    "recall_macro": 0.916125541125541,
+    "f1_macro": 0.9179792355102914,
+    "por_clase": {
+      "cancelar_cita": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 12.0
+      },
+      "consultar_horarios": {
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1-score": 0.9230769230769231,
+        "support": 12.0
+      },
+      "consultar_mis_citas": {
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1-score": 0.9230769230769231,
+        "support": 12.0
+      },
+      "consultar_pagos": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 8.0
+      },
+      "consultar_precios": {
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1-score": 0.9333333333333333,
+        "support": 8.0
+      },
+      "consultar_servicios": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.9090909090909091,
+        "support": 12.0
+      },
+      "derivar_revision": {
+        "precision": 0.9166666666666666,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.9166666666666666,
+        "support": 12.0
+      },
+      "fuera_de_alcance": {
+        "precision": 0.9,
+        "recall": 0.75,
+        "f1-score": 0.8181818181818182,
+        "support": 12.0
+      },
+      "pagar_cita": {
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1-score": 0.875,
+        "support": 8.0
+      },
+      "pregunta_frecuente": {
+        "precision": 1.0,
+        "recall": 0.9090909090909091,
+        "f1-score": 0.9523809523809523,
+        "support": 11.0
+      },
+      "preparacion_consulta": {
+        "precision": 0.9090909090909091,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.8695652173913043,
+        "support": 12.0
+      },
+      "reprogramar_cita": {
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.9565217391304348,
+        "support": 12.0
+      },
+      "reservar_cita": {
+        "precision": 0.7333333333333333,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.8148148148148148,
+        "support": 12.0
+      },
+      "saludo_despedida": {
+        "precision": 0.9230769230769231,
+        "recall": 1.0,
+        "f1-score": 0.96,
+        "support": 12.0
+      }
+    },
+    "matriz_confusion": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12
+      ]
+    ]
+  },
+  "errores_prueba_independiente": [
+    {
+      "texto": "Buenas tardes, ¿me pueden dar un turno con la obstetra?",
+      "real": "reservar_cita",
+      "modelo": "derivar_revision",
+      "asistente": "saludo_despedida"
+    },
+    {
+      "texto": "puedes anotarme para el lunes a las 10?",
+      "real": "reservar_cita",
+      "modelo": "reprogramar_cita",
+      "asistente": "reservar_cita"
+    },
+    {
+      "texto": "ayúdame a programar mi consulta de la semana que viene",
+      "real": "reservar_cita",
+      "modelo": "preparacion_consulta",
+      "asistente": "reservar_cita"
+    },
+    {
+      "texto": "necesito una nueva fecha para mi consulta ya reservada",
+      "real": "reprogramar_cita",
+      "modelo": "reservar_cita",
+      "asistente": "reprogramar_cita"
+    },
+    {
+      "texto": "por favor reagenda mi atención para la tarde",
+      "real": "reprogramar_cita",
+      "modelo": "consultar_horarios",
+      "asistente": "reprogramar_cita"
+    },
+    {
+      "texto": "mi cita choca con mi trabajo, ¿se puede correr para otro día?",
+      "real": "reprogramar_cita",
+      "modelo": "reprogramar_cita",
+      "asistente": "consultar_mis_citas"
+    },
+    {
+      "texto": "necesito adelantar mi consulta",
+      "real": "reprogramar_cita",
+      "modelo": "pagar_cita",
+      "asistente": "reprogramar_cita"
+    },
+    {
+      "texto": "¿atienden temas de planificación familiar?",
+      "real": "consultar_servicios",
+      "modelo": "consultar_servicios",
+      "asistente": "consultar_horarios"
+    },
+    {
+      "texto": "¿qué se puede reservar en esta página?",
+      "real": "consultar_servicios",
+      "modelo": "consultar_servicios",
+      "asistente": "reservar_cita"
+    },
+    {
+      "texto": "¿tengo que llevar algo especial el día de mi cita?",
+      "real": "preparacion_consulta",
+      "modelo": "preparacion_consulta",
+      "asistente": "consultar_mis_citas"
+    },
+    {
+      "texto": "¿necesito traer mis análisis anteriores?",
+      "real": "preparacion_consulta",
+      "modelo": "preparacion_consulta",
+      "asistente": "derivar_revision"
+    },
+    {
+      "texto": "¿mi cita sigue pendiente?",
+      "real": "consultar_mis_citas",
+      "modelo": "consultar_pagos",
+      "asistente": "consultar_mis_citas"
+    },
+    {
+      "texto": "¿atienden casos urgentes?",
+      "real": "pregunta_frecuente",
+      "modelo": "consultar_servicios",
+      "asistente": "consultar_horarios"
+    },
+    {
+      "texto": "¿cuánto demora una consulta normalmente?",
+      "real": "pregunta_frecuente",
+      "modelo": "consultar_precios",
+      "asistente": "pregunta_frecuente"
+    },
+    {
+      "texto": "mi examen salió alterado, ¿qué significa?",
+      "real": "derivar_revision",
+      "modelo": "consultar_servicios",
+      "asistente": "derivar_revision"
+    },
+    {
+      "texto": "recomiéndame un método anticonceptivo para mí",
+      "real": "derivar_revision",
+      "modelo": "fuera_de_alcance",
+      "asistente": "fuera_de_alcance"
+    },
+    {
+      "texto": "¿cómo se prepara el ceviche?",
+      "real": "fuera_de_alcance",
+      "modelo": "derivar_revision",
+      "asistente": "preparacion_consulta"
+    },
+    {
+      "texto": "ponme una canción",
+      "real": "fuera_de_alcance",
+      "modelo": "reservar_cita",
+      "asistente": "reservar_cita"
+    },
+    {
+      "texto": "¿cuánto cuesta un pasaje a Arequipa?",
+      "real": "fuera_de_alcance",
+      "modelo": "consultar_precios",
+      "asistente": "fuera_de_alcance"
+    },
+    {
+      "texto": "háblame de política",
+      "real": "fuera_de_alcance",
+      "modelo": "derivar_revision",
+      "asistente": "fuera_de_alcance"
+    },
+    {
+      "texto": "quiero comprar zapatillas",
+      "real": "fuera_de_alcance",
+      "modelo": "pagar_cita",
+      "asistente": "fuera_de_alcance"
+    },
+    {
+      "texto": "reserva una mesa en un restaurante",
+      "real": "fuera_de_alcance",
+      "modelo": "fuera_de_alcance",
+      "asistente": "reservar_cita"
+    },
+    {
+      "texto": "¿qué tiempo hará el fin de semana?",
+      "real": "fuera_de_alcance",
+      "modelo": "consultar_horarios",
+      "asistente": "fuera_de_alcance"
+    },
+    {
+      "texto": "pagar mi reserva del viernes",
+      "real": "pagar_cita",
+      "modelo": "pagar_cita",
+      "asistente": "reservar_cita"
+    },
+    {
+      "texto": "¿se puede pagar con yape?",
+      "real": "consultar_precios",
+      "modelo": "consultar_precios",
+      "asistente": "pagar_cita"
+    }
+  ],
+  "exactitud_por_umbral_desarrollo": {
+    "0.15": 0.8903225806451613,
+    "0.2": 0.8903225806451613,
+    "0.25": 0.8903225806451613,
+    "0.3": 0.8903225806451613,
+    "0.35": 0.8903225806451613,
+    "0.4": 0.9032258064516129,
+    "0.45": 0.9096774193548387,
+    "0.5": 0.9096774193548387,
+    "0.55": 0.9161290322580645,
+    "0.6": 0.9096774193548387
+  },
+  "prueba_final": {
+    "n": 111,
+    "modelo_ml": {
+      "accuracy": 0.9369369369369369,
+      "precision_macro": 0.9411848072562359,
+      "recall_macro": 0.9362244897959184,
+      "f1_macro": 0.936557315233786,
+      "por_clase": {
+        "cancelar_cita": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "consultar_horarios": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "consultar_mis_citas": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "consultar_pagos": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "consultar_precios": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "consultar_servicios": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "derivar_revision": {
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1-score": 0.9333333333333333,
+          "support": 8.0
+        },
+        "fuera_de_alcance": {
+          "precision": 0.7777777777777778,
+          "recall": 0.875,
+          "f1-score": 0.8235294117647058,
+          "support": 8.0
+        },
+        "pagar_cita": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "pregunta_frecuente": {
+          "precision": 1.0,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.9230769230769231,
+          "support": 7.0
+        },
+        "preparacion_consulta": {
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1-score": 0.875,
+          "support": 8.0
+        },
+        "reprogramar_cita": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "reservar_cita": {
+          "precision": 0.8571428571428571,
+          "recall": 0.75,
+          "f1-score": 0.8,
+          "support": 8.0
+        },
+        "saludo_despedida": {
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1-score": 0.9333333333333333,
+          "support": 8.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          6,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7
+        ]
+      ]
+    },
+    "solo_reglas": {
+      "accuracy": 0.9279279279279279,
+      "precision_macro": 0.9374149659863946,
+      "recall_macro": 0.9285714285714286,
+      "f1_macro": 0.9295718287314926,
+      "por_clase": {
+        "cancelar_cita": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "consultar_horarios": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "consultar_mis_citas": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "consultar_pagos": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1-score": 0.8571428571428571,
+          "support": 8.0
+        },
+        "consultar_precios": {
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1-score": 0.9333333333333333,
+          "support": 8.0
+        },
+        "consultar_servicios": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "derivar_revision": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "fuera_de_alcance": {
+          "precision": 0.6,
+          "recall": 0.75,
+          "f1-score": 0.6666666666666666,
+          "support": 8.0
+        },
+        "pagar_cita": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "pregunta_frecuente": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 7.0
+        },
+        "preparacion_consulta": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "reprogramar_cita": {
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1-score": 0.9333333333333333,
+          "support": 8.0
+        },
+        "reservar_cita": {
+          "precision": 0.8571428571428571,
+          "recall": 0.75,
+          "f1-score": 0.8,
+          "support": 8.0
+        },
+        "saludo_despedida": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "asistente_reglas_mas_ml": {
+      "accuracy": 0.954954954954955,
+      "precision_macro": 0.9570578231292517,
+      "recall_macro": 0.9553571428571429,
+      "f1_macro": 0.9546568627450981,
+      "por_clase": {
+        "cancelar_cita": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "consultar_horarios": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "consultar_mis_citas": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "consultar_pagos": {
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1-score": 0.9333333333333333,
+          "support": 8.0
+        },
+        "consultar_precios": {
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1-score": 0.9333333333333333,
+          "support": 8.0
+        },
+        "consultar_servicios": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "derivar_revision": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "fuera_de_alcance": {
+          "precision": 0.8571428571428571,
+          "recall": 0.75,
+          "f1-score": 0.8,
+          "support": 8.0
+        },
+        "pagar_cita": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "pregunta_frecuente": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 7.0
+        },
+        "preparacion_consulta": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 8.0
+        },
+        "reprogramar_cita": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "reservar_cita": {
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1-score": 0.875,
+          "support": 8.0
+        },
+        "saludo_despedida": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "errores": [
+      {
+        "texto": "¿Podría programar mi consulta con la obstetra para la próxima semana?",
+        "real": "reservar_cita",
+        "modelo": "reprogramar_cita",
+        "asistente": "consultar_mis_citas"
+      },
+      {
+        "texto": "deseo pedir un turno el jueves por la tarde",
+        "real": "reservar_cita",
+        "modelo": "fuera_de_alcance",
+        "asistente": "reservar_cita"
+      },
+      {
+        "texto": "¿cómo me preparo para el control prenatal?",
+        "real": "preparacion_consulta",
+        "modelo": "reservar_cita",
+        "asistente": "preparacion_consulta"
+      },
+      {
+        "texto": "¿la consulta dura mucho?",
+        "real": "pregunta_frecuente",
+        "modelo": "preparacion_consulta",
+        "asistente": "pregunta_frecuente"
+      },
+      {
+        "texto": "hasta mañana",
+        "real": "saludo_despedida",
+        "modelo": "consultar_horarios",
+        "asistente": "saludo_despedida"
+      },
+      {
+        "texto": "¿cuál es el tratamiento para las várices?",
+        "real": "derivar_revision",
+        "modelo": "fuera_de_alcance",
+        "asistente": "derivar_revision"
+      },
+      {
+        "texto": "¿qué canción está de moda?",
+        "real": "fuera_de_alcance",
+        "modelo": "consultar_servicios",
+        "asistente": "fuera_de_alcance"
+      },
+      {
+        "texto": "dime cómo preparar arroz con pollo",
+        "real": "fuera_de_alcance",
+        "modelo": "fuera_de_alcance",
+        "asistente": "preparacion_consulta"
+      },
+      {
+        "texto": "reserva un hotel en Cusco",
+        "real": "fuera_de_alcance",
+        "modelo": "fuera_de_alcance",
+        "asistente": "reservar_cita"
+      },
+      {
+        "texto": "¿cuál es mi saldo por pagar?",
+        "real": "consultar_pagos",
+        "modelo": "consultar_pagos",
+        "asistente": "pagar_cita"
+      },
+      {
+        "texto": "¿cuánto es lo mínimo que debo adelantar?",
+        "real": "consultar_precios",
+        "modelo": "consultar_precios",
+        "asistente": "fuera_de_alcance"
+      }
+    ]
+  },
+  "umbral_confianza": 0.55,
+  "segundos_entrenamiento": 50.5
+}

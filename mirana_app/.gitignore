@@ -1,0 +1,16 @@
+# Secretos y datos (NUNCA subir a GitHub)
+.streamlit/secrets.toml
+.env
+*.env
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+respaldo_mirana_*.db
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store

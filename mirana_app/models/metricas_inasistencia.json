@@ -1,0 +1,154 @@
+{
+  "fecha_entrenamiento": "2026-12-08T02:19:44",
+  "versiones": {
+    "python": "3.12.3",
+    "scikit_learn": "1.9.1",
+    "pandas": "3.0.6"
+  },
+  "datos": {
+    "origen": "SINTÉTICO (generado por ml/inasistencia.py; no son pacientes reales)",
+    "filas": 6000,
+    "tasa_inasistencia": 0.139,
+    "variables": [
+      "dias_anticipacion",
+      "hora",
+      "dia_semana",
+      "citas_previas",
+      "inasistencias_previas",
+      "cancelaciones_tardias_previas",
+      "es_primera_cita",
+      "canal_asistente",
+      "reprogramaciones"
+    ],
+    "variables_excluidas_a_proposito": [
+      "edad",
+      "servicio",
+      "embarazo o datos de salud",
+      "nombre",
+      "teléfono"
+    ]
+  },
+  "comparacion_cv": {
+    "Regresión logística": {
+      "cv_auc": 0.7027028535546584,
+      "cv_auc_desv": 0.021339930315836805,
+      "cv_ap": 0.34369507644752295,
+      "cv_brier": 0.10821388418702167
+    },
+    "Random Forest": {
+      "cv_auc": 0.6944372705345648,
+      "cv_auc_desv": 0.017927728588480633,
+      "cv_ap": 0.32648258212152204,
+      "cv_brier": 0.11012688066478978
+    },
+    "Gradient Boosting": {
+      "cv_auc": 0.7060046545498808,
+      "cv_auc_desv": 0.020161800361923696,
+      "cv_ap": 0.33905425747474865,
+      "cv_brier": 0.10822835825336415
+    }
+  },
+  "modelo_elegido": "Regresión logística",
+  "criterio": "regresión logística si su AUC (CV) está a ≤ 0.01 del mejor",
+  "prueba": {
+    "roc_auc": 0.6970893367468445,
+    "pr_auc": 0.2983089983495117,
+    "brier": 0.11066267719269285,
+    "brier_sin_modelo": 0.11943841975308643,
+    "tasa_base_prueba": 0.13866666666666666,
+    "n_prueba": 1500
+  },
+  "calibracion_deciles": [
+    {
+      "prob_media": 0.0498,
+      "tasa_real": 0.0533,
+      "n": 150
+    },
+    {
+      "prob_media": 0.0626,
+      "tasa_real": 0.0795,
+      "n": 151
+    },
+    {
+      "prob_media": 0.0718,
+      "tasa_real": 0.0537,
+      "n": 149
+    },
+    {
+      "prob_media": 0.082,
+      "tasa_real": 0.12,
+      "n": 150
+    },
+    {
+      "prob_media": 0.0944,
+      "tasa_real": 0.08,
+      "n": 150
+    },
+    {
+      "prob_media": 0.1106,
+      "tasa_real": 0.0933,
+      "n": 150
+    },
+    {
+      "prob_media": 0.1353,
+      "tasa_real": 0.1267,
+      "n": 150
+    },
+    {
+      "prob_media": 0.1673,
+      "tasa_real": 0.18,
+      "n": 150
+    },
+    {
+      "prob_media": 0.2211,
+      "tasa_real": 0.2333,
+      "n": 150
+    },
+    {
+      "prob_media": 0.4004,
+      "tasa_real": 0.3667,
+      "n": 150
+    }
+  ],
+  "politica_deposito": {
+    "por_nivel": {
+      "bajo": {
+        "citas": 1233,
+        "porcentaje_de_citas": 0.822,
+        "tasa_real_inasistencia": 0.09975669099756691
+      },
+      "medio": {
+        "citas": 214,
+        "porcentaje_de_citas": 0.14266666666666666,
+        "tasa_real_inasistencia": 0.2897196261682243
+      },
+      "alto": {
+        "citas": 53,
+        "porcentaje_de_citas": 0.035333333333333335,
+        "tasa_real_inasistencia": 0.4339622641509434
+      }
+    },
+    "inasistencias_capturadas_por_deposito_obligatorio": 0.40865384615384615,
+    "pacientes_que_asisten_y_recibieron_deposito_obligatorio": 0.14086687306501547,
+    "perdida_total_por_inasistencia_soles": 16560.0,
+    "retenido_con_deposito_dinamico_soles": 2385.0,
+    "retenido_con_adelanto_fijo_30_soles": 4968.0,
+    "nota": "Cifras sobre datos SINTÉTICOS y sin suponer que el adelanto cambie la conducta de la paciente (solo mide cuánto adelanto quedaría retenido en las inasistencias reales de la prueba)."
+  },
+  "coeficientes": {
+    "dias_anticipacion": 0.2719065238789338,
+    "hora": 0.07845743620182558,
+    "dia_semana": 0.07820506082215223,
+    "citas_previas": -0.16796593742886107,
+    "inasistencias_previas": 0.6897020021390603,
+    "cancelaciones_tardias_previas": 0.11303079758217555,
+    "es_primera_cita": 0.1273331305979406,
+    "canal_asistente": -0.014888976888508067,
+    "reprogramaciones": 0.18468093665467808
+  },
+  "umbrales": {
+    "medio": 0.2,
+    "alto": 0.4
+  },
+  "segundos_entrenamiento": 4.4
+}

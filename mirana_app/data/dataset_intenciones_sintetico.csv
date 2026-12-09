@@ -1,0 +1,2718 @@
+id,texto,intencion,plantilla_id,es_sintetico
+1,quiero cancelar mi suscripcón de música,fuera_de_alcance,303,True
+2,solicito cambio de hoario para mi cita,reprogramar_cita,58,True
+3,¿dónde quda el consultorio?,pregunta_frecuente,193,True
+4,cuánto es el adelanto,consultar_precios,378,True
+5,¿qué atencinoes tienen disponibles?,consultar_servicios,140,True
+6,¿hay que vnir en ayunas para ecografía?,preparacion_consulta,161,True
+7,"no puedo ir el 10/12, anula mi cita",cancelar_cita,75,True
+8,¿qué tipos de consulta puedo reservar?,consultar_servicios,126,True
+9,¿cuánto cobarn la consulta?,consultar_precios,401,True
+10,borra mi reserva de seguimiento del puerperio,cancelar_cita,80,True
+11,¿a que hora cierran el consultorio?,consultar_horarios,110,True
+12,¿ya confirmaon mi consulta?,consultar_mis_citas,188,True
+13,hola cómo estás,saludo_despedida,224,True
+14,"mi turno choca con mi trabajo, quiero cmbiarlo",reprogramar_cita,60,True
+15,procde con el pago de mi cita,pagar_cita,329,True
+16,¿cual es el costo de la consulta?,consultar_precios,387,True
+17,mis paos,consultar_pagos,344,True
+18,quiero compar un celular,fuera_de_alcance,288,True
+19,¿ya me confimaron la cita?,consultar_mis_citas,177,True
+20,cancélame el turno esta semana,cancelar_cita,79,True
+21,cuándo es mi próxima cita,consultar_mis_citas,168,True
+22,¿dónde qeuda el consultorio?,pregunta_frecuente,193,True
+23,esatdo de mi pago,consultar_pagos,359,True
+24,qué métodos de pago aceptan,consultar_precios,375,True
+25,quiero deajr un adelanto para asegurar mi cita,pagar_cita,319,True
+26,qiuero pagar todo ahora,pagar_cita,321,True
+27,¿cuánto he pagado hsata ahora?,consultar_pagos,360,True
+28,¿puedo paagr el saldo de mi cita?,pagar_cita,320,True
+29,quiero abonar el aelanto,pagar_cita,328,True
+30,deseo inscribirme en consulta ginecológica el viernes,reservar_cita,25,True
+31,¿cuál es la captal de Francia?,fuera_de_alcance,280,True
+32,"agradecido, saluods",saludo_despedida,249,True
+33,necesito otra hora para mi cita,reprogramar_cita,38,True
+34,¿el asistente pude diagnosticarme?,pregunta_frecuente,201,True
+35,envíame la bleta de mi pago,consultar_pagos,355,True
+36,me gustaría anular mi reserva,cancelar_cita,74,True
+37,¿es priavda mi información?,pregunta_frecuente,213,True
+38,reserva una mesa en un restaurante el sábado,fuera_de_alcance,302,True
+39,podría adelantar mi cita el martes?,reprogramar_cita,39,True
+40,"háblame con una persona, es un tema delicdao",derivar_revision,268,True
+41,quiero una cita con la obtsetra,reservar_cita,11,True
+42,¿puedo pgaar el saldo de mi cita?,pagar_cita,320,True
+43,¿cómo cambio la contrseña de mi correo?,fuera_de_alcance,293,True
+44,¿qué pasa con mi informaicón personal?,pregunta_frecuente,203,True
+45,"buenas, necesito una cita ponto",reservar_cita,18,True
+46,¿qué atencones tienen disponibles?,consultar_servicios,140,True
+47,"mi turno coca con mi trabajo, quiero cambiarlo",reprogramar_cita,60,True
+48,¿puedo usar este meidcamento en mi embarazo?,derivar_revision,266,True
+49,¿es privada mi informacion?,pregunta_frecuente,213,True
+50,mi turno choca con mi trabajo quiero cambiarlo,reprogramar_cita,60,True
+51,¿cómo me preparo para planificación familiar?,preparacion_consulta,142,True
+52,estdo de mi pago,consultar_pagos,359,True
+53,¿donde puedo ver las noticias?,fuera_de_alcance,297,True
+54,¿tendré hongos?,derivar_revision,275,True
+55,¿es una máquina qien responde?,pregunta_frecuente,215,True
+56,pocede con el pago de mi cita,pagar_cita,329,True
+57,deseo programar mi consulta ginecologica,reservar_cita,10,True
+58,djar el adelanto con mi tarjeta,pagar_cita,343,True
+59,¿qué tipos de atenicón tienen?,consultar_servicios,117,True
+60,¿qué méotdos de pago aceptan?,consultar_precios,375,True
+61,nos vemos lego,saludo_despedida,243,True
+62,¿tienen precio especial para control postparto?,consultar_precios,396,True
+63,¿qué atenciones tienen disponibles?,consultar_servicios,140,True
+64,etado de mi pago,consultar_pagos,359,True
+65,mis comrobantes,consultar_pagos,362,True
+66,salduos,saludo_despedida,234,True
+67,¿dónde está ubciado el consultorio?,pregunta_frecuente,211,True
+68,¿dónde está ubcado el consultorio?,pregunta_frecuente,211,True
+69,quiero un turno el martes,reservar_cita,23,True
+70,"no voy a poder asistir el 15 de diciembre, cancélala",cancelar_cita,65,True
+71,qué hora es en Tokio,fuera_de_alcance,294,True
+72,¿cuántas ctias tengo?,consultar_mis_citas,182,True
+73,¿que servicios ofrecen?,consultar_servicios,116,True
+74,quero dar de baja mi cita,cancelar_cita,67,True
+75,¿ya me cofnirmaron la cita?,consultar_mis_citas,177,True
+76,¿qué ctias tengo pendientes?,consultar_mis_citas,174,True
+77,¿cuál es mi próima atención?,consultar_mis_citas,180,True
+78,debo llevar mis exámenes anteriores,preparacion_consulta,147,True
+79,¿está confirmada mi rserva de pasado mañana?,consultar_mis_citas,184,True
+80,necesito algo especial para planificación familiar,preparacion_consulta,151,True
+81,¿que atenciones brindan a las gestantes?,consultar_servicios,129,True
+82,¿qué ofrecen para ecografía?,consultar_servicios,139,True
+83,¿tengo una infeccion? me arde al orinar,derivar_revision,253,True
+84,necesito realizar el pago de mi ecografía,pagar_cita,332,True
+85,por favor elimna mi cita,cancelar_cita,66,True
+86,ctaálogo de servicios,consultar_servicios,136,True
+87,quiero cancear mi cita,cancelar_cita,61,True
+88,ver mi cita de seguimiento del puerperio,consultar_mis_citas,183,True
+89,puedo reservar consulta ginecológica para el viernes?,reservar_cita,5,True
+90,reisar mis citas,consultar_mis_citas,178,True
+91,¿hay espcaio el jueves?,consultar_horarios,103,True
+92,voy a yapear mi consuta,pagar_cita,323,True
+93,cómo intalo WhatsApp,fuera_de_alcance,301,True
+94,cambiar mi cita de ecografía obstétrica,reprogramar_cita,49,True
+95,pasos prevos a mi cita,preparacion_consulta,164,True
+96,pido una cita para mi contol,reservar_cita,31,True
+97,quiero dejar un adelanto para aesgurar mi cita,pagar_cita,319,True
+98,¿mi bebé está bien según la ecografía?,derivar_revision,278,True
+99,"necesito atenderme en mi control del embarazo hoy, quiero reservar",reservar_cita,12,True
+100,"hola, quiero pedir cita para el lunes a las 4 pm",reservar_cita,6,True
+101,necesito pagar el adelanto de mi cita de control prenatal,pagar_cita,315,True
+102,¿cuál es el horraio del consultorio?,consultar_horarios,94,True
+103,hsta luego,saludo_despedida,229,True
+104,quiero cancelar el saldo de mi conuslta,pagar_cita,335,True
+105,¿qué vtiaminas debo tomar?,derivar_revision,265,True
+106,explícame qué es la inflacóin,fuera_de_alcance,296,True
+107,¿hay un numero de contacto?,pregunta_frecuente,218,True
+108,¿cuánto me qudea por pagar?,consultar_pagos,371,True
+109,¿tengo hora asignada el jueves?,consultar_mis_citas,192,True
+110,mis comprobates,consultar_pagos,362,True
+111,¿está confirmada mi reserva de el lunes?,consultar_mis_citas,184,True
+112,necestio un cupo para mi control del embarazo pasado mañana,reservar_cita,27,True
+113,quiero correr mi turno para el sábado,reprogramar_cita,54,True
+114,¿ofrecen consulta ginecológica aquí?,consultar_servicios,122,True
+115,quiero abonar mi consulta,pagar_cita,341,True
+116,idicaciones antes de la consulta,preparacion_consulta,148,True
+117,ya no podré ir a mi cita el viernes,cancelar_cita,63,True
+118,quiero canclear el saldo de mi consulta,pagar_cita,335,True
+119,graias,saludo_despedida,225,True
+120,horario de atención por favor,consultar_horarios,101,True
+121,¿cuánto coran la consulta?,consultar_precios,401,True
+122,queiro dar de baja mi cita,cancelar_cita,67,True
+123,deseo inscribirme en ecografía obstétrica el jueves,reservar_cita,25,True
+124,djear el adelanto con mi tarjeta,pagar_cita,343,True
+125,anula mi consulta el viernes,cancelar_cita,82,True
+126,qiero saber los horarios de atención,consultar_horarios,91,True
+127,podría adelantar mi cita esta semana?,reprogramar_cita,39,True
+128,¿hay cupos para planificación familiar el 15 de diciembre?,consultar_horarios,106,True
+129,caneclar cita,cancelar_cita,72,True
+130,"mi cita el 15 de diciembre no me conviene, quiero otra",reprogramar_cita,53,True
+131,tienen tarifas,consultar_precios,379,True
+132,¿cuanto cuesta una consulta?,consultar_precios,372,True
+133,¿hay cupos para seguimiento del puerperio esta semana?,consultar_horarios,106,True
+134,me pueden separar una cita la próxima semana a las 10,reservar_cita,9,True
+135,qiero cancelar el saldo de mi consulta,pagar_cita,335,True
+136,¿tengo cita el sábado?,consultar_mis_citas,179,True
+137,ya no me qeda bien la fecha de mi cita,reprogramar_cita,57,True
+138,busco un espacio para consulta ginecológica pasado mañana,reservar_cita,8,True
+139,¿puedo llevar a mi preja a la consulta?,pregunta_frecuente,205,True
+140,¿en qué consiste el servicio de control prenatal?,consultar_servicios,128,True
+141,enséñmae mi próxima cita,consultar_mis_citas,189,True
+142,indicaciones antes de la consulta,preparacion_consulta,148,True
+143,¿llevo mi DNI para ecografía obstétrica?,preparacion_consulta,157,True
+144,hey hola,saludo_despedida,237,True
+145,reagéndame para esta semana,reprogramar_cita,55,True
+146,deseo cancelar la cita del el sabado,cancelar_cita,71,True
+147,¿ya se registró mi pago?,consultar_pagos,345,True
+148,apúntame para papanicolaou esta semana,reservar_cita,16,True
+149,voy a yapear mi consulta,pagar_cita,323,True
+150,¿hacen control prenatal?,consultar_servicios,118,True
+151,¿cuánto debo dejar de adelanto?,consultar_precios,385,True
+152,me gustaria pagar con mi tarjeta,pagar_cita,338,True
+153,muchas gracias hasta pronto,saludo_despedida,235,True
+154,"listo, graias",saludo_despedida,230,True
+155,¿en qué parte de Carabyllo están?,pregunta_frecuente,204,True
+156,ya no me quda bien la fecha de mi cita,reprogramar_cita,57,True
+157,¿cómo debo ir vsetida a mi control?,preparacion_consulta,150,True
+158,¿qué serviios ofrecen?,consultar_servicios,116,True
+159,¿puedo tomar paractamol estando embarazada?,derivar_revision,252,True
+160,¿tengo que llear mi carné de controles?,preparacion_consulta,152,True
+161,¿puedo paar el saldo de mi cita?,pagar_cita,320,True
+162,¿me llego el pago que hice?,consultar_pagos,356,True
+163,¿qué me recomiendan toamr para el mareo?,derivar_revision,272,True
+164,¿qué tipos de conulta puedo reservar?,consultar_servicios,126,True
+165,"listo, gracias",saludo_despedida,230,True
+166,¿ya confirmaorn mi consulta?,consultar_mis_citas,188,True
+167,¿esto que sinto es normal en el embarazo?,derivar_revision,271,True
+168,pauemos la cita con yape,pagar_cita,327,True
+169,ya no podré ir a mi cita esta semna,cancelar_cita,63,True
+170,¿cuál es el csto de la consulta?,consultar_precios,387,True
+171,quiero apartar hora el martes después de las 3,reservar_cita,30,True
+172,qué documentos necesito llevar,preparacion_consulta,145,True
+173,quiero pgaar mi cita,pagar_cita,314,True
+174,¿cómo debo ir vesitda a mi control?,preparacion_consulta,150,True
+175,¿mis datos están protegidos?,pregunta_frecuente,197,True
+176,muéstrame mis resevas,consultar_mis_citas,173,True
+177,me pueden separar una cita el jueves dspués de las 3,reservar_cita,9,True
+178,"no me sirve la hora de mi cita, quiero camibarla",reprogramar_cita,42,True
+179,revisar mis pagos pendientes,consultar_pagos,366,True
+180,céuntame un chiste,fuera_de_alcance,281,True
+181,¿me piden alúgn documento?,preparacion_consulta,162,True
+182,bueas tardes,saludo_despedida,222,True
+183,quiero correr mi turno para el jueves,reprogramar_cita,54,True
+184,¿qué necesito antes de mi seguimiento del puerperio?,preparacion_consulta,146,True
+185,¿cómo se llega a carabayllo?,pregunta_frecuente,217,True
+186,¿realizan consulta ginecológica?,consultar_servicios,135,True
+187,¿cuánto sale mi control del embarazo?,consultar_precios,381,True
+188,pagar mi cita con tarejta de débito,pagar_cita,325,True
+189,¿cómo conacto a la obstetra?,pregunta_frecuente,209,True
+190,solicito cabio de horario para mi cita,reprogramar_cita,58,True
+191,canclar cita,cancelar_cita,72,True
+192,¿con cunáta anticipación debo llegar?,preparacion_consulta,155,True
+193,borra mi reserva de papanicolaou,cancelar_cita,80,True
+194,revisar mis citas,consultar_mis_citas,178,True
+195,quisiera una cita de papanicolaou el viernes,reservar_cita,4,True
+196,¿tengo que lleavr mi carné de controles?,preparacion_consulta,152,True
+197,¿cuánto cesta una consulta?,consultar_precios,372,True
+198,¿mi cita de control potparto está confirmada?,consultar_mis_citas,171,True
+199,¿qué aetnciones ofrece el consultorio?,consultar_servicios,133,True
+200,¿qué sericios ofrecen?,consultar_servicios,116,True
+201,¿hay citas libres la proxima semana a las 9:30?,consultar_horarios,93,True
+202,¿cómo debo ir vesida a mi control?,preparacion_consulta,150,True
+203,ayúdame a escriir un correo para mi jefe,fuera_de_alcance,305,True
+204,me conseguirías hora para mi control del embarazo,reservar_cita,24,True
+205,¿atienden de noche?,consultar_horarios,115,True
+206,necesito una cita nueva el 15 de diciembre,reservar_cita,22,True
+207,¿que debo llevar a mi cita?,preparacion_consulta,143,True
+208,como instalo WhatsApp,fuera_de_alcance,301,True
+209,"hola, quiero pedir cita para esta semana en la mañana",reservar_cita,6,True
+210,"necesito atenderme en papanicolaou hoy, quiero reservar",reservar_cita,12,True
+211,¿es una máquina quen responde?,pregunta_frecuente,215,True
+212,muy ambale,saludo_despedida,245,True
+213,quiero canelar mi cita,cancelar_cita,61,True
+214,"no asitiré a mi papanicolaou, quítala",cancelar_cita,81,True
+215,¿a cunáto está el dólar?,fuera_de_alcance,286,True
+216,¿cuántos habitantes tinee Perú?,fuera_de_alcance,308,True
+217,¿también hacen cnsulta ginecológica?,consultar_servicios,130,True
+218,¿cómo lelgo al consultorio?,pregunta_frecuente,200,True
+219,quiero pasar mi cita de ecografía para el 10/12 a las 10,reprogramar_cita,37,True
+220,cuánto debo,consultar_pagos,354,True
+221,cuál es la capital de Francia,fuera_de_alcance,280,True
+222,¿puedo usar este medicmento en mi embarazo?,derivar_revision,266,True
+223,"no me srve la hora de mi cita, quiero cambiarla",reprogramar_cita,42,True
+224,quiero pedir una pizza,fuera_de_alcance,292,True
+225,¿qué clsae de consultas hay?,consultar_servicios,137,True
+226,¿que tipos de consulta puedo reservar?,consultar_servicios,126,True
+227,quiero programar una consulta el 10/12 temprano,reservar_cita,19,True
+228,¿dónde está uicado el consultorio?,pregunta_frecuente,211,True
+229,quiero hablar directamente con la obstetra,derivar_revision,256,True
+230,beunos días,saludo_despedida,221,True
+231,cuál es la política de reembolso,consultar_precios,383,True
+232,solicito una cita para ecografía obstétrica,reservar_cita,17,True
+233,¿ya confirmaron mi consulta?,consultar_mis_citas,188,True
+234,"hola, quero pedir cita para el 10/12 a las 4 pm",reservar_cita,6,True
+235,¿hay que venir en ayuans para mi control del embarazo?,preparacion_consulta,161,True
+236,hay un número de contacto,pregunta_frecuente,218,True
+237,¿está confirmada mi reserva de el viernes?,consultar_mis_citas,184,True
+238,ya no me queda bien la fcha de mi cita,reprogramar_cita,57,True
+239,qué debo llevar a mi cita,preparacion_consulta,143,True
+240,¿cuanto es el adelanto?,consultar_precios,378,True
+241,¿cuánto cuesatn las consultas?,consultar_precios,399,True
+242,¿ya confirmraon mi consulta?,consultar_mis_citas,188,True
+243,qué pasa con mi información personal,pregunta_frecuente,203,True
+244,¿cómo cotacto a la obstetra?,pregunta_frecuente,209,True
+245,¿es obligatorio pagar un adelanto?,consultar_precios,397,True
+246,ensñame a cocinar arroz,fuera_de_alcance,307,True
+247,resérvame papanicolaou,reservar_cita,29,True
+248,quiero paagr todo ahora,pagar_cita,321,True
+249,revisar mis paogs pendientes,consultar_pagos,366,True
+250,quiero pdir una pizza,fuera_de_alcance,292,True
+251,puedo mover mi cita al la próxima semana?,reprogramar_cita,35,True
+252,enséñame mi próxima cita,consultar_mis_citas,189,True
+253,"hola, ¿como estas?",saludo_despedida,224,True
+254,quiero un turno el lunes,reservar_cita,23,True
+255,quiero un turno el viernes,reservar_cita,23,True
+256,benas noches,saludo_despedida,223,True
+257,solicito la cancelacion de mi cita,cancelar_cita,83,True
+258,gracias buen día,saludo_despedida,236,True
+259,"me surgió un imprevisto, cacnela mi cita",cancelar_cita,69,True
+260,necesito reprogramar mi planificación familiar,reprogramar_cita,51,True
+261,me ayudas a saar una cita?,reservar_cita,20,True
+262,puedo pagar el saldo de mi cita,pagar_cita,320,True
+263,"no me sirve la hora de mi cita, quero cambiarla",reprogramar_cita,42,True
+264,¿qué documentos ncesito llevar?,preparacion_consulta,145,True
+265,muéstarme mis reservas,consultar_mis_citas,173,True
+266,¿cuánto sale planiicación familiar?,consultar_precios,381,True
+267,quiero correr mi turno para el viernes,reprogramar_cita,54,True
+268,quiero reprgramar mi cita,reprogramar_cita,33,True
+269,¿qué dois de hierro me corresponde?,derivar_revision,270,True
+270,me pueden cambiar la cita de el 10/12 a otro día?,reprogramar_cita,47,True
+271,¿qué esecialidades tienen?,consultar_servicios,121,True
+272,quiero saber si ya paué,consultar_pagos,368,True
+273,quiero rerogramar mi cita,reprogramar_cita,33,True
+274,¿hay turnos hoy?,consultar_horarios,112,True
+275,cuánto me queda por pagar,consultar_pagos,371,True
+276,¿trabajan el lunes?,consultar_horarios,108,True
+277,necesito una cita nueva el lunes,reservar_cita,22,True
+278,reprograma mi cita mañana en la mañana,reprogramar_cita,43,True
+279,tengo una moelstia y quiero saber qué es,derivar_revision,262,True
+280,¿qué necesito antes de mi control prenatal?,preparacion_consulta,146,True
+281,dame de baja mi resevra,cancelar_cita,85,True
+282,"buenas, necesito una cita pronto",reservar_cita,18,True
+283,"háblame con una persona, es un tema delicado",derivar_revision,268,True
+284,¿hay citas libres mañana a las 10?,consultar_horarios,93,True
+285,esnéñame sus servicios,consultar_servicios,138,True
+286,¿qué debo tener a la mano antes de planificación familiar?,preparacion_consulta,166,True
+287,qiuero modificar la hora de mi cita,reprogramar_cita,48,True
+288,¿es nromal lo que me salió en mis exámenes?,derivar_revision,263,True
+289,¿cuál es la cpital de Francia?,fuera_de_alcance,280,True
+290,dame una rceeta de lomo saltado,fuera_de_alcance,287,True
+291,¿me llgeó el pago que hice?,consultar_pagos,356,True
+292,quiero saebr qué atenciones hay,consultar_servicios,120,True
+293,necesito un cupo para planificación familiar el 15 de diciembre,reservar_cita,27,True
+294,"me duele al teer relaciones, ¿qué será?",derivar_revision,269,True
+295,tengo una infección me arde al orinar,derivar_revision,253,True
+296,¿esto que sieto es normal en el embarazo?,derivar_revision,271,True
+297,cambia mi cita de planificación familiar para esta semana,reprogramar_cita,41,True
+298,¿cuánto sale ecografía?,consultar_precios,381,True
+299,¿qué debo hacer anes de ir a mi cita?,preparacion_consulta,149,True
+300,¿abren hoy?,consultar_horarios,96,True
+301,¿qué especialiddes tienen?,consultar_servicios,121,True
+302,enséñame a cocinar arroz,fuera_de_alcance,307,True
+303,¿me pien algún documento?,preparacion_consulta,162,True
+304,la consulta demora mucho,pregunta_frecuente,212,True
+305,quiero cancelar mi turno de la próxima semana,cancelar_cita,86,True
+306,¿cuánto cuetsa mi control del embarazo?,consultar_precios,395,True
+307,quiero cambiar de fecha mi cita pasado mañana,reprogramar_cita,52,True
+308,¿realizan seguimiento del puerperio?,consultar_servicios,135,True
+309,horario de atnción por favor,consultar_horarios,101,True
+310,quiero pagar la reserva de el miércoles,pagar_cita,337,True
+311,cambiar mi cita de ecografía,reprogramar_cita,49,True
+312,anótame en papaniolaou,reservar_cita,26,True
+313,¿tengo que ir en ayunas para control prenatal?,preparacion_consulta,144,True
+314,necesito cancelar la reserva de el 10/12,cancelar_cita,77,True
+315,necseito otra hora para mi cita,reprogramar_cita,38,True
+316,me inscribo en planificación familiar,reservar_cita,32,True
+317,pagar con tajreta de crédito,pagar_cita,317,True
+318,¿es una máqina quien responde?,pregunta_frecuente,215,True
+319,precio de planificación familiar,consultar_precios,373,True
+320,¿cuanto cuestan las consultas?,consultar_precios,399,True
+321,¿devuelven el aedlanto si cancelo?,consultar_precios,382,True
+322,¿puedo tomar paracetamol estando embarazada?,derivar_revision,252,True
+323,necsito el recibo de mi adelanto,consultar_pagos,350,True
+324,ver mi cita de contorl prenatal,consultar_mis_citas,183,True
+325,quiero hablar directamente con la obsettra,derivar_revision,256,True
+326,¿qué méodos de pago aceptan?,consultar_precios,375,True
+327,me gutaría pagar con mi tarjeta,pagar_cita,338,True
+328,reagéndame para el lunes,reprogramar_cita,55,True
+329,tngo una molestia y quiero saber qué es,derivar_revision,262,True
+330,dejar el adelatno con mi tarjeta,pagar_cita,343,True
+331,preparación para papanicolaou,preparacion_consulta,159,True
+332,deseo pagar mi consulta el lunes,pagar_cita,318,True
+333,reserva seguimiento del puerperio el 15 de diciembre por la tarde,reservar_cita,14,True
+334,¿qué doiss de hierro me corresponde?,derivar_revision,270,True
+335,quiero dejar un adelanto para asgeurar mi cita,pagar_cita,319,True
+336,pgaar la cita que reservé,pagar_cita,342,True
+337,¿está pagada mi cita el jueves?,consultar_pagos,367,True
+338,necesito mover la hora de mi ecografía,reprogramar_cita,56,True
+339,¿quién ganó el partdo de ayer?,fuera_de_alcance,282,True
+340,resérvame control prenatal,reservar_cita,29,True
+341,quiero apartar hora esta semana temprano,reservar_cita,30,True
+342,¿qué mtodos de pago aceptan?,consultar_precios,375,True
+343,tengo que ir en ayunas para seguimiento del puerperio,preparacion_consulta,144,True
+344,quiero agendar mi control el sábado,reservar_cita,15,True
+345,agéndame una cita de papanicolaou,reservar_cita,7,True
+346,¿qué pasa con mi inormación personal?,pregunta_frecuente,203,True
+347,¿en qué consiste el servicio de mi control del embarazo?,consultar_servicios,128,True
+348,¿eres una perosna o un robot?,pregunta_frecuente,199,True
+349,"me sugió un imprevisto, cancela mi cita",cancelar_cita,69,True
+350,porcede con el pago de mi cita,pagar_cita,329,True
+351,no podré asistir a mi control la próxima semana,cancelar_cita,70,True
+352,¿cómo contato a la obstetra?,pregunta_frecuente,209,True
+353,enseñame sus servicios,consultar_servicios,138,True
+354,¿qué me recomiendan tomar para el mareo?,derivar_revision,272,True
+355,qiuero cancelar mi cita,cancelar_cita,61,True
+356,gracas,saludo_despedida,225,True
+357,¿cuál es la capiatl de Francia?,fuera_de_alcance,280,True
+358,¿confirmaron mi pago de control postparto?,consultar_pagos,351,True
+359,¿ya pague mi cita?,consultar_pagos,352,True
+360,eres una persona o un robot,pregunta_frecuente,199,True
+361,¿qué atenicones ofrece el consultorio?,consultar_servicios,133,True
+362,necesito un cupo para ecografía el miércoles,reservar_cita,27,True
+363,háblame con una persona es un tema delicado,derivar_revision,268,True
+364,¿hay alguna preparacion previa para papanicolaou?,preparacion_consulta,154,True
+365,mis paogs,consultar_pagos,344,True
+366,reserva una mesa en un restaurante el lunes,fuera_de_alcance,302,True
+367,quiero correr mi turno para mañana,reprogramar_cita,54,True
+368,¿es privada mi información?,pregunta_frecuente,213,True
+369,¿tengo algo pendiente en la agenda?,consultar_mis_citas,187,True
+370,¿tienen servicio de ecografía obstétrica?,consultar_servicios,125,True
+371,me gustaría concertar una consulta el miércoles,reservar_cita,28,True
+372,¿cuál es el horairo del consultorio?,consultar_horarios,94,True
+373,quiero saber el esatdo de mi reserva,consultar_mis_citas,181,True
+374,quiero saber el etado de mi reserva,consultar_mis_citas,181,True
+375,ayudame a escribir un correo para mi jefe,fuera_de_alcance,305,True
+376,indicaciones atnes de la consulta,preparacion_consulta,148,True
+377,¿a qué hora ceirran el consultorio?,consultar_horarios,110,True
+378,ayúdame a escribir un corero para mi jefe,fuera_de_alcance,305,True
+379,neceisto el recibo de mi adelanto,consultar_pagos,350,True
+380,cancela mi cita de seguimiento del puerperio,cancelar_cita,64,True
+381,necesito anular mi cita de el lunes,cancelar_cita,62,True
+382,quiero ver mis ctas,consultar_mis_citas,169,True
+383,¿puedo tomar paracetamol esatndo embarazada?,derivar_revision,252,True
+384,ya no necesito la cita de control postparto,cancelar_cita,73,True
+385,hsata luego,saludo_despedida,229,True
+386,quiero correr mi turno para el miércoles,reprogramar_cita,54,True
+387,¿es seguro tomar ifnusiones de hierbas en el embarazo?,derivar_revision,279,True
+388,¿qué atenciones bridnan a las gestantes?,consultar_servicios,129,True
+389,cuándo me toca ir al consultorio,consultar_mis_citas,185,True
+390,¿eres una persnoa o un robot?,pregunta_frecuente,199,True
+391,¿hay cupos para ecografía el martes?,consultar_horarios,106,True
+392,lista de preicos por favor,consultar_precios,389,True
+393,¿qué antibitico me sirve?,derivar_revision,261,True
+394,benas,saludo_despedida,220,True
+395,puedo mover mi cita al el sábado?,reprogramar_cita,35,True
+396,pasos preivos a mi cita,preparacion_consulta,164,True
+397,cita para papanicolaou por favor,reservar_cita,13,True
+398,¿qué documentos necsito llevar?,preparacion_consulta,145,True
+399,necesito cambiar mi cita para el viernes,reprogramar_cita,34,True
+400,cita para control postparto por favor,reservar_cita,13,True
+401,quiero reprogramar mi cita,reprogramar_cita,33,True
+402,¿tienen precio especial para consulta ginecológica?,consultar_precios,396,True
+403,pagar con tarjeta de créito,pagar_cita,317,True
+404,¿qué clmia hará hoy?,fuera_de_alcance,283,True
+405,voy a yapear mi cosulta,pagar_cita,323,True
+406,quiero dejar un adelanto para asegrar mi cita,pagar_cita,319,True
+407,quiero ver mis pagos,consultar_pagos,364,True
+408,¿cuándo es mi póxima cita?,consultar_mis_citas,168,True
+409,¿qué días aiende la obstetra?,consultar_horarios,88,True
+410,¿cuánto he pgaado hasta ahora?,consultar_pagos,360,True
+411,¿puedo pagar en efectivo?,consultar_precios,384,True
+412,enséñame a ccinar arroz,fuera_de_alcance,307,True
+413,fromas de pago,consultar_precios,386,True
+414,¿aceptan tarjta de débito o solo crédito?,consultar_precios,388,True
+415,¿cuál es su hoarrio de atención?,consultar_horarios,107,True
+416,aceptan pago con tarjeta,consultar_precios,392,True
+417,resreva un pasaje de bus,fuera_de_alcance,312,True
+418,¿tengo que llvar mis análisis?,preparacion_consulta,163,True
+419,¿necesito algo especial para ecografía obstétrica?,preparacion_consulta,151,True
+420,hola,saludo_despedida,219,True
+421,revisar mis ctas,consultar_mis_citas,178,True
+422,tegno una molestia y quiero saber qué es,derivar_revision,262,True
+423,quiero dejar un adealnto para asegurar mi cita,pagar_cita,319,True
+424,¿hay cupos para seguimiento del puerperio el viernes?,consultar_horarios,106,True
+425,¿cuánto llevo pagado de mi consulta ginecológica?,consultar_pagos,363,True
+426,es obligatorio pagar un adelanto,consultar_precios,397,True
+427,cunétame un chiste,fuera_de_alcance,281,True
+428,que llevo a la consulta,preparacion_consulta,156,True
+429,¿cómo cabio la contraseña de mi correo?,fuera_de_alcance,293,True
+430,"no puedo ir la próixma semana, anula mi cita",cancelar_cita,75,True
+431,necesito una receta de ácido fólico,derivar_revision,267,True
+432,quiero dar de baja mi cita,cancelar_cita,67,True
+433,¿cuántas pastillas anticoncepivas debo tomar?,derivar_revision,260,True
+434,¿hay turnos el martes?,consultar_horarios,112,True
+435,buenas nohces,saludo_despedida,223,True
+436,quisiera una cita de seguimiento del puerperio el viernes,reservar_cita,4,True
+437,¿cuánto cbran por papanicolaou?,consultar_precios,374,True
+438,pagar mi cita con tarjeta de debito,pagar_cita,325,True
+439,es una máquina quien responde,pregunta_frecuente,215,True
+440,¿en qué parte de carabayllo están?,pregunta_frecuente,204,True
+441,comprobante de pago por favor,consultar_pagos,370,True
+442,me pueden interpertar mis resultados de laboratorio,derivar_revision,259,True
+443,¿que me recomiendan tomar para el mareo?,derivar_revision,272,True
+444,me pueden separar una cita la próxima semana a las 4 pm,reservar_cita,9,True
+445,requisitos para mi cita de mi control del embarazo,preparacion_consulta,153,True
+446,quiero que me cambien la cita a la próxima semana,reprogramar_cita,59,True
+447,mi cita de planificación familiar está confirmada,consultar_mis_citas,171,True
+448,¿cuál es el cotso de la consulta?,consultar_precios,387,True
+449,¿atienden los sábados?,consultar_horarios,90,True
+450,¿cuándo atiede la obstetra?,consultar_horarios,114,True
+451,¿hay horarios disponibles el martes?,consultar_horarios,89,True
+452,qué medicamento puedo tomar para las náuseas,derivar_revision,250,True
+453,tengo una molstia y quiero saber qué es,derivar_revision,262,True
+454,indicaciones antes de la conslta,preparacion_consulta,148,True
+455,cancela mi cita de planificación familiar,cancelar_cita,64,True
+456,necesito pagar el adelanto de mi cita de consulta ginecológica,pagar_cita,315,True
+457,pido una cita para mi control,reservar_cita,31,True
+458,¿dónde está uibcado el consultorio?,pregunta_frecuente,211,True
+459,cuál es la mejor app para escuchar música,fuera_de_alcance,306,True
+460,reserva control postparto el miércoles a las 4 pm,reservar_cita,14,True
+461,no podré asistir a mi control el jueves,cancelar_cita,70,True
+462,¿cómo contacto a la obstetra?,pregunta_frecuente,209,True
+463,neceito que me recete algo para el dolor,derivar_revision,251,True
+464,quiro hacer una reserva de consulta ginecológica,reservar_cita,21,True
+465,"tengo un retraso, ¿estaré embarazada?",derivar_revision,255,True
+466,quiero postergar mi cita una semnaa,reprogramar_cita,40,True
+467,quiero reprogarmar mi cita,reprogramar_cita,33,True
+468,quién es el presidente del Perú,fuera_de_alcance,300,True
+469,quiero hacer el pago de mi reserva,pagar_cita,324,True
+470,¿el consultorio atiende urgencias?,pregunta_frecuente,206,True
+471,ya me confirmaron la cita,consultar_mis_citas,177,True
+472,reserva un pasaje de bus,fuera_de_alcance,312,True
+473,quiero consejos de iversión,fuera_de_alcance,309,True
+474,¿en qué consiste el servicio de consulta ginecológica?,consultar_servicios,128,True
+475,¿a qué hora cierran el consultorio?,consultar_horarios,110,True
+476,¿devuelven el adelatno si cancelo?,consultar_precios,382,True
+477,¿como me preparo para papanicolaou?,preparacion_consulta,142,True
+478,¿puedo pgaar ahora mi cita?,pagar_cita,340,True
+479,saldos,saludo_despedida,234,True
+480,¿qué hora es en tokio?,fuera_de_alcance,294,True
+481,¿atienden control prenatal?,consultar_servicios,119,True
+482,cuántos habitantes tiene Perú,fuera_de_alcance,308,True
+483,¿cuánto llevo pagado de mi control prenatal?,consultar_pagos,363,True
+484,¿a qué hora es mi cita el jueves?,consultar_mis_citas,176,True
+485,requisiots para mi cita de planificación familiar,preparacion_consulta,153,True
+486,ya no me qudea bien la fecha de mi cita,reprogramar_cita,57,True
+487,voy a ypaear mi consulta,pagar_cita,323,True
+488,atienden los sábados,consultar_horarios,90,True
+489,no puedo ir el martes anula mi cita,cancelar_cita,75,True
+490,deseo pagar mi consulta hoy,pagar_cita,318,True
+491,quiero cancelar mi cita,cancelar_cita,61,True
+492,etado de mi cita,consultar_mis_citas,172,True
+493,¿cuánto he pagado hatsa ahora?,consultar_pagos,360,True
+494,¿trabajan el miércoles?,consultar_horarios,108,True
+495,quiero hacer una reserva de ecografía,reservar_cita,21,True
+496,¿la consulta demora mucho?,pregunta_frecuente,212,True
+497,¿si cncelo me devuelven mi dinero?,consultar_precios,391,True
+498,benas tardes,saludo_despedida,222,True
+499,pagar con tarjeta de crdéito,pagar_cita,317,True
+500,graicas,saludo_despedida,225,True
+501,gracias por la informaión,saludo_despedida,240,True
+502,¿cómo cambio la conraseña de mi correo?,fuera_de_alcance,293,True
+503,quiero consultar un problema de slaud con la obstetra,derivar_revision,276,True
+504,"mi ecografía salió con un detalle, ¿es grave?",derivar_revision,254,True
+505,revisar mis pgaos pendientes,consultar_pagos,366,True
+506,cita para control penatal por favor,reservar_cita,13,True
+507,cambia mi cita de mi control del embarazo para hoy,reprogramar_cita,41,True
+508,cancela mi conrol prenatal pasado mañana,cancelar_cita,76,True
+509,recomiéndame una srie,fuera_de_alcance,311,True
+510,¿dónde pudo ver las noticias?,fuera_de_alcance,297,True
+511,no podré asistir a mi control el martes,cancelar_cita,70,True
+512,cancélame el turno el martes,cancelar_cita,79,True
+513,necesito cambiar mi cita para hoy,reprogramar_cita,34,True
+514,¿cuanto debo?,consultar_pagos,354,True
+515,¿tengo algo pendente en la agenda?,consultar_mis_citas,187,True
+516,¿está pagada mi cita la próxima semana?,consultar_pagos,367,True
+517,quiero saber los horarios de atención,consultar_horarios,91,True
+518,quiero un turno el jueves,reservar_cita,23,True
+519,"mi ecografia salio con un detalle, ¿es grave?",derivar_revision,254,True
+520,¿qué me recomiendan tmar para el mareo?,derivar_revision,272,True
+521,¿necesito algo especial para seguimiento del puerperio?,preparacion_consulta,151,True
+522,¿hay alguna preparación previa para mi control del embarazo?,preparacion_consulta,154,True
+523,ya no podré ir a mi cita el jueves,cancelar_cita,63,True
+524,cancélame el turno el 15 de diciembre,cancelar_cita,79,True
+525,pago completo de mi cita de mi control del embarazo,pagar_cita,322,True
+526,¿atienden consulta ginecológica?,consultar_servicios,119,True
+527,¿en qué hroarios puedo ir?,consultar_horarios,99,True
+528,¿puedo pagar el sldo de mi cita?,pagar_cita,320,True
+529,tengo una moletia y quiero saber qué es,derivar_revision,262,True
+530,puedes escribir un poema,fuera_de_alcance,290,True
+531,"no puedo ir el viernes, anula mi cita",cancelar_cita,75,True
+532,¿devuelven el adeanto si cancelo?,consultar_precios,382,True
+533,nceesito una receta de ácido fólico,derivar_revision,267,True
+534,¿que clima hara el sabado?,fuera_de_alcance,283,True
+535,me inscribo en papanicolaou,reservar_cita,32,True
+536,historial de mis pgaos,consultar_pagos,348,True
+537,¿qué tratamieto me recomiendas para el flujo?,derivar_revision,258,True
+538,quisiera reagendar mi cita,reprogramar_cita,46,True
+539,¿cual es mi proxima atencion?,consultar_mis_citas,180,True
+540,adiós,saludo_despedida,228,True
+541,¿cuándo es mi próxima cita?,consultar_mis_citas,168,True
+542,historial de mis pagos,consultar_pagos,348,True
+543,¿aceptan pago con tarjeta?,consultar_precios,392,True
+544,atienden emergencias,pregunta_frecuente,196,True
+545,quiero que me cambien la cita a el 10/12,reprogramar_cita,59,True
+546,¿cuántas ciats tengo?,consultar_mis_citas,182,True
+547,dime los días y hroas de atención,consultar_horarios,104,True
+548,a cuánto está el dólar,fuera_de_alcance,286,True
+549,¿es seguro toamr infusiones de hierbas en el embarazo?,derivar_revision,279,True
+550,¿tengo algo pnediente en la agenda?,consultar_mis_citas,187,True
+551,me gustaría pgaar con mi tarjeta,pagar_cita,338,True
+552,quiero consultar un problema de salud con la obstetra,derivar_revision,276,True
+553,¿puedo llvar a mi pareja a la consulta?,pregunta_frecuente,205,True
+554,¿devuelven el adealnto si cancelo?,consultar_precios,382,True
+555,¿cómo me preparo para mi control del embarazo?,preparacion_consulta,142,True
+556,ayúdame con mi taea de matemáticas,fuera_de_alcance,284,True
+557,me pueden cambiar la cita de hoy a otro día?,reprogramar_cita,47,True
+558,necesito un cupo para ecografía el sábado,reservar_cita,27,True
+559,dejar el adelanto con mi tarjta,pagar_cita,343,True
+560,quiero sbaer qué atenciones hay,consultar_servicios,120,True
+561,¿puedo usar este meicamento en mi embarazo?,derivar_revision,266,True
+562,¿mi cita de consulta ginecológica está confirmada?,consultar_mis_citas,171,True
+563,busco un espacio para papanicolaou el sabado,reservar_cita,8,True
+564,en qué consiste el servicio de mi control del embarazo,consultar_servicios,128,True
+565,¿qué clma hará el miércoles?,fuera_de_alcance,283,True
+566,¿se pede pagar con tarjeta?,consultar_precios,377,True
+567,quiero apartar hora pasado mañana al mediodía,reservar_cita,30,True
+568,¿qué clima hará hoy?,fuera_de_alcance,283,True
+569,pagar mi papanicolaou,pagar_cita,339,True
+570,puedo llevar a mi pareja a la consulta,pregunta_frecuente,205,True
+571,¿cuál es su horario de atención?,consultar_horarios,107,True
+572,¿qué horarios tienen el 10/12?,consultar_horarios,105,True
+573,¿qué citas tnego pendientes?,consultar_mis_citas,174,True
+574,cuéntame un chiste,fuera_de_alcance,281,True
+575,me pueden separar una cita el 10/12 por la tarde,reservar_cita,9,True
+576,¿cuál es mi sadlo pendiente?,consultar_pagos,349,True
+577,qué atenciones tienen disponibles,consultar_servicios,140,True
+578,¿qué atencoines brindan a las gestantes?,consultar_servicios,129,True
+579,saludos,saludo_despedida,234,True
+580,me gstaría pagar con mi tarjeta,pagar_cita,338,True
+581,¿qué atenciones ofrce el consultorio?,consultar_servicios,133,True
+582,queiro consejos de inversión,fuera_de_alcance,309,True
+583,atienden en la tarde,consultar_horarios,100,True
+584,dime los días y horas de atención,consultar_horarios,104,True
+585,¿atienden los sabados?,consultar_horarios,90,True
+586,quiero hbalar directamente con la obstetra,derivar_revision,256,True
+587,necesito un diagnóstico de lo que tengo,derivar_revision,257,True
+588,me gustría cambiar la fecha de mi cita,reprogramar_cita,36,True
+589,quiero canclar mi turno de el 15 de diciembre,cancelar_cita,86,True
+590,disponibilidad para mañana,consultar_horarios,97,True
+591,ya confirmaron mi consulta,consultar_mis_citas,188,True
+592,¿que remedio uso para el dolor de cabeza?,derivar_revision,274,True
+593,quiero cancelar mi turno de el martes,cancelar_cita,86,True
+594,"me dule al tener relaciones, ¿qué será?",derivar_revision,269,True
+595,tengo deuda con el consultorio,consultar_pagos,361,True
+596,soilcito cambio de horario para mi cita,reprogramar_cita,58,True
+597,quireo dar de baja mi cita,cancelar_cita,67,True
+598,deseo programar mi seguimiento del puerperio,reservar_cita,10,True
+599,pagar el resto de mi consulta,pagar_cita,331,True
+600,"me surgio un imprevisto, cancela mi cita",cancelar_cita,69,True
+601,quiero ver mis ciats,consultar_mis_citas,169,True
+602,quiero pgaar con Yape,pagar_cita,316,True
+603,¿tengo agluna cita programada?,consultar_mis_citas,170,True
+604,mi historial de citas,consultar_mis_citas,175,True
+605,¿cuántas pastillas anticonceptvias debo tomar?,derivar_revision,260,True
+606,¿aceptan Yape?,consultar_precios,376,True
+607,cancela mi cita de ecografía obstétrica,cancelar_cita,64,True
+608,grcias,saludo_despedida,225,True
+609,¿puedo pagar ahora mi cita?,pagar_cita,340,True
+610,¿trabajan pasado mañana?,consultar_horarios,108,True
+611,solicito cambio de hroario para mi cita,reprogramar_cita,58,True
+612,¿a qué hora es mi cita esta semana?,consultar_mis_citas,176,True
+613,"gracias, buen día",saludo_despedida,236,True
+614,necesito una cita nueva la próxima semana,reservar_cita,22,True
+615,busco un espacio para mi control del embarazo la próxima semana,reservar_cita,8,True
+616,borra mi reserva de control prenatal,cancelar_cita,80,True
+617,no podré asistir a mi control el miércoles,cancelar_cita,70,True
+618,agéndame una cita de ecografía obstétrica,reservar_cita,7,True
+619,¿puedo lelvar a mi pareja a la consulta?,pregunta_frecuente,205,True
+620,¿hay un núemro de contacto?,pregunta_frecuente,218,True
+621,¿tienen cupo mañana?,consultar_horarios,92,True
+622,agéndame una cita de ecografía,reservar_cita,7,True
+623,¿en qué consiste el servicio de control postparto?,consultar_servicios,128,True
+624,¿qué necesito antes de mi ecografía?,preparacion_consulta,146,True
+625,cómo contacto a la obstetra,pregunta_frecuente,209,True
+626,"mi ecografía slaió con un detalle, ¿es grave?",derivar_revision,254,True
+627,¿qué citas tengo pendientes?,consultar_mis_citas,174,True
+628,quisiera una cita de ecografía obstétrica el miércoles,reservar_cita,4,True
+629,¿hay cupos para seguimiento del puerpeio el martes?,consultar_horarios,106,True
+630,¿es seguro tomar infusiones de hierbas en el embarazo?,derivar_revision,279,True
+631,¿cuanto llevo pagado de mi consulta ginecologica?,consultar_pagos,363,True
+632,"hola, buenas tardes",saludo_despedida,238,True
+633,¿qué dosis de hiero me corresponde?,derivar_revision,270,True
+634,quiero modificar la hora de mi cita,reprogramar_cita,48,True
+635,¿cuánto tengo que pagar por conuslta ginecológica?,consultar_precios,390,True
+636,lisatr mis citas,consultar_mis_citas,190,True
+637,proede con el pago de mi cita,pagar_cita,329,True
+638,¿cuantos años tienes?,fuera_de_alcance,295,True
+639,que tal,saludo_despedida,232,True
+640,historial de mis paogs,consultar_pagos,348,True
+641,¿ofrecen cnotrol prenatal aquí?,consultar_servicios,122,True
+642,¿también hacen consulta ginecológica?,consultar_servicios,130,True
+643,pido una cita para mi contorl,reservar_cita,31,True
+644,me intersa saber qué servicios hay,consultar_servicios,131,True
+645,necesito cancelar la reserva de el martes,cancelar_cita,77,True
+646,¿es confidencial lo que consulto aquí?,pregunta_frecuente,207,True
+647,¿cuál es su horraio de atención?,consultar_horarios,107,True
+648,quiero abonar mi cosnulta,pagar_cita,341,True
+649,listar mis ciats,consultar_mis_citas,190,True
+650,quisiera reagednar mi cita,reprogramar_cita,46,True
+651,revisar mis paos pendientes,consultar_pagos,366,True
+652,"tego un retraso, ¿estaré embarazada?",derivar_revision,255,True
+653,¿cómo se trtaa la anemia?,derivar_revision,277,True
+654,¿a que hora abren?,consultar_horarios,102,True
+655,¿cuantas citas tengo?,consultar_mis_citas,182,True
+656,quireo abonar mi consulta,pagar_cita,341,True
+657,¿cómo me preparo para control prenatal?,preparacion_consulta,142,True
+658,¿tengo que llevar mi carné de controles?,preparacion_consulta,152,True
+659,quiero cancelar mi turno de el miércoles,cancelar_cita,86,True
+660,gracias por la informacón,saludo_despedida,240,True
+661,necesito un taxi al mediodía,fuera_de_alcance,299,True
+662,pagumos la cita con yape,pagar_cita,327,True
+663,¿hay espacio pasado mañana?,consultar_horarios,103,True
+664,qué llevo a la consulta,preparacion_consulta,156,True
+665,¿puedo pagar el slado de mi cita?,pagar_cita,320,True
+666,deseo cancelar la cita del el 15 de diciembre,cancelar_cita,71,True
+667,qué horas hay libres para mi control del embarazo,consultar_horarios,98,True
+668,quiero hablar directamente con la osbtetra,derivar_revision,256,True
+669,necesito pagar el aedlanto de mi cita de control postparto,pagar_cita,315,True
+670,¿cuando atiende la obstetra?,consultar_horarios,114,True
+671,¿mi pago de ayer se aprobo?,consultar_pagos,357,True
+672,execlente día,saludo_despedida,247,True
+673,¿qué clima hará el 10/12?,fuera_de_alcance,283,True
+674,¿está pagada mi cita pasado mañana?,consultar_pagos,367,True
+675,necesito pagar el adelanto de mi cita de control postparto,pagar_cita,315,True
+676,apuntame para ecografia obstetrica el jueves,reservar_cita,16,True
+677,¿tendre hongos?,derivar_revision,275,True
+678,¿hay cupos para ecografía hoy?,consultar_horarios,106,True
+679,"no asistire a mi consulta ginecologica, quitala",cancelar_cita,81,True
+680,"mi cita el martes no me conviene, quiero otra",reprogramar_cita,53,True
+681,¿qué haecn en el consultorio?,consultar_servicios,124,True
+682,¿hay espacio el jueves?,consultar_horarios,103,True
+683,¿en qué consiste el servicio de ecografía obstétrica?,consultar_servicios,128,True
+684,no voy a poder asistir el 10/12 cancélala,cancelar_cita,65,True
+685,¿esto que siento es nomal en el embarazo?,derivar_revision,271,True
+686,"mi cita es muy temprano, ¿la puedo mover en la mañana?",reprogramar_cita,45,True
+687,cómo instalo WhasApp,fuera_de_alcance,301,True
+688,podria adelantar mi cita el viernes?,reprogramar_cita,39,True
+689,necseito que me recete algo para el dolor,derivar_revision,251,True
+690,¿qué perstaciones brindan?,consultar_servicios,134,True
+691,¿qué me recomiendan tmoar para el mareo?,derivar_revision,272,True
+692,muésrame mis reservas,consultar_mis_citas,173,True
+693,me puden interpretar mis resultados de laboratorio,derivar_revision,259,True
+694,¿tengo hora asignada el sábado?,consultar_mis_citas,192,True
+695,me gustaría concertar una conslta el jueves,reservar_cita,28,True
+696,necestio una receta de ácido fólico,derivar_revision,267,True
+697,voy a pgaar ahora con yape,pagar_cita,334,True
+698,quiero que me cambien la cita a el 15 de diciembre,reprogramar_cita,59,True
+699,quiero pagrla ya,pagar_cita,326,True
+700,qiero una cita con la obstetra,reservar_cita,11,True
+701,quiro ver mis citas,consultar_mis_citas,169,True
+702,anula mi consulta mañana,cancelar_cita,82,True
+703,necesito cambiar mi cita para la próxima semana,reprogramar_cita,34,True
+704,mi ecografía salió con un detalle es grave,derivar_revision,254,True
+705,neesito otra hora para mi cita,reprogramar_cita,38,True
+706,¿cómo se llega a Carabayllo?,pregunta_frecuente,217,True
+707,¿cuánto me fata pagar de mi cita?,consultar_pagos,347,True
+708,reagéndame para mañana,reprogramar_cita,55,True
+709,necesito anular mi cita de el jueves,cancelar_cita,62,True
+710,queiro cancelar el saldo de mi consulta,pagar_cita,335,True
+711,reserva un vuleo a Cusco,fuera_de_alcance,298,True
+712,revisar el etsado de mi solicitud,consultar_mis_citas,186,True
+713,pagar el resto de mi cosulta,pagar_cita,331,True
+714,¿aceptan tarejta de débito o solo crédito?,consultar_precios,388,True
+715,quiero cancelar mi turno de el jueves,cancelar_cita,86,True
+716,¿qué anibiótico me sirve?,derivar_revision,261,True
+717,¿mi cita de planificacion familiar esta confirmada?,consultar_mis_citas,171,True
+718,"mi cita es muy temprano, ¿la puedo mover al mediodía?",reprogramar_cita,45,True
+719,reviar mis pagos pendientes,consultar_pagos,366,True
+720,¿qué tarjeats aceptan?,consultar_precios,400,True
+721,mis copmrobantes,consultar_pagos,362,True
+722,me gustaria cambiar la fecha de mi cita,reprogramar_cita,36,True
+723,requisitos para mi cita de cosnulta ginecológica,preparacion_consulta,153,True
+724,¿qué atenciones ofrece el consultorio?,consultar_servicios,133,True
+725,¿dónde queda el consultorio?,pregunta_frecuente,193,True
+726,¿que debo tener a la mano antes de papanicolaou?,preparacion_consulta,166,True
+727,me gustaría sacar una cita el lunes,reservar_cita,3,True
+728,"no asistiré a mi ecografía obstétrica, quítala",cancelar_cita,81,True
+729,dame de baja mi reserva,cancelar_cita,85,True
+730,quiero hablar dirctamente con la obstetra,derivar_revision,256,True
+731,prceios del consultorio,consultar_precios,398,True
+732,que me expliquen mis análsiis de orina,derivar_revision,273,True
+733,el asistente puede diagnosticarme,pregunta_frecuente,201,True
+734,¿a qué hora es mi cita hoy?,consultar_mis_citas,176,True
+735,¿devuelven el adelanto si cancelo?,consultar_precios,382,True
+736,¿ya paué mi cita?,consultar_pagos,352,True
+737,necesito pagar el adelanto de mi cita de planificación familiar,pagar_cita,315,True
+738,¿qué papeles llevo?,preparacion_consulta,167,True
+739,¿está confirmada mi reserva de el miércoles?,consultar_mis_citas,184,True
+740,qué antibiótico me sirve,derivar_revision,261,True
+741,qiuero saber los horarios de atención,consultar_horarios,91,True
+742,¿a qué hora cerran el consultorio?,consultar_horarios,110,True
+743,¿qué citas tngo pendientes?,consultar_mis_citas,174,True
+744,quiero aboanr el adelanto,pagar_cita,328,True
+745,nos vemos luego,saludo_despedida,243,True
+746,me gustaría concertar una consulta el sábado,reservar_cita,28,True
+747,cancélame el turno pasado mañana,cancelar_cita,79,True
+748,¿es obligatroio pagar un adelanto?,consultar_precios,397,True
+749,¿cuánto timpo demora la atención?,pregunta_frecuente,202,True
+750,quiero pstergar mi cita una semana,reprogramar_cita,40,True
+751,agéndame una cita de mi control del embarazo,reservar_cita,7,True
+752,¿qué dosis de hierro me corresponde?,derivar_revision,270,True
+753,¿hacen panificación familiar?,consultar_servicios,118,True
+754,¿cuánto me falta pgar de mi cita?,consultar_pagos,347,True
+755,muétrame mis reservas,consultar_mis_citas,173,True
+756,"mi cita es muy temprano, ¿la puedo mover por la tarde?",reprogramar_cita,45,True
+757,¿ya se rgistró mi pago?,consultar_pagos,345,True
+758,¿mis datos estan protegidos?,pregunta_frecuente,197,True
+759,¿qué ofrecen para ecografía obstétrica?,consultar_servicios,139,True
+760,dame de baja mi reseva,cancelar_cita,85,True
+761,¿cuál es mi sldo pendiente?,consultar_pagos,349,True
+762,buenas noches,saludo_despedida,223,True
+763,bueas,saludo_despedida,220,True
+764,¿qué debo preparar para mi consulta ginecológica el viernes?,preparacion_consulta,158,True
+765,¿cuál es su hrario de atención?,consultar_horarios,107,True
+766,me pueden interpretar mis resultados de laobratorio,derivar_revision,259,True
+767,¿me pden algún documento?,preparacion_consulta,162,True
+768,quiero consejos de invesrión,fuera_de_alcance,309,True
+769,deseo inscribirme en ecografía obstétrica mañana,reservar_cita,25,True
+770,quiero un turno pasado mañana,reservar_cita,23,True
+771,ayúdame con mi taera de matemáticas,fuera_de_alcance,284,True
+772,cómo debo ir vestida a mi control,preparacion_consulta,150,True
+773,"mi ecorgafía salió con un detalle, ¿es grave?",derivar_revision,254,True
+774,necesito pagar el adelanto de mi cita de consulta ginecologica,pagar_cita,315,True
+775,pagar mi cita con tarjtea de débito,pagar_cita,325,True
+776,¿hay horarios disponibles hoy?,consultar_horarios,89,True
+777,"me deule al tener relaciones, ¿qué será?",derivar_revision,269,True
+778,solicito una cita para control prenatal,reservar_cita,17,True
+779,"mi cita es muy temprano, ¿la puedo mover a las 10?",reprogramar_cita,45,True
+780,quiero pedir una pziza,fuera_de_alcance,292,True
+781,nos vemos leugo,saludo_despedida,243,True
+782,¿dónde está ubicado el consultorio?,pregunta_frecuente,211,True
+783,¿tengo que llear mis análisis?,preparacion_consulta,163,True
+784,qiero postergar mi cita una semana,reprogramar_cita,40,True
+785,"ya no iré el lunes, cancela por favor",cancelar_cita,84,True
+786,necesito rprogramar mi ecografía obstétrica,reprogramar_cita,51,True
+787,¿la consulta demroa mucho?,pregunta_frecuente,212,True
+788,¿cuanto me queda por pagar?,consultar_pagos,371,True
+789,precio de ecografía obstétrica,consultar_precios,373,True
+790,quiero un turno el 10/12,reservar_cita,23,True
+791,necesito mover la hora de mi planificación familiar,reprogramar_cita,56,True
+792,no voy a poder asistir el lunes cancélala,cancelar_cita,65,True
+793,me conseguirías hora para seguimiento del puerperio?,reservar_cita,24,True
+794,quiero abnoar mi consulta,pagar_cita,341,True
+795,necesito el recibo de mi aedlanto,consultar_pagos,350,True
+796,me conseguiías hora para consulta ginecológica?,reservar_cita,24,True
+797,¿hay turnos mañana?,consultar_horarios,112,True
+798,estdo de mi cita,consultar_mis_citas,172,True
+799,pago completo de mi cita de planificación familiar,pagar_cita,322,True
+800,¿cuántos años tienes?,fuera_de_alcance,295,True
+801,reserva un vuelo a cusco,fuera_de_alcance,298,True
+802,necesito una receta de ácido fóico,derivar_revision,267,True
+803,revisar el estado de mi solictud,consultar_mis_citas,186,True
+804,¿si es ugrente me pueden atender?,pregunta_frecuente,216,True
+805,¿que tipos de atencion tienen?,consultar_servicios,117,True
+806,cancela mi cita de mi control del embarazo,cancelar_cita,64,True
+807,¿realizan cntrol prenatal?,consultar_servicios,135,True
+808,¿debo llevar mis exmáenes anteriores?,preparacion_consulta,147,True
+809,¿tienen cupo el miércoles?,consultar_horarios,92,True
+810,esado de mi pago,consultar_pagos,359,True
+811,tengo un retraso estaré embarazada,derivar_revision,255,True
+812,a qué hora abren,consultar_horarios,102,True
+813,recomiéndame una pleícula,fuera_de_alcance,285,True
+814,¿qué trtamiento me recomiendas para el flujo?,derivar_revision,258,True
+815,¿también hacen papanicolaou?,consultar_servicios,130,True
+816,quiero agendar mi control el viernes,reservar_cita,15,True
+817,voy a yapear mi cnosulta,pagar_cita,323,True
+818,muchas graias por tu ayuda,saludo_despedida,226,True
+819,quiero pasar mi cita de seguimiento del puerperio para pasado maañna temprano,reprogramar_cita,37,True
+820,historial de mis pgos,consultar_pagos,348,True
+821,¿qué csoas atienden aquí?,consultar_servicios,141,True
+822,¿cuántos haitantes tiene Perú?,fuera_de_alcance,308,True
+823,prceio de seguimiento del puerperio,consultar_precios,373,True
+824,ofrecen ecografía obstétrica aquí,consultar_servicios,122,True
+825,enséñame sus serivcios,consultar_servicios,138,True
+826,¿cuánto he pagado hsta ahora?,consultar_pagos,360,True
+827,¿cual es tu color favorito?,fuera_de_alcance,291,True
+828,quiero modfiicar la hora de mi cita,reprogramar_cita,48,True
+829,¿mi bebé está bien seúgn la ecografía?,derivar_revision,278,True
+830,quiero dejar un adelanto para asegurar mi cita,pagar_cita,319,True
+831,ya no necesito la cita de seguimiento del puerperio,cancelar_cita,73,True
+832,¿es confidecnial lo que consulto aquí?,pregunta_frecuente,207,True
+833,¿cuál es la dirección?,pregunta_frecuente,194,True
+834,¿que cosas atienden aqui?,consultar_servicios,141,True
+835,¿aceptan tarjeta de debito o solo credito?,consultar_precios,388,True
+836,anótame en ecografía obstétrica,reservar_cita,26,True
+837,¿con cuáta anticipación debo llegar?,preparacion_consulta,155,True
+838,deseo pagar mi consulta el viernes,pagar_cita,318,True
+839,apúntame para mi control del embarazo el martes,reservar_cita,16,True
+840,quiero pasar mi cita de consulta ginecológica para el jueves en la mañana,reprogramar_cita,37,True
+841,cancela mi control postparto el martes,cancelar_cita,76,True
+842,precios del consultorio,consultar_precios,398,True
+843,¿es obligatorio paar un adelanto?,consultar_precios,397,True
+844,si cancelo me devuelven mi dinero,consultar_precios,391,True
+845,quiero pagar onine mi cita,pagar_cita,333,True
+846,me gustaría cambiar la fecha de mi cita,reprogramar_cita,36,True
+847,etsado de mi cita,consultar_mis_citas,172,True
+848,quiero reporgramar mi cita,reprogramar_cita,33,True
+849,me pueden cambiar la cita de el sábado a otro día?,reprogramar_cita,47,True
+850,puedo tomar paracetamol estando embarazada,derivar_revision,252,True
+851,revisar el estado de mi soliictud,consultar_mis_citas,186,True
+852,borra mi reserva de consulta ginecológica,cancelar_cita,80,True
+853,¿tengo que ir en ayunas para ecografía?,preparacion_consulta,144,True
+854,¿es normal lo que me salio en mis examenes?,derivar_revision,263,True
+855,soliito la cancelación de mi cita,cancelar_cita,83,True
+856,¿donde estan ubicados?,pregunta_frecuente,210,True
+857,"hálame con una persona, es un tema delicado",derivar_revision,268,True
+858,ver mis paos realizados,consultar_pagos,353,True
+859,quiero pasar mi cita de papanicolaou para el 10/12 en la mañana,reprogramar_cita,37,True
+860,¿necesito algo especial para control postparto?,preparacion_consulta,151,True
+861,¿qué debo tener a la mano antes de papanicolaou?,preparacion_consulta,166,True
+862,¿como se llega a Carabayllo?,pregunta_frecuente,217,True
+863,¿puedes escribir un poema?,fuera_de_alcance,290,True
+864,necesito mover la hora de mi consulta ginecológica,reprogramar_cita,56,True
+865,¿cuál es la mjeor app para escuchar música?,fuera_de_alcance,306,True
+866,¿dónde etsán ubicados?,pregunta_frecuente,210,True
+867,necesito un taxi por la tarde,fuera_de_alcance,299,True
+868,quiero hacer una reserva de ecografía obstétrica,reservar_cita,21,True
+869,me pueden separar una cita el miércoles a las 4 pm,reservar_cita,9,True
+870,recomiéndame una película,fuera_de_alcance,285,True
+871,¿hacen papanicolaou?,consultar_servicios,118,True
+872,ver mis pgaos realizados,consultar_pagos,353,True
+873,¿en qué patre de Carabayllo están?,pregunta_frecuente,204,True
+874,¿en que horarios puedo ir?,consultar_horarios,99,True
+875,rseerva un vuelo a Cusco,fuera_de_alcance,298,True
+876,¿si cnacelo me devuelven mi dinero?,consultar_precios,391,True
+877,quiero apartar hora psado mañana al mediodía,reservar_cita,30,True
+878,que me expliquen mis anláisis de orina,derivar_revision,273,True
+879,¿eres una persona o un robot?,pregunta_frecuente,199,True
+880,¿atienden emergencias?,pregunta_frecuente,196,True
+881,¿hay alguna preparación previa para seguimiento del puerperio?,preparacion_consulta,154,True
+882,pago completo de mi cita de control prenatal,pagar_cita,322,True
+883,buenos días,saludo_despedida,221,True
+884,enséame sus servicios,consultar_servicios,138,True
+885,¿qué ofrecen para control prenatal?,consultar_servicios,139,True
+886,¿qué servicios ofrecen?,consultar_servicios,116,True
+887,mi historial de ciats,consultar_mis_citas,175,True
+888,cambiar mi cita de mi conrtol del embarazo,reprogramar_cita,49,True
+889,necesito un diagnóstico de lo que tnego,derivar_revision,257,True
+890,reserva un veulo a Cusco,fuera_de_alcance,298,True
+891,cómo isntalo WhatsApp,fuera_de_alcance,301,True
+892,podria adelantar mi cita el 10/12?,reprogramar_cita,39,True
+893,cancélame el turno hoy,cancelar_cita,79,True
+894,necesito un diagnostico de lo que tengo,derivar_revision,257,True
+895,horario de aención por favor,consultar_horarios,101,True
+896,cita para planificación familiar por favor,reservar_cita,13,True
+897,¿qué debo haecr antes de ir a mi cita?,preparacion_consulta,149,True
+898,¿puedo ir acmpañada a mi cita?,pregunta_frecuente,198,True
+899,¿atienden control postparto?,consultar_servicios,119,True
+900,¿qué horas hay libres para ecografía obstétrica?,consultar_horarios,98,True
+901,¿tengo que llevar mi carne de controles?,preparacion_consulta,152,True
+902,necesito un diagónstico de lo que tengo,derivar_revision,257,True
+903,no podré asistir a mi control pasado mañana,cancelar_cita,70,True
+904,¿puedo pagar aora mi cita?,pagar_cita,340,True
+905,¿también hacen seguimiento del puerperio?,consultar_servicios,130,True
+906,¿el asitsente puede diagnosticarme?,pregunta_frecuente,201,True
+907,"ya no iré la próxima semana, cancela por favor",cancelar_cita,84,True
+908,¿cuál es mi sado pendiente?,consultar_pagos,349,True
+909,me conseguirías hora para mi control del embarazo?,reservar_cita,24,True
+910,"hola, bueas tardes",saludo_despedida,238,True
+911,¿cuanto me falta pagar de mi cita?,consultar_pagos,347,True
+912,beunas noches,saludo_despedida,223,True
+913,recomiéndame una serie,fuera_de_alcance,311,True
+914,saluods,saludo_despedida,234,True
+915,¿puedo paagr ahora mi cita?,pagar_cita,340,True
+916,quiero cancelar mi susripción de música,fuera_de_alcance,303,True
+917,¿cuánto cuesta ecografía obstétrica?,consultar_precios,395,True
+918,anular reserva de ecografía,cancelar_cita,68,True
+919,preparación para ecografía,preparacion_consulta,159,True
+920,¿cuál es la capital de Francia?,fuera_de_alcance,280,True
+921,qué remedio uso para el dolor de cabeza,derivar_revision,274,True
+922,gracias por la informacóin,saludo_despedida,240,True
+923,neceisto realizar el pago de mi mi control del embarazo,pagar_cita,332,True
+924,borra mi reserva de mi control del embarazo,cancelar_cita,80,True
+925,cómo llego al consultorio,pregunta_frecuente,200,True
+926,me gustaría anluar mi reserva,cancelar_cita,74,True
+927,me ayudas a sacar una cita,reservar_cita,20,True
+928,¿dónde pudeo ver las noticias?,fuera_de_alcance,297,True
+929,pasar mi control para el jueves,reprogramar_cita,50,True
+930,¿cuál es el csoto de la consulta?,consultar_precios,387,True
+931,¿qué horas hay libres para mi control del embarazo?,consultar_horarios,98,True
+932,¿a cuáto está el dólar?,fuera_de_alcance,286,True
+933,precio de ecografía,consultar_precios,373,True
+934,mis comprobntes,consultar_pagos,362,True
+935,quisiera una cita de mi control del embarazo el sabado,reservar_cita,4,True
+936,quiero hacer una reserva de consulta ginecológica,reservar_cita,21,True
+937,tengo una molestia y quero saber qué es,derivar_revision,262,True
+938,¿atienden mi control del embarazo?,consultar_servicios,119,True
+939,¿que citas tengo pendientes?,consultar_mis_citas,174,True
+940,reprograma mi cita hoy al mediodía,reprogramar_cita,43,True
+941,¿tienen servicio de ecografía?,consultar_servicios,125,True
+942,¿tengo que llevar mis análisis?,preparacion_consulta,163,True
+943,¿cuál es la políica de reembolso?,consultar_precios,383,True
+944,necesito un taxi en la mañana,fuera_de_alcance,299,True
+945,solicito cambio de horraio para mi cita,reprogramar_cita,58,True
+946,se paga con tarjeta,consultar_precios,394,True
+947,¿cuánto ceusta una consulta?,consultar_precios,372,True
+948,¿qué debo lelvar a mi cita?,preparacion_consulta,143,True
+949,información sobre sus srvicios,consultar_servicios,127,True
+950,dame de baja mi reerva,cancelar_cita,85,True
+951,¿se puede pagar con tarjeta?,consultar_precios,377,True
+952,¿es normal lo que me saió en mis exámenes?,derivar_revision,263,True
+953,cambia mi cita de control prenatal para hoy,reprogramar_cita,41,True
+954,quiseira reagendar mi cita,reprogramar_cita,46,True
+955,ya no necesito la cita de mi control del embarazo,cancelar_cita,73,True
+956,hasta luego,saludo_despedida,229,True
+957,¿cuánto cuseta la consulta?,consultar_precios,393,True
+958,¿qué debo tener a la mano antes de ecografía?,preparacion_consulta,166,True
+959,¿está confirmada mi reserva de el 10/12?,consultar_mis_citas,184,True
+960,ayúdame con mi tarea de matemáticas,fuera_de_alcance,284,True
+961,quiero potergar mi cita una semana,reprogramar_cita,40,True
+962,quiero psar mi cita de ecografía para el miércoles a las 10,reprogramar_cita,37,True
+963,¿tienen cupo el 15 de diciembre?,consultar_horarios,92,True
+964,quireo postergar mi cita una semana,reprogramar_cita,40,True
+965,solicito la cancelción de mi cita,cancelar_cita,83,True
+966,pagar mi cita con tajreta de débito,pagar_cita,325,True
+967,¿tienen servicio de control postparto?,consultar_servicios,125,True
+968,¿cual es la mejor app para escuchar musica?,fuera_de_alcance,306,True
+969,quiero pagar con Yape,pagar_cita,316,True
+970,dame una receta de lomo saltado,fuera_de_alcance,287,True
+971,mis comprobantes,consultar_pagos,362,True
+972,¿la cosulta demora mucho?,pregunta_frecuente,212,True
+973,¿cómo me preparo para consulta ginecológica?,preparacion_consulta,142,True
+974,¿cuál es tu coor favorito?,fuera_de_alcance,291,True
+975,pordía adelantar mi cita hoy?,reprogramar_cita,39,True
+976,quiero consejos de inversión,fuera_de_alcance,309,True
+977,¿tienen servicio de control prenatal?,consultar_servicios,125,True
+978,¿el consultorio aiende urgencias?,pregunta_frecuente,206,True
+979,¿cómo se llgea a Carabayllo?,pregunta_frecuente,217,True
+980,¿aceptan tarjeta de dbéito o solo crédito?,consultar_precios,388,True
+981,hamze el cobro con mi tarjeta,pagar_cita,330,True
+982,¿cuánto ceusta la consulta?,consultar_precios,393,True
+983,necesito agendar una cita para ecogrfía,reservar_cita,2,True
+984,quiero saber qué atencines hay,consultar_servicios,120,True
+985,comprobante de mi cita pasado mañana,consultar_pagos,358,True
+986,a qué hora cierran el consultorio,consultar_horarios,110,True
+987,¿puedo tomar paracetamol estadno embarazada?,derivar_revision,252,True
+988,anular reserva de seguimiento del puerperio,cancelar_cita,68,True
+989,¿puedo pagar el saldo de mi cita?,pagar_cita,320,True
+990,quiero correr mi turno para la próxima semana,reprogramar_cita,54,True
+991,¿con cuánta antciipación debo llegar?,preparacion_consulta,155,True
+992,cambia mi cita de seguimiento del puerperio para el sábado,reprogramar_cita,41,True
+993,resevra un pasaje de bus,fuera_de_alcance,312,True
+994,¿quién es el persidente del Perú?,fuera_de_alcance,300,True
+995,¿cómo debo ir vestida a mi control?,preparacion_consulta,150,True
+996,hasta lego,saludo_despedida,229,True
+997,requisitos para mi cita de ecografía obstétrica,preparacion_consulta,153,True
+998,¿hay que venir en ayunas para planificación familiar?,preparacion_consulta,161,True
+999,pasar mi control para el martes,reprogramar_cita,50,True
+1000,¿tengo cita el 10/12?,consultar_mis_citas,179,True
+1001,quiero canelar el saldo de mi consulta,pagar_cita,335,True
+1002,muy amable,saludo_despedida,245,True
+1003,¿cuánto corban la consulta?,consultar_precios,401,True
+1004,quiero haecr el pago de mi reserva,pagar_cita,324,True
+1005,¿hacen ecgrafía obstétrica?,consultar_servicios,118,True
+1006,¿tengo alugna cita programada?,consultar_mis_citas,170,True
+1007,¿qué servicois ofrecen?,consultar_servicios,116,True
+1008,necesito cambiar mi cita para esta semana,reprogramar_cita,34,True
+1009,¿ya se registro mi pago?,consultar_pagos,345,True
+1010,mis pagos,consultar_pagos,344,True
+1011,ya no necesito la cita de control prenatal,cancelar_cita,73,True
+1012,reagéndame para pasado mañnaa,reprogramar_cita,55,True
+1013,resérvame planificación familiar,reservar_cita,29,True
+1014,me pueden cambiar la cita de la proxima semana a otro dia?,reprogramar_cita,47,True
+1015,pagemos la cita con yape,pagar_cita,327,True
+1016,ya se registró mi pago,consultar_pagos,345,True
+1017,necesito agendar una cita para consulta ginecológica,reservar_cita,2,True
+1018,"hblame con una persona, es un tema delicado",derivar_revision,268,True
+1019,¿cuándo es mi próixma cita?,consultar_mis_citas,168,True
+1020,¿qué atenciones oferce el consultorio?,consultar_servicios,133,True
+1021,cambia mi cita de papanicolaou para el 15 de diciembre,reprogramar_cita,41,True
+1022,¿qué prsetaciones brindan?,consultar_servicios,134,True
+1023,paar con tarjeta de crédito,pagar_cita,317,True
+1024,quiero potsergar mi cita una semana,reprogramar_cita,40,True
+1025,necesito mover la hora de mi ecogrfía obstétrica,reprogramar_cita,56,True
+1026,¿la consulta dmeora mucho?,pregunta_frecuente,212,True
+1027,reserva papanicolaou el 10/12 después de las 3,reservar_cita,14,True
+1028,¿qué debo preparar para mi papanicolaou la próxima semana?,preparacion_consulta,158,True
+1029,me pueen interpretar mis resultados de laboratorio,derivar_revision,259,True
+1030,apuntame para planificacion familiar hoy,reservar_cita,16,True
+1031,¿que dosis de hierro me corresponde?,derivar_revision,270,True
+1032,puedo pagar en efectivo,consultar_precios,384,True
+1033,bueons días,saludo_despedida,221,True
+1034,¿con cuánto tiempo lelgo a la consulta?,preparacion_consulta,165,True
+1035,quiero agendar mi control esta semana,reservar_cita,15,True
+1036,cuál es tu color favorito,fuera_de_alcance,291,True
+1037,¿cuánto sale ecografía obstétrica?,consultar_precios,381,True
+1038,¿cómo se tarta la anemia?,derivar_revision,277,True
+1039,prceio de ecografía,consultar_precios,373,True
+1040,¿tienen precio especial para conuslta ginecológica?,consultar_precios,396,True
+1041,¿qué antbiótico me sirve?,derivar_revision,261,True
+1042,¿esto que siento es nrmal en el embarazo?,derivar_revision,271,True
+1043,¿hay horarios disponibles esta semana?,consultar_horarios,89,True
+1044,quiro saber si ya pagué,consultar_pagos,368,True
+1045,quiero anular mi cita de seguimiento del puerperio,cancelar_cita,78,True
+1046,¿ofrecen ecograífa obstétrica aquí?,consultar_servicios,122,True
+1047,¿tengo deda con el consultorio?,consultar_pagos,361,True
+1048,¿aceptan tarjeta de débito o solo crédito?,consultar_precios,388,True
+1049,¿cómo cambio la cnotraseña de mi correo?,fuera_de_alcance,293,True
+1050,¿cuántas pastillas anticnceptivas debo tomar?,derivar_revision,260,True
+1051,listar mis citas,consultar_mis_citas,190,True
+1052,¿trabajan la próxima semana?,consultar_horarios,108,True
+1053,prcede con el pago de mi cita,pagar_cita,329,True
+1054,¿puedo llevar a mi parja a la consulta?,pregunta_frecuente,205,True
+1055,reserva una mesa en un restaurante la próxima semana,fuera_de_alcance,302,True
+1056,¿ya paugé mi cita?,consultar_pagos,352,True
+1057,¿cuánto he pagado hasta ahora?,consultar_pagos,360,True
+1058,puedo mover mi cita al el jueves?,reprogramar_cita,35,True
+1059,deeso programar mi consulta ginecológica,reservar_cita,10,True
+1060,¿es cofnidencial lo que consulto aquí?,pregunta_frecuente,207,True
+1061,quiero cambiar de fecha mi cita el viernes,reprogramar_cita,52,True
+1062,necesito cancelar la reserva de el lunes,cancelar_cita,77,True
+1063,¿como se trata la anemia?,derivar_revision,277,True
+1064,"muhas gracias, hasta pronto",saludo_despedida,235,True
+1065,por fvaor elimina mi cita,cancelar_cita,66,True
+1066,te agrdaezco,saludo_despedida,242,True
+1067,¿puedes escriir un poema?,fuera_de_alcance,290,True
+1068,¿cuánto custan las consultas?,consultar_precios,399,True
+1069,qiuero ver mis pagos,consultar_pagos,364,True
+1070,¿que papeles llevo?,preparacion_consulta,167,True
+1071,tengo una molestia y quiero saber qué es,derivar_revision,262,True
+1072,necesito un cupo para papanicolaou la próxima semana,reservar_cita,27,True
+1073,¿qué horas hay libres para planificación familiar?,consultar_horarios,98,True
+1074,no podré asistir a mi control esta semana,cancelar_cita,70,True
+1075,¿cuándo es mi prxima cita?,consultar_mis_citas,168,True
+1076,quiero consulatr un problema de salud con la obstetra,derivar_revision,276,True
+1077,pasar mi control para la próxima semana,reprogramar_cita,50,True
+1078,¿eres una pesrona o un robot?,pregunta_frecuente,199,True
+1079,enviame la boleta de mi pago,consultar_pagos,355,True
+1080,paos previos a mi cita,preparacion_consulta,164,True
+1081,necesito reprogramar mi control prenatal,reprogramar_cita,51,True
+1082,anótame en ecografía,reservar_cita,26,True
+1083,¿qué documentos necesito llevar?,preparacion_consulta,145,True
+1084,quiero anular mi cita de mi control del embarazo,cancelar_cita,78,True
+1085,"me surgió un imprevisto, cancela mi cita",cancelar_cita,69,True
+1086,excelnete día,saludo_despedida,247,True
+1087,necesito mover la hora de mi papanicolaou,reprogramar_cita,56,True
+1088,¿qué debo haer antes de ir a mi cita?,preparacion_consulta,149,True
+1089,necesito un cupo para papanicolaou hoy,reservar_cita,27,True
+1090,"no voy a poder asistir el viernes, cancélala",cancelar_cita,65,True
+1091,¿cuánto tengo que pagar por ecografía obstétrica?,consultar_precios,390,True
+1092,cuál es su horario de atención,consultar_horarios,107,True
+1093,precio de seguimiento del puerperio,consultar_precios,373,True
+1094,¿qué pasa con mi infrmación personal?,pregunta_frecuente,203,True
+1095,requisitos para mi cita de seguimiento del puerperio,preparacion_consulta,153,True
+1096,quiero una cita con la obsttra,reservar_cita,11,True
+1097,pagar mi ecografía obstétrica,pagar_cita,339,True
+1098,quiero saber si ya pague,consultar_pagos,368,True
+1099,me gustaría sacar una cita el jueves,reservar_cita,3,True
+1100,queiro pagar mi cita,pagar_cita,314,True
+1101,¿ya me confirmaorn la cita?,consultar_mis_citas,177,True
+1102,chau,saludo_despedida,227,True
+1103,¿mi pago de ayer se aprobó?,consultar_pagos,357,True
+1104,¿qué prestacioens brindan?,consultar_servicios,134,True
+1105,¿qué especilidades tienen?,consultar_servicios,121,True
+1106,¿necesito algo especial para ecografia?,preparacion_consulta,151,True
+1107,quiero habar directamente con la obstetra,derivar_revision,256,True
+1108,reserva una mesa en un restaurante pasado maañna,fuera_de_alcance,302,True
+1109,¿ofrecen control postparto aquí?,consultar_servicios,122,True
+1110,quiero saber el estado de mi resrva,consultar_mis_citas,181,True
+1111,quiero aobnar el adelanto,pagar_cita,328,True
+1112,mi bebé está bien según la ecografía,derivar_revision,278,True
+1113,¿qué paples llevo?,preparacion_consulta,167,True
+1114,necesito el recibo de mi adealnto,consultar_pagos,350,True
+1115,"mi trno choca con mi trabajo, quiero cambiarlo",reprogramar_cita,60,True
+1116,buenas,saludo_despedida,220,True
+1117,deseo programar mi consulta ginecológica,reservar_cita,10,True
+1118,cuánto tengo que pagar por seguimiento del puerperio,consultar_precios,390,True
+1119,¿qué docmuentos necesito llevar?,preparacion_consulta,145,True
+1120,¿tienen servicio de cosulta ginecológica?,consultar_servicios,125,True
+1121,rvisar mis citas,consultar_mis_citas,178,True
+1122,dame una rceta de lomo saltado,fuera_de_alcance,287,True
+1123,comprobante de mi cita el jueves,consultar_pagos,358,True
+1124,pasar mi control para el miércloes,reprogramar_cita,50,True
+1125,¿cuanto sale mi control del embarazo?,consultar_precios,381,True
+1126,qué tal,saludo_despedida,232,True
+1127,abren el miércoles,consultar_horarios,96,True
+1128,reserva un pasjae de bus,fuera_de_alcance,312,True
+1129,quiero sbaer los horarios de atención,consultar_horarios,91,True
+1130,¿puedo pgar ahora mi cita?,pagar_cita,340,True
+1131,quiero postergar mi cita una semana,reprogramar_cita,40,True
+1132,necesito un cupo para control prenatal la próxima semana,reservar_cita,27,True
+1133,quiero saber los pecios,consultar_precios,380,True
+1134,preicos del consultorio,consultar_precios,398,True
+1135,¿qué citas tego pendientes?,consultar_mis_citas,174,True
+1136,¿ofrecen control prenatal aquí?,consultar_servicios,122,True
+1137,pagar adelatno,pagar_cita,336,True
+1138,quiero que la obstetra me llame por una duda de salud,derivar_revision,264,True
+1139,enséñme mi próxima cita,consultar_mis_citas,189,True
+1140,gracias por la informacion,saludo_despedida,240,True
+1141,deseo inscribirme en seguimiento del puerperio hoy,reservar_cita,25,True
+1142,rvisar mis pagos pendientes,consultar_pagos,366,True
+1143,cancela mi cita de papanicolaou,cancelar_cita,64,True
+1144,¿qué tipos de consulta peudo reservar?,consultar_servicios,126,True
+1145,me gutsaría cambiar la fecha de mi cita,reprogramar_cita,36,True
+1146,catláogo de servicios,consultar_servicios,136,True
+1147,"ok gracias, eso era todo",saludo_despedida,231,True
+1148,quiero que la obstetra me llme por una duda de salud,derivar_revision,264,True
+1149,"no puedo ir el lunes, anula mi cita",cancelar_cita,75,True
+1150,¿qué clase de consutlas hay?,consultar_servicios,137,True
+1151,necesito cancelar la reserva de el jueves,cancelar_cita,77,True
+1152,¿tengo cita el martes?,consultar_mis_citas,179,True
+1153,¿cuanto cobran la consulta?,consultar_precios,401,True
+1154,"ey, hola",saludo_despedida,244,True
+1155,¿hay horrios disponibles el jueves?,consultar_horarios,89,True
+1156,puedo ir acompañada a mi cita,pregunta_frecuente,198,True
+1157,¿hacen consluta ginecológica?,consultar_servicios,118,True
+1158,quiero que me cambien la cita a esta semana,reprogramar_cita,59,True
+1159,¿hay que venir en ayunas para papanicolaou?,preparacion_consulta,161,True
+1160,enséñame mi próxma cita,consultar_mis_citas,189,True
+1161,¿quién es el presidetne del Perú?,fuera_de_alcance,300,True
+1162,ver mis pagos realiados,consultar_pagos,353,True
+1163,¿mis daots están protegidos?,pregunta_frecuente,197,True
+1164,explícame qué es la inflacón,fuera_de_alcance,296,True
+1165,necestio otra hora para mi cita,reprogramar_cita,38,True
+1166,quiero anular mi cita de consulta ginecológica,cancelar_cita,78,True
+1167,¿hay un nmero de contacto?,pregunta_frecuente,218,True
+1168,¿donde esta ubicado el consultorio?,pregunta_frecuente,211,True
+1169,¿cuánto llevo pagado de mi planificación familiar?,consultar_pagos,363,True
+1170,¿que tarjetas aceptan?,consultar_precios,400,True
+1171,necesito mover la hora de mi control postparto,reprogramar_cita,56,True
+1172,deseo cancelar la cita del hoy,cancelar_cita,71,True
+1173,¿que documentos necesito llevar?,preparacion_consulta,145,True
+1174,¿si es urgente me peuden atender?,pregunta_frecuente,216,True
+1175,necesito realizar el pago de mi papanicolaou,pagar_cita,332,True
+1176,¿cuánto llevo pagado de mi conslta ginecológica?,consultar_pagos,363,True
+1177,solicito una cita para ecografía,reservar_cita,17,True
+1178,¿cuánto ceustan las consultas?,consultar_precios,399,True
+1179,dónde está ubicado el consultorio,pregunta_frecuente,211,True
+1180,¿a cuanto esta el dolar?,fuera_de_alcance,286,True
+1181,¿ya pagué mi cita?,consultar_pagos,352,True
+1182,quiero hacer el pago de mi reseva,pagar_cita,324,True
+1183,me gustraía anular mi reserva,cancelar_cita,74,True
+1184,feilz día,saludo_despedida,248,True
+1185,quiero ver mis citas,consultar_mis_citas,169,True
+1186,envíame la boleta de mi pago,consultar_pagos,355,True
+1187,"no puedo ir la próxima semana, anula mi cita",cancelar_cita,75,True
+1188,quisira reagendar mi cita,reprogramar_cita,46,True
+1189,"necesito atenderme en control prenatal el lunes, quiero reservar",reservar_cita,12,True
+1190,pagar mi planificación familiar,pagar_cita,339,True
+1191,¿qué debo taer a la consulta?,preparacion_consulta,160,True
+1192,¿el conslutorio atiende urgencias?,pregunta_frecuente,206,True
+1193,recomiédame una película,fuera_de_alcance,285,True
+1194,¿qué debo tener a la mano antes de seguimiento del puerperio?,preparacion_consulta,166,True
+1195,hay citas libres el sábado por la tarde,consultar_horarios,93,True
+1196,necesito realizar el pago de mi control prenatal,pagar_cita,332,True
+1197,quisiera reaegndar mi cita,reprogramar_cita,46,True
+1198,revisar mis ctias,consultar_mis_citas,178,True
+1199,¿cómo está el tráfico?,fuera_de_alcance,310,True
+1200,quiero consultar un problema de saud con la obstetra,derivar_revision,276,True
+1201,qué llveo a la consulta,preparacion_consulta,156,True
+1202,devuelven el adelanto si cancelo,consultar_precios,382,True
+1203,¿con cuánto tiempo llgo a la consulta?,preparacion_consulta,165,True
+1204,¿cuánto sale seguimiento del puerperio?,consultar_precios,381,True
+1205,¿se puede pgaar con tarjeta?,consultar_precios,377,True
+1206,hazme el cbro con mi tarjeta,pagar_cita,330,True
+1207,"mi turno choca con mi trabajo, quiro cambiarlo",reprogramar_cita,60,True
+1208,¿qué tpos de consulta puedo reservar?,consultar_servicios,126,True
+1209,¿con cuanto tiempo llego a la consulta?,preparacion_consulta,165,True
+1210,voy a yapaer mi consulta,pagar_cita,323,True
+1211,puedo reservar ecografía para el 15 de diciembre?,reservar_cita,5,True
+1212,¿realizan planificación familiar?,consultar_servicios,135,True
+1213,figura mi pago,consultar_pagos,369,True
+1214,catálogo de servicois,consultar_servicios,136,True
+1215,hola buen día,saludo_despedida,233,True
+1216,"hola, quiero pedir cita para esta semana por la tarde",reservar_cita,6,True
+1217,¿el consultoiro atiende urgencias?,pregunta_frecuente,206,True
+1218,necesito una cita nueva pasado mañana,reservar_cita,22,True
+1219,¿en qué horarios pudeo ir?,consultar_horarios,99,True
+1220,¿ya me confirmaron la cita?,consultar_mis_citas,177,True
+1221,ncesito un taxi a las 10,fuera_de_alcance,299,True
+1222,buenos dias,saludo_despedida,221,True
+1223,"ya no iré esta semana, cancela por favor",cancelar_cita,84,True
+1224,"hola, ¿cómo estás?",saludo_despedida,224,True
+1225,cancela mi consulta ginecológica el 10/12,cancelar_cita,76,True
+1226,¿cuál es la mejor app para escuchar música?,fuera_de_alcance,306,True
+1227,¿tengo algo penidente en la agenda?,consultar_mis_citas,187,True
+1228,lista de servicios por favor,consultar_servicios,123,True
+1229,¿mi bebé está bien seún la ecografía?,derivar_revision,278,True
+1230,¿hay cupos para papanicolaou la próxima semana?,consultar_horarios,106,True
+1231,quiero hacer una reserva de control prenatal,reservar_cita,21,True
+1232,¿que medicamento puedo tomar para las nauseas?,derivar_revision,250,True
+1233,ver mis pagos realizaos,consultar_pagos,353,True
+1234,enseñame a cocinar arroz,fuera_de_alcance,307,True
+1235,busco un espacio para mi control del embarazo mañana,reservar_cita,8,True
+1236,¿qué tipos de atencón tienen?,consultar_servicios,117,True
+1237,cuántos años tienes,fuera_de_alcance,295,True
+1238,cuál es el costo de la consulta,consultar_precios,387,True
+1239,¿tengo que ir en ayunas para seguimiento del puerperio?,preparacion_consulta,144,True
+1240,paar el resto de mi consulta,pagar_cita,331,True
+1241,muchas gracias por tu ayda,saludo_despedida,226,True
+1242,¿está confirmada mi reserva de mañana?,consultar_mis_citas,184,True
+1243,¿debo llear mis exámenes anteriores?,preparacion_consulta,147,True
+1244,agéndame una cita de control postparto,reservar_cita,7,True
+1245,"me duele al tener relaciones, ¿que sera?",derivar_revision,269,True
+1246,por faor elimina mi cita,cancelar_cita,66,True
+1247,horario de atenión por favor,consultar_horarios,101,True
+1248,garcias por la información,saludo_despedida,240,True
+1249,feliz día,saludo_despedida,248,True
+1250,"hola, benas tardes",saludo_despedida,238,True
+1251,quiero paagr con Yape,pagar_cita,316,True
+1252,¿cuánto cboran la consulta?,consultar_precios,401,True
+1253,paugemos la cita con yape,pagar_cita,327,True
+1254,dime los días y horas de atenión,consultar_horarios,104,True
+1255,¿cuánto cobran por control prenatal?,consultar_precios,374,True
+1256,¿qué pasa con mi información personal?,pregunta_frecuente,203,True
+1257,¿cuánto cuetan las consultas?,consultar_precios,399,True
+1258,¿que debo hacer antes de ir a mi cita?,preparacion_consulta,149,True
+1259,¿qué me recomiednan tomar para el mareo?,derivar_revision,272,True
+1260,¿mis datos etsán protegidos?,pregunta_frecuente,197,True
+1261,¿tengo algo pendinte en la agenda?,consultar_mis_citas,187,True
+1262,muchas gracais por tu ayuda,saludo_despedida,226,True
+1263,¿tengo hora asignada la próxima semana?,consultar_mis_citas,192,True
+1264,¿mis dtos están protegidos?,pregunta_frecuente,197,True
+1265,preparación para planificación familiar,preparacion_consulta,159,True
+1266,¿qué atencinoes ofrece el consultorio?,consultar_servicios,133,True
+1267,quiero paar mi cita,pagar_cita,314,True
+1268,quiero cambiar de fecha mi cita esta semana,reprogramar_cita,52,True
+1269,necesito cancelar la reserva de la próxima semana,cancelar_cita,77,True
+1270,¿también hacen control postparto?,consultar_servicios,130,True
+1271,¿cual es el horario del consultorio?,consultar_horarios,94,True
+1272,ya no me queda bien la fecha de mi cita,reprogramar_cita,57,True
+1273,ncesito otra hora para mi cita,reprogramar_cita,38,True
+1274,quiero programar una cosnulta el viernes por la tarde,reservar_cita,19,True
+1275,cuántas pastillas anticonceptivas debo tomar,derivar_revision,260,True
+1276,¿qué vitainas debo tomar?,derivar_revision,265,True
+1277,¿que debo traer a la consulta?,preparacion_consulta,160,True
+1278,quiero reservar una cita,reservar_cita,1,True
+1279,cancela mi ecografía obstétrica el sábado,cancelar_cita,76,True
+1280,¿cuál es el meojr equipo de fútbol?,fuera_de_alcance,304,True
+1281,"mi cita es muy temprano, ¿la puedo mvoer al mediodía?",reprogramar_cita,45,True
+1282,voy a paagr ahora con yape,pagar_cita,334,True
+1283,ifnormación sobre sus servicios,consultar_servicios,127,True
+1284,necesito cambiar mi cita para el miércoles,reprogramar_cita,34,True
+1285,pasar mi control para el 10/12,reprogramar_cita,50,True
+1286,si es urgente me pueden atender,pregunta_frecuente,216,True
+1287,puedo mover mi cita al el viernes?,reprogramar_cita,35,True
+1288,¿hay citas libres el jueves al mediodía?,consultar_horarios,93,True
+1289,cuéname un chiste,fuera_de_alcance,281,True
+1290,me inscribo en seguimiento del puerperio,reservar_cita,32,True
+1291,¿qué vitamias debo tomar?,derivar_revision,265,True
+1292,ya no podré ir a mi cita la próxima semana,cancelar_cita,63,True
+1293,¿dónde qudea el consultorio?,pregunta_frecuente,193,True
+1294,¿puedo ir acompañda a mi cita?,pregunta_frecuente,198,True
+1295,puedo entrar con mi pareja,pregunta_frecuente,214,True
+1296,litsar mis citas,consultar_mis_citas,190,True
+1297,gracias,saludo_despedida,225,True
+1298,quiero hcer el pago de mi reserva,pagar_cita,324,True
+1299,me inscribo en control postparto,reservar_cita,32,True
+1300,quiero crrer mi turno para mañana,reprogramar_cita,54,True
+1301,explícmae qué es la inflación,fuera_de_alcance,296,True
+1302,pasos previos a mi cita,preparacion_consulta,164,True
+1303,¿está pagada mi cita el miércoles?,consultar_pagos,367,True
+1304,qiuero postergar mi cita una semana,reprogramar_cita,40,True
+1305,litsa de servicios por favor,consultar_servicios,123,True
+1306,¿con cuátna anticipación debo llegar?,preparacion_consulta,155,True
+1307,lista de precios por fvor,consultar_precios,389,True
+1308,me gustaría sacar una cita mañana,reservar_cita,3,True
+1309,hata luego,saludo_despedida,229,True
+1310,disponibilidad para el mares,consultar_horarios,97,True
+1311,¿cuál es mi saldo pendiente?,consultar_pagos,349,True
+1312,¿realizan ecografia?,consultar_servicios,135,True
+1313,pagar adelanto,pagar_cita,336,True
+1314,quiero pagar todo ahra,pagar_cita,321,True
+1315,quiero modifcar la hora de mi cita,reprogramar_cita,48,True
+1316,bye,saludo_despedida,239,True
+1317,me conseguirías hora para consulta ginecológica?,reservar_cita,24,True
+1318,catálogo de sevicios,consultar_servicios,136,True
+1319,¿cuánto cobran por planificación familiar?,consultar_precios,374,True
+1320,psaos previos a mi cita,preparacion_consulta,164,True
+1321,¿en qué prte de Carabayllo están?,pregunta_frecuente,204,True
+1322,lsitar mis citas,consultar_mis_citas,190,True
+1323,¿hay alguna preparación previa para papanicolaou?,preparacion_consulta,154,True
+1324,me conseguirías hora para ecografía obstétrica?,reservar_cita,24,True
+1325,"no asistiré a mi mi cotrol del embarazo, quítala",cancelar_cita,81,True
+1326,quiero cancelar mi suscripción de música,fuera_de_alcance,303,True
+1327,¿hay que venir en ayunas para ecografía?,preparacion_consulta,161,True
+1328,¿tengo una infección? me arde al oirnar,derivar_revision,253,True
+1329,aúdame con mi tarea de matemáticas,fuera_de_alcance,284,True
+1330,"no asistiré a mi control prenatal, quítala",cancelar_cita,81,True
+1331,paar adelanto,pagar_cita,336,True
+1332,¿que clase de consultas hay?,consultar_servicios,137,True
+1333,¿qué atenciones brindan a las gestantes?,consultar_servicios,129,True
+1334,cambiar mi cita de planificación familiar,reprogramar_cita,49,True
+1335,precio de ecografia,consultar_precios,373,True
+1336,¿cuánto he pagdo hasta ahora?,consultar_pagos,360,True
+1337,quiero anular mi cita de control prenatal,cancelar_cita,78,True
+1338,disponibilidad para el 15 de diciembre,consultar_horarios,97,True
+1339,¿desde que hora atienden?,consultar_horarios,113,True
+1340,¿tienen cupo el 10/12?,consultar_horarios,92,True
+1341,dame una receta de lomo saltdao,fuera_de_alcance,287,True
+1342,buenas necesito una cita pronto,reservar_cita,18,True
+1343,solicito la cancelación de mi cita,cancelar_cita,83,True
+1344,necesito cambiar el día de mi contorl,reprogramar_cita,44,True
+1345,quiero pagar la reserva de el 10/12,pagar_cita,337,True
+1346,ayúdame a escribir un coreo para mi jefe,fuera_de_alcance,305,True
+1347,¿tengo que llevar mi crané de controles?,preparacion_consulta,152,True
+1348,¿cómo llego al consultorio?,pregunta_frecuente,200,True
+1349,comprobante de mi cita el lunes,consultar_pagos,358,True
+1350,¿hasta qué hora atienden?,consultar_horarios,95,True
+1351,¿qué debo llear a mi cita?,preparacion_consulta,143,True
+1352,pagar con tarjeta de crédito,pagar_cita,317,True
+1353,quiero saebr si ya pagué,consultar_pagos,368,True
+1354,¿cuál es tu cloor favorito?,fuera_de_alcance,291,True
+1355,¿esta pagada mi cita la proxima semana?,consultar_pagos,367,True
+1356,voy a pagar ahroa con yape,pagar_cita,334,True
+1357,requistios para mi cita de control postparto,preparacion_consulta,153,True
+1358,quiro cancelar mi cita,cancelar_cita,61,True
+1359,¿cuándo es mi próxmia cita?,consultar_mis_citas,168,True
+1360,listo gracias,saludo_despedida,230,True
+1361,¿es obligaotrio pagar un adelanto?,consultar_precios,397,True
+1362,cómo está el tráfico,fuera_de_alcance,310,True
+1363,¿tengo que llevar mi cané de controles?,preparacion_consulta,152,True
+1364,quiero sbaer si ya pagué,consultar_pagos,368,True
+1365,neesito cambiar el día de mi control,reprogramar_cita,44,True
+1366,¿tengo una infección? me arde al ornar,derivar_revision,253,True
+1367,buenas nohes,saludo_despedida,223,True
+1368,¿devuelven el adleanto si cancelo?,consultar_precios,382,True
+1369,¿la conuslta demora mucho?,pregunta_frecuente,212,True
+1370,¿está pagada mi cita el sábado?,consultar_pagos,367,True
+1371,quiero cancealr el saldo de mi consulta,pagar_cita,335,True
+1372,¿que dias trabajan?,consultar_horarios,111,True
+1373,¿debo llevar mis examenes anteriores?,preparacion_consulta,147,True
+1374,puedo mover mi cita al el 10/12?,reprogramar_cita,35,True
+1375,explicame que es la inflacion,fuera_de_alcance,296,True
+1376,¿atienden contorl prenatal?,consultar_servicios,119,True
+1377,cita para mi control del embarazo por favor,reservar_cita,13,True
+1378,"háblame con una persona, es un tema dlicado",derivar_revision,268,True
+1379,reserva ecografía obstétrica el martes al mediodía,reservar_cita,14,True
+1380,¿dónde puedo ver las noticias?,fuera_de_alcance,297,True
+1381,qué tarjetas aceptan,consultar_precios,400,True
+1382,¿cuál es la capital de francia?,fuera_de_alcance,280,True
+1383,"listo, garcias",saludo_despedida,230,True
+1384,en qué parte de Carabayllo están,pregunta_frecuente,204,True
+1385,hola buen dia,saludo_despedida,233,True
+1386,necesito un taxi después de las 3,fuera_de_alcance,299,True
+1387,quiero consjeos de inversión,fuera_de_alcance,309,True
+1388,buenas tadres,saludo_despedida,222,True
+1389,quiero pagar la reserva de mañana,pagar_cita,337,True
+1390,hasta qué hora atienden,consultar_horarios,95,True
+1391,deseo programar mi ecografía,reservar_cita,10,True
+1392,pagar mi mi control del embrazo,pagar_cita,339,True
+1393,fomas de pago,consultar_precios,386,True
+1394,ya no pdoré ir a mi cita el 15 de diciembre,cancelar_cita,63,True
+1395,¿cómo se dice hola en inglés?,fuera_de_alcance,289,True
+1396,necesito el recbo de mi adelanto,consultar_pagos,350,True
+1397,¿es obligatorio pgar un adelanto?,consultar_precios,397,True
+1398,¿hay que venir en ayunas para control prenatal?,preparacion_consulta,161,True
+1399,pagar mi cita con tarjeta de débito,pagar_cita,325,True
+1400,neceisto un diagnóstico de lo que tengo,derivar_revision,257,True
+1401,quiero comprar un celular,fuera_de_alcance,288,True
+1402,¿qué medicamento pudo tomar para las náuseas?,derivar_revision,250,True
+1403,"mi cita el miércoles no me conviene, quiero otra",reprogramar_cita,53,True
+1404,¿hay espacio el miércoles?,consultar_horarios,103,True
+1405,reserva un paaje de bus,fuera_de_alcance,312,True
+1406,céntame un chiste,fuera_de_alcance,281,True
+1407,¿cómo se lega a Carabayllo?,pregunta_frecuente,217,True
+1408,cita para seguimiento del puerperio por favor,reservar_cita,13,True
+1409,ver mi cita de papanicolaou,consultar_mis_citas,183,True
+1410,pagar con tareta de crédito,pagar_cita,317,True
+1411,¿en qué horarios pudo ir?,consultar_horarios,99,True
+1412,¿hasta que hora hay atencion?,consultar_horarios,109,True
+1413,¿figura mi pago?,consultar_pagos,369,True
+1414,buneas,saludo_despedida,220,True
+1415,paagr el resto de mi consulta,pagar_cita,331,True
+1416,¿qué medicamento puedo tomar para las náuseas?,derivar_revision,250,True
+1417,te agradezco,saludo_despedida,242,True
+1418,quiero programar una consulta esta semana a las 9:30,reservar_cita,19,True
+1419,¿es seguro tomar infusiones de hiebas en el embarazo?,derivar_revision,279,True
+1420,¿cual es mi saldo pendiente?,consultar_pagos,349,True
+1421,¿qué vitamnas debo tomar?,derivar_revision,265,True
+1422,¿qué medicamento peudo tomar para las náuseas?,derivar_revision,250,True
+1423,tienen cupo el jueves,consultar_horarios,92,True
+1424,¿hay turnos la próxima semana?,consultar_horarios,112,True
+1425,¿tengo hora asignada el miércoles?,consultar_mis_citas,192,True
+1426,lista de precios por favor,consultar_precios,389,True
+1427,necesito que me recete algo para el doolr,derivar_revision,251,True
+1428,reserva un vulo a Cusco,fuera_de_alcance,298,True
+1429,¿hay citas libes la próxima semana después de las 3?,consultar_horarios,93,True
+1430,¿confirmaron mi pago de papanicolaou?,consultar_pagos,351,True
+1431,informacion sobre sus servicios,consultar_servicios,127,True
+1432,¿eres una persna o un robot?,pregunta_frecuente,199,True
+1433,¿tienen servicio de conrtol prenatal?,consultar_servicios,125,True
+1434,"mi turno choca con mi trabajo, quiero cabiarlo",reprogramar_cita,60,True
+1435,¿es seguro tomar infusoines de hierbas en el embarazo?,derivar_revision,279,True
+1436,queiro pagar online mi cita,pagar_cita,333,True
+1437,cuánto cuesta la consulta,consultar_precios,393,True
+1438,necesito una cita neva el miércoles,reservar_cita,22,True
+1439,¿qué horas hay libres para papanicolaou?,consultar_horarios,98,True
+1440,¿qué remedio uso para el dloor de cabeza?,derivar_revision,274,True
+1441,¿cuál es mi próxmia atención?,consultar_mis_citas,180,True
+1442,quisiera una cita de ecografía obstétrica el viernes,reservar_cita,4,True
+1443,quero pedir una pizza,fuera_de_alcance,292,True
+1444,¿qué vitaminas debo tomar?,derivar_revision,265,True
+1445,te agadezco,saludo_despedida,242,True
+1446,enséñame sus servicios,consultar_servicios,138,True
+1447,¿hay que venir en ayunas para ecografía obstétrica?,preparacion_consulta,161,True
+1448,¿qué debo llvar a mi cita?,preparacion_consulta,143,True
+1449,cuétame un chiste,fuera_de_alcance,281,True
+1450,puedo usar este medicamento en mi embarazo,derivar_revision,266,True
+1451,qué día cae Navidad,fuera_de_alcance,313,True
+1452,listar mis ctias,consultar_mis_citas,190,True
+1453,"hola, quiero pedir cita para el sábado a las 9:30",reservar_cita,6,True
+1454,¿cuanto cuesta consulta ginecologica?,consultar_precios,395,True
+1455,¿quién ganó el pratido de ayer?,fuera_de_alcance,282,True
+1456,¿dónde peudo ver las noticias?,fuera_de_alcance,297,True
+1457,quiero pagar la reserva de el sábado,pagar_cita,337,True
+1458,comprobante de pago por faor,consultar_pagos,370,True
+1459,borra mi reserva de ecografía,cancelar_cita,80,True
+1460,¿con cunta anticipación debo llegar?,preparacion_consulta,155,True
+1461,quisiera una cita de consulta ginecológica el viernes,reservar_cita,4,True
+1462,solicito cambio de horrio para mi cita,reprogramar_cita,58,True
+1463,aidós,saludo_despedida,228,True
+1464,¿qué remeido uso para el dolor de cabeza?,derivar_revision,274,True
+1465,"no voy a poder asistir el 10/12, cancélala",cancelar_cita,65,True
+1466,muestrame mis reservas,consultar_mis_citas,173,True
+1467,tengo cita hoy,consultar_mis_citas,179,True
+1468,¿qué día cae Navidad?,fuera_de_alcance,313,True
+1469,¿qué día me toca?,consultar_mis_citas,191,True
+1470,¿cuál es mi próxima atención?,consultar_mis_citas,180,True
+1471,quiero apartar hora mañana temprano,reservar_cita,30,True
+1472,ya no necesito la cita de ecografía obstétrica,cancelar_cita,73,True
+1473,me surgió un imprevisto cancela mi cita,cancelar_cita,69,True
+1474,pagar la cita que reserve,pagar_cita,342,True
+1475,queiro ver mis citas,consultar_mis_citas,169,True
+1476,qué llvo a la consulta,preparacion_consulta,156,True
+1477,¿abren el jueves?,consultar_horarios,96,True
+1478,¿qué horas hay libres para seguimiento del puerperio?,consultar_horarios,98,True
+1479,¿confirmaron mi pago de control prenatal?,consultar_pagos,351,True
+1480,busco un espacio para consulta ginecológica el 15 de diciembre,reservar_cita,8,True
+1481,solicito la cacnelación de mi cita,cancelar_cita,83,True
+1482,me piden algún documento,preparacion_consulta,162,True
+1483,ayúdame con mi tarea de maetmáticas,fuera_de_alcance,284,True
+1484,quiero anular mi cita de control posparto,cancelar_cita,78,True
+1485,tengo cita el sábado,consultar_mis_citas,179,True
+1486,¿tengo hora asignada el viernes?,consultar_mis_citas,192,True
+1487,¿cuánto me falta pagar de mi cita?,consultar_pagos,347,True
+1488,qué atenciones brindan a las gestantes,consultar_servicios,129,True
+1489,¿cuánto cueta una consulta?,consultar_precios,372,True
+1490,estado de mi cita,consultar_mis_citas,172,True
+1491,tienen servicio de seguimiento del puerperio,consultar_servicios,125,True
+1492,¿a qué hora es mi cita pasado mañana?,consultar_mis_citas,176,True
+1493,deseo pagar mi consulta esta semana,pagar_cita,318,True
+1494,¿cuanto debo dejar de adelanto?,consultar_precios,385,True
+1495,"hablame con una persona, es un tema delicado",derivar_revision,268,True
+1496,fliz día,saludo_despedida,248,True
+1497,¿llevo mi DNI para panificación familiar?,preparacion_consulta,157,True
+1498,neecsito pagar el adelanto de mi cita de papanicolaou,pagar_cita,315,True
+1499,cuál es el horario del consultorio,consultar_horarios,94,True
+1500,cómo se dice hola en inglés,fuera_de_alcance,289,True
+1501,¿qué cosas atienedn aquí?,consultar_servicios,141,True
+1502,¿atienden en la tarde?,consultar_horarios,100,True
+1503,recomiédame una serie,fuera_de_alcance,311,True
+1504,"agradecido, saludos",saludo_despedida,249,True
+1505,anular reserva de papanicolaou,cancelar_cita,68,True
+1506,quiero una cita con la osbtetra,reservar_cita,11,True
+1507,¿ya pgué mi cita?,consultar_pagos,352,True
+1508,cuál es mi próxima atención,consultar_mis_citas,180,True
+1509,¿qué tios de consulta puedo reservar?,consultar_servicios,126,True
+1510,¿cuanto dura una consulta?,pregunta_frecuente,195,True
+1511,¿está pagada mi cita mañana?,consultar_pagos,367,True
+1512,¿tengo que llevar mi crné de controles?,preparacion_consulta,152,True
+1513,me ayudas a sacar una cita?,reservar_cita,20,True
+1514,¿que horarios tienen la proxima semana?,consultar_horarios,105,True
+1515,reprograma mi cita el 10/12 al mediodía,reprogramar_cita,43,True
+1516,queiro reservar una cita,reservar_cita,1,True
+1517,¿también hacen mi control del embarazo?,consultar_servicios,130,True
+1518,cómo se trata la anemia,derivar_revision,277,True
+1519,¿que horas hay libres para control prenatal?,consultar_horarios,98,True
+1520,¿tienen servicio de consulta ginecológica?,consultar_servicios,125,True
+1521,necesito anular mi cita de el matres,cancelar_cita,62,True
+1522,me conseguirías hora para papanicolaou?,reservar_cita,24,True
+1523,quiero hacer una reserva de mi control del embarazo,reservar_cita,21,True
+1524,quiero que me cambien la cita a el miércoles,reprogramar_cita,59,True
+1525,"no voy a poder asistir el lunes, cancélala",cancelar_cita,65,True
+1526,"mi ecogrfaía salió con un detalle, ¿es grave?",derivar_revision,254,True
+1527,¿llevo mi DNI para mi control del embarazo?,preparacion_consulta,157,True
+1528,¿cuál es mi pórxima atención?,consultar_mis_citas,180,True
+1529,explícame qué es la inflación,fuera_de_alcance,296,True
+1530,requisitos para mi cita de consulta ginecológica,preparacion_consulta,153,True
+1531,¿cuál es la política de reembolso?,consultar_precios,383,True
+1532,¿cuanto tiempo demora la atencion?,pregunta_frecuente,202,True
+1533,¿hay un númreo de contacto?,pregunta_frecuente,218,True
+1534,me pueden interpretar mis resulados de laboratorio,derivar_revision,259,True
+1535,resevra un vuelo a Cusco,fuera_de_alcance,298,True
+1536,confirmaron mi pago de papanicolaou,consultar_pagos,351,True
+1537,cuéntame un ciste,fuera_de_alcance,281,True
+1538,quiero consejos de inevrsión,fuera_de_alcance,309,True
+1539,cómo instalo WhatsApp,fuera_de_alcance,301,True
+1540,¿cuál es el mjor equipo de fútbol?,fuera_de_alcance,304,True
+1541,reprograma mi cita el 10/12 después de las 3,reprogramar_cita,43,True
+1542,solciito cambio de horario para mi cita,reprogramar_cita,58,True
+1543,pagar el rseto de mi consulta,pagar_cita,331,True
+1544,cuánto cobran la consulta,consultar_precios,401,True
+1545,¿cuándo atinde la obstetra?,consultar_horarios,114,True
+1546,ver mis pagos realzados,consultar_pagos,353,True
+1547,¿es normal lo que me slió en mis exámenes?,derivar_revision,263,True
+1548,¿puedo ir acompañada a mi cita?,pregunta_frecuente,198,True
+1549,con cuánto tiempo llego a la consulta,preparacion_consulta,165,True
+1550,¿dónde etán ubicados?,pregunta_frecuente,210,True
+1551,¿hay un númro de contacto?,pregunta_frecuente,218,True
+1552,quiero una cita con la obsterta,reservar_cita,11,True
+1553,cuánto dura una consulta,pregunta_frecuente,195,True
+1554,¿si cancelo me devuelen mi dinero?,consultar_precios,391,True
+1555,es confidencial lo que consulto aquí,pregunta_frecuente,207,True
+1556,¿qué horarios tienen la próxima semana?,consultar_horarios,105,True
+1557,¿cuántas pastillas anticonceptvas debo tomar?,derivar_revision,260,True
+1558,agéndame una cita de control prenatal,reservar_cita,7,True
+1559,rserva un pasaje de bus,fuera_de_alcance,312,True
+1560,¿ya me confrmaron la cita?,consultar_mis_citas,177,True
+1561,¿cómo cambio la contrasña de mi correo?,fuera_de_alcance,293,True
+1562,que me expliquen mis análisis de ornia,derivar_revision,273,True
+1563,¿mi cita de control prenatal está confirmada?,consultar_mis_citas,171,True
+1564,quiero agendar mi control el lnues,reservar_cita,15,True
+1565,¿qué métodos de pago aceptan?,consultar_precios,375,True
+1566,catálgoo de servicios,consultar_servicios,136,True
+1567,por favor elimnia mi cita,cancelar_cita,66,True
+1568,que me expliquen mis análisis de orina,derivar_revision,273,True
+1569,¿qué ofrecen para papanicolaou?,consultar_servicios,139,True
+1570,¿con cuánto tiepo llego a la consulta?,preparacion_consulta,165,True
+1571,dónde queda el consultorio,pregunta_frecuente,193,True
+1572,quiero anular mi cita de ecografía,cancelar_cita,78,True
+1573,dime los días y hoars de atención,consultar_horarios,104,True
+1574,me gustaría sacar una cita el 15 de diciembre,reservar_cita,3,True
+1575,¿tengo que ir en ayunas para consulta ginecológica?,preparacion_consulta,144,True
+1576,¿que pasa con mi informacion personal?,pregunta_frecuente,203,True
+1577,qiero pagarla ya,pagar_cita,326,True
+1578,quiero pasar mi cita de control prenatal para hoy por la tarde,reprogramar_cita,37,True
+1579,¿cuánto cuetsan las consultas?,consultar_precios,399,True
+1580,necesito mover la hora de mi control prenatal,reprogramar_cita,56,True
+1581,ver mi cita de control prenatal,consultar_mis_citas,183,True
+1582,hasta lugo,saludo_despedida,229,True
+1583,¿hay horaios disponibles el miércoles?,consultar_horarios,89,True
+1584,puedo reservar mi control del embarazo para la próxima semana?,reservar_cita,5,True
+1585,¿está confirmada mi reserva de el sábado?,consultar_mis_citas,184,True
+1586,disponibilidad para el sábado,consultar_horarios,97,True
+1587,me intersea saber qué servicios hay,consultar_servicios,131,True
+1588,qiero cancelar mi suscripción de música,fuera_de_alcance,303,True
+1589,me gustaría concertar una consulta pasado mañana,reservar_cita,28,True
+1590,¿qué clase de consultas hay?,consultar_servicios,137,True
+1591,¿qué debo traer a la consulta?,preparacion_consulta,160,True
+1592,reprograma mi cita el jueves después de las 3,reprogramar_cita,43,True
+1593,me gustaría anular mi rserva,cancelar_cita,74,True
+1594,qué día me toca,consultar_mis_citas,191,True
+1595,¿qué debo hacer ates de ir a mi cita?,preparacion_consulta,149,True
+1596,¿cuántos habitantes tiene perú?,fuera_de_alcance,308,True
+1597,"mi cita es muy temprano, ¿la puedo mover a las 4 pm?",reprogramar_cita,45,True
+1598,quiero programar una consulta el martes al mediodía,reservar_cita,19,True
+1599,quiero consejos de inversion,fuera_de_alcance,309,True
+1600,forams de pago,consultar_precios,386,True
+1601,¿tengo que lelvar mi carné de controles?,preparacion_consulta,152,True
+1602,¿qué tiops de atención tienen?,consultar_servicios,117,True
+1603,¿qué prestaciones brindan?,consultar_servicios,134,True
+1604,¿debo llevar mis eáxmenes anteriores?,preparacion_consulta,147,True
+1605,pgauemos la cita con yape,pagar_cita,327,True
+1606,me ayudas a scar una cita?,reservar_cita,20,True
+1607,quiero comprar un celuar,fuera_de_alcance,288,True
+1608,¿es seguro tomar ifusiones de hierbas en el embarazo?,derivar_revision,279,True
+1609,enséañme sus servicios,consultar_servicios,138,True
+1610,quireo consejos de inversión,fuera_de_alcance,309,True
+1611,voy a pagar ahora con yape,pagar_cita,334,True
+1612,quiero un turno hoy,reservar_cita,23,True
+1613,¿confirmaron mi pago de seguimiento del puerperio?,consultar_pagos,351,True
+1614,¿puedo entarr con mi pareja?,pregunta_frecuente,214,True
+1615,¿se pudee pagar con tarjeta?,consultar_precios,377,True
+1616,¿con cuánto timpo llego a la consulta?,preparacion_consulta,165,True
+1617,¿qué clima hará pasado mañana?,fuera_de_alcance,283,True
+1618,¿qué métdoos de pago aceptan?,consultar_precios,375,True
+1619,gracias por la información,saludo_despedida,240,True
+1620,¿qué tratamiento me recomiendas para el flujo?,derivar_revision,258,True
+1621,¿cuál es el mejor euqipo de fútbol?,fuera_de_alcance,304,True
+1622,quiero sber qué atenciones hay,consultar_servicios,120,True
+1623,mi pago de ayer se aprobó,consultar_pagos,357,True
+1624,¿qué atnciones brindan a las gestantes?,consultar_servicios,129,True
+1625,comprobante de mi cita el viernes,consultar_pagos,358,True
+1626,¿hay un número de contacto?,pregunta_frecuente,218,True
+1627,"mi cita es muy temprano, ¿la puedo mver por la tarde?",reprogramar_cita,45,True
+1628,necesito realizar el pago de mi consulta ginecologica,pagar_cita,332,True
+1629,pecios del consultorio,consultar_precios,398,True
+1630,¿qué tarjetas aceptan?,consultar_precios,400,True
+1631,necesito reprogramar mi papanicolaou,reprogramar_cita,51,True
+1632,¿qué reedio uso para el dolor de cabeza?,derivar_revision,274,True
+1633,quiero pagar online mi cita,pagar_cita,333,True
+1634,recomiéndame una seire,fuera_de_alcance,311,True
+1635,me inscribo en ecografía obstétrica,reservar_cita,32,True
+1636,¿confirmaron mi pago de ecogrfaía obstétrica?,consultar_pagos,351,True
+1637,¿qué atenciones brnidan a las gestantes?,consultar_servicios,129,True
+1638,pagar la cita que resevré,pagar_cita,342,True
+1639,cambia mi cita de planificación familiar para el jueves,reprogramar_cita,41,True
+1640,¿en qué prate de Carabayllo están?,pregunta_frecuente,204,True
+1641,¿si cancelo me deuelven mi dinero?,consultar_precios,391,True
+1642,¿qué vitaimnas debo tomar?,derivar_revision,265,True
+1643,ver mi cita de planificación familiar,consultar_mis_citas,183,True
+1644,¿que prestaciones brindan?,consultar_servicios,134,True
+1645,¿en qué parte de Carabayllo están?,pregunta_frecuente,204,True
+1646,qué días atiende la obstetra,consultar_horarios,88,True
+1647,¿qué atenciones brinan a las gestantes?,consultar_servicios,129,True
+1648,cambiar mi cita de mi control del embarazo,reprogramar_cita,49,True
+1649,"no pudo ir el jueves, anula mi cita",cancelar_cita,75,True
+1650,¿qué csas atienden aquí?,consultar_servicios,141,True
+1651,¿hay turnos pasado mañana?,consultar_horarios,112,True
+1652,catálogo de servicios,consultar_servicios,136,True
+1653,quireo pagar todo ahora,pagar_cita,321,True
+1654,quiero hablar directamnete con la obstetra,derivar_revision,256,True
+1655,"hola, buenas tades",saludo_despedida,238,True
+1656,paar la cita que reservé,pagar_cita,342,True
+1657,dónde puedo ver las noticias,fuera_de_alcance,297,True
+1658,¿como esta el trafico?,fuera_de_alcance,310,True
+1659,¿a qué hora cierarn el consultorio?,consultar_horarios,110,True
+1660,¿como llego al consultorio?,pregunta_frecuente,200,True
+1661,¿qué horarios tienen mañana?,consultar_horarios,105,True
+1662,¿cuántas citas tengo?,consultar_mis_citas,182,True
+1663,quiero que la obstetra me lalme por una duda de salud,derivar_revision,264,True
+1664,¿puedo paagr en efectivo?,consultar_precios,384,True
+1665,¿qué documntos necesito llevar?,preparacion_consulta,145,True
+1666,¿cuál es la meojr app para escuchar música?,fuera_de_alcance,306,True
+1667,¿qué atenciones tieenn disponibles?,consultar_servicios,140,True
+1668,¿cual es la direccion?,pregunta_frecuente,194,True
+1669,¿aceptan tarjeta de déibto o solo crédito?,consultar_precios,388,True
+1670,hazme el corbo con mi tarjeta,pagar_cita,330,True
+1671,dejar el adelanto con mi tajeta,pagar_cita,343,True
+1672,apúntame para control postparto la próxima semana,reservar_cita,16,True
+1673,¿ofrecen ecografía obstétrica aquí?,consultar_servicios,122,True
+1674,pagar mi cita con tareta de débito,pagar_cita,325,True
+1675,reviar el estado de mi solicitud,consultar_mis_citas,186,True
+1676,¿qué ofrecen para consulta ginecológica?,consultar_servicios,139,True
+1677,me pueden cambiar la cita de el 15 de diciembre a otro día?,reprogramar_cita,47,True
+1678,¿qué ofrecen para planificación familiar?,consultar_servicios,139,True
+1679,¿es confidencial lo que conuslto aquí?,pregunta_frecuente,207,True
+1680,quiero saber los hoarios de atención,consultar_horarios,91,True
+1681,¿cuándo atiende la obstetra?,consultar_horarios,114,True
+1682,necesito el rceibo de mi adelanto,consultar_pagos,350,True
+1683,¿cuánto debo djear de adelanto?,consultar_precios,385,True
+1684,me pueden iterpretar mis resultados de laboratorio,derivar_revision,259,True
+1685,catalogo de servicios,consultar_servicios,136,True
+1686,quiero ver mis cias,consultar_mis_citas,169,True
+1687,me gustaría pagar con mi tarjta,pagar_cita,338,True
+1688,¿qué traatmiento me recomiendas para el flujo?,derivar_revision,258,True
+1689,"buenas, necesito una cita pornto",reservar_cita,18,True
+1690,me gustaría concertar una consutla la próxima semana,reservar_cita,28,True
+1691,paguemos la cita con yape,pagar_cita,327,True
+1692,¿a cáunto está el dólar?,fuera_de_alcance,286,True
+1693,ya pagué mi cita,consultar_pagos,352,True
+1694,quiero cancelar mi suscripcion de musica,fuera_de_alcance,303,True
+1695,¿tengo una infección? me arde al oriar,derivar_revision,253,True
+1696,me gustaría sacar una cita el miércoles,reservar_cita,3,True
+1697,¿hasta que hora atienden?,consultar_horarios,95,True
+1698,preparcaión para control postparto,preparacion_consulta,159,True
+1699,quero hablar directamente con la obstetra,derivar_revision,256,True
+1700,quiero saber qué atnciones hay,consultar_servicios,120,True
+1701,"tnego un retraso, ¿estaré embarazada?",derivar_revision,255,True
+1702,necesito agendar una cita para ecografía,reservar_cita,2,True
+1703,¿puedo pgar el saldo de mi cita?,pagar_cita,320,True
+1704,cómo instalo WhtasApp,fuera_de_alcance,301,True
+1705,¿se puede pgar con tarjeta?,consultar_precios,377,True
+1706,¿que hora es en Tokio?,fuera_de_alcance,294,True
+1707,quiero saber el estado de mi resreva,consultar_mis_citas,181,True
+1708,¿a qué hora abren?,consultar_horarios,102,True
+1709,anula mi consulta el miércoles,cancelar_cita,82,True
+1710,"necesito atenderme en mi control del embarazo la próxima semana, quiero reservar",reservar_cita,12,True
+1711,"tngo un retraso, ¿estaré embarazada?",derivar_revision,255,True
+1712,solicito una cita para control postparto,reservar_cita,17,True
+1713,necesito que me recete algo para el dolor,derivar_revision,251,True
+1714,¿qué serviicos ofrecen?,consultar_servicios,116,True
+1715,"no me sirve la hora de mi cita, quiero cabmiarla",reprogramar_cita,42,True
+1716,¿confirmaron mi pago de ecografía?,consultar_pagos,351,True
+1717,¿tengo una infección? me arde al oinar,derivar_revision,253,True
+1718,¿ya me conirmaron la cita?,consultar_mis_citas,177,True
+1719,nos vemos lugo,saludo_despedida,243,True
+1720,lista de prceios por favor,consultar_precios,389,True
+1721,necesito agendar una cita para papanicolaou,reservar_cita,2,True
+1722,¿quién es el presidente del Perú?,fuera_de_alcance,300,True
+1723,también hacen mi control del embarazo,consultar_servicios,130,True
+1724,me gustaría concertar una consulta el 15 de diciembre,reservar_cita,28,True
+1725,quién ganó el partido de ayer,fuera_de_alcance,282,True
+1726,deseo pagar mi consulta el miércoles,pagar_cita,318,True
+1727,¿me piden algun documento?,preparacion_consulta,162,True
+1728,¿a cuánto está el dólar?,fuera_de_alcance,286,True
+1729,¿esto que siento es nomral en el embarazo?,derivar_revision,271,True
+1730,¿atienden planificación familiar?,consultar_servicios,119,True
+1731,gacias por la información,saludo_despedida,240,True
+1732,anular reserva de mi control del embarazo,cancelar_cita,68,True
+1733,cómo se llega a Carabayllo,pregunta_frecuente,217,True
+1734,cancélame el turno el lunes,cancelar_cita,79,True
+1735,deseo inscribirme en consulta ginecológica el martes,reservar_cita,25,True
+1736,¿a qué hora es mi cita el martes?,consultar_mis_citas,176,True
+1737,quiero pasar mi cita de ecografía obstétrica para el viernes después de las 3,reprogramar_cita,37,True
+1738,me interesa saber qué servicios hay,consultar_servicios,131,True
+1739,precos del consultorio,consultar_precios,398,True
+1740,pagar mi mi control del embarazo,pagar_cita,339,True
+1741,¿cuál es la políitca de reembolso?,consultar_precios,383,True
+1742,¿hay alguna preparación previa para ecografía obstétrica?,preparacion_consulta,154,True
+1743,que me epliquen mis análisis de orina,derivar_revision,273,True
+1744,ya no necesito la cita de ecorafía,cancelar_cita,73,True
+1745,me auydas a sacar una cita?,reservar_cita,20,True
+1746,reagéndame para pasado mañana,reprogramar_cita,55,True
+1747,información sorbe sus servicios,consultar_servicios,127,True
+1748,aúydame con mi tarea de matemáticas,fuera_de_alcance,284,True
+1749,ya no podré ir a mi cita el sábado,cancelar_cita,63,True
+1750,es seguro tomar infusiones de hierbas en el embarazo,derivar_revision,279,True
+1751,fleiz día,saludo_despedida,248,True
+1752,explícame qué es la inflción,fuera_de_alcance,296,True
+1753,recomiéndame una pelíucla,fuera_de_alcance,285,True
+1754,¿puedo enrar con mi pareja?,pregunta_frecuente,214,True
+1755,¿el consultroio atiende urgencias?,pregunta_frecuente,206,True
+1756,ya no necesito la cita de ecografía obsétrica,cancelar_cita,73,True
+1757,¿con cuáto tiempo llego a la consulta?,preparacion_consulta,165,True
+1758,necesito reprogramar mi ecografia,reprogramar_cita,51,True
+1759,cancela mi consulta ginecológica el viernes,cancelar_cita,76,True
+1760,te agrdezco,saludo_despedida,242,True
+1761,compobante de pago por favor,consultar_pagos,370,True
+1762,ayúdame con mi traea de matemáticas,fuera_de_alcance,284,True
+1763,¿tengo deuda con el consultorio?,consultar_pagos,361,True
+1764,"gracias, buen dia",saludo_despedida,236,True
+1765,¿hay turos el viernes?,consultar_horarios,112,True
+1766,¿puedo pgaar en efectivo?,consultar_precios,384,True
+1767,¿qué ofrecen para seguimiento del puerperio?,consultar_servicios,139,True
+1768,¿mi cita de control postparto está confirmada?,consultar_mis_citas,171,True
+1769,¿que clima hara esta semana?,fuera_de_alcance,283,True
+1770,¿que dias atiende la obstetra?,consultar_horarios,88,True
+1771,¿ya pgaué mi cita?,consultar_pagos,352,True
+1772,quiero programar una consulta pasado mañana en la mañana,reservar_cita,19,True
+1773,quiero mi comproante de pago,consultar_pagos,346,True
+1774,¿tengo que ir en ayunas para mi control del embarazo?,preparacion_consulta,144,True
+1775,reagéndame para el miércoles,reprogramar_cita,55,True
+1776,"hola, ¿todo bien?",saludo_despedida,241,True
+1777,¿puedo tomar paracetamol etsando embarazada?,derivar_revision,252,True
+1778,¿trabajan mañana?,consultar_horarios,108,True
+1779,quiero pgarla ya,pagar_cita,326,True
+1780,"no asistiré a mi mi control del embarazo, quítala",cancelar_cita,81,True
+1781,quiero sber el estado de mi reserva,consultar_mis_citas,181,True
+1782,podría adelantar mi cita el sábado?,reprogramar_cita,39,True
+1783,"mi cita el 10/12 no me conviene, quiero otra",reprogramar_cita,53,True
+1784,"necesito atenderme en papanicolaou el 15 de diciembre, quiero reservar",reservar_cita,12,True
+1785,quiero pagarla ya,pagar_cita,326,True
+1786,¿cuántas pastillas anticonceptiavs debo tomar?,derivar_revision,260,True
+1787,¿tienen preico especial para papanicolaou?,consultar_precios,396,True
+1788,solicito una cita para consulta ginecológica,reservar_cita,17,True
+1789,¿qué remdeio uso para el dolor de cabeza?,derivar_revision,274,True
+1790,¿esto que sento es normal en el embarazo?,derivar_revision,271,True
+1791,¿puedes escrbiir un poema?,fuera_de_alcance,290,True
+1792,¿cuánto dura una consulta?,pregunta_frecuente,195,True
+1793,lsita de precios por favor,consultar_precios,389,True
+1794,¿ya se regitsró mi pago?,consultar_pagos,345,True
+1795,tengo que llevar mis análisis,preparacion_consulta,163,True
+1796,disponibilidad para el 10/12,consultar_horarios,97,True
+1797,quiero saer el estado de mi reserva,consultar_mis_citas,181,True
+1798,recomiendame una serie,fuera_de_alcance,311,True
+1799,puedo mover mi cita al pasado mañana?,reprogramar_cita,35,True
+1800,¿me lelgó el pago que hice?,consultar_pagos,356,True
+1801,hazme el cobro con mi tarjeta,pagar_cita,330,True
+1802,enésñame mi próxima cita,consultar_mis_citas,189,True
+1803,¿ya se regsitró mi pago?,consultar_pagos,345,True
+1804,¿qué tipos de cnsulta puedo reservar?,consultar_servicios,126,True
+1805,¿cual es la capital de Francia?,fuera_de_alcance,280,True
+1806,quiero saebr el estado de mi reserva,consultar_mis_citas,181,True
+1807,quiero abnar mi consulta,pagar_cita,341,True
+1808,cuánto debo dejar de adelanto,consultar_precios,385,True
+1809,necesito cancelar la reserva de el 15 de diciembre,cancelar_cita,77,True
+1810,¿cuántos habitantes tiene Perú?,fuera_de_alcance,308,True
+1811,¿qué tarjteas aceptan?,consultar_precios,400,True
+1812,pasar mi control para pasado mañana,reprogramar_cita,50,True
+1813,necesito cambiar el día de mi control,reprogramar_cita,44,True
+1814,¿cuál es el mejor euipo de fútbol?,fuera_de_alcance,304,True
+1815,¿cuánto cuesta papanicolaou?,consultar_precios,395,True
+1816,adios,saludo_despedida,228,True
+1817,¿hay alguna preparación previa para planificación familiar?,preparacion_consulta,154,True
+1818,que me expliqeun mis análisis de orina,derivar_revision,273,True
+1819,¿cuánto tiempo dmora la atención?,pregunta_frecuente,202,True
+1820,"me dulee al tener relaciones, ¿qué será?",derivar_revision,269,True
+1821,qué tipos de consulta puedo reservar,consultar_servicios,126,True
+1822,¿qué horarios tienen el martes?,consultar_horarios,105,True
+1823,¿recibieron mi adelanto?,consultar_pagos,365,True
+1824,reprograma mi cita el lunes por la tarde,reprogramar_cita,43,True
+1825,quiero cancelar el saldo de mi consulta,pagar_cita,335,True
+1826,¿cuándo me toca ir al consultorio?,consultar_mis_citas,185,True
+1827,no me sirve la hora de mi cita quiero cambiarla,reprogramar_cita,42,True
+1828,ok gracias eso era todo,saludo_despedida,231,True
+1829,te agraezco,saludo_despedida,242,True
+1830,¿tienen precio especial para ecografía?,consultar_precios,396,True
+1831,necesito agendar una cita para seguimiento del puerperio,reservar_cita,2,True
+1832,¿qué haen en el consultorio?,consultar_servicios,124,True
+1833,necesito una cita nueva el miércoles,reservar_cita,22,True
+1834,nos veos luego,saludo_despedida,243,True
+1835,necesito cambiar mi cita para pasado mañana,reprogramar_cita,34,True
+1836,recomiénadme una serie,fuera_de_alcance,311,True
+1837,¿tienen cupo la próxima semana?,consultar_horarios,92,True
+1838,¿qué hcen en el consultorio?,consultar_servicios,124,True
+1839,mis comprboantes,consultar_pagos,362,True
+1840,quiro reprogramar mi cita,reprogramar_cita,33,True
+1841,¿qué tipos de atención tienen?,consultar_servicios,117,True
+1842,¿está pagda mi cita el miércoles?,consultar_pagos,367,True
+1843,"buenas, ncesito una cita pronto",reservar_cita,18,True
+1844,necesito una receta de áido fólico,derivar_revision,267,True
+1845,bueans tardes,saludo_despedida,222,True
+1846,"no me sirve la hora de mi cita, quiero cambiarla",reprogramar_cita,42,True
+1847,quiero cancelar mi turno de hoy,cancelar_cita,86,True
+1848,hzame el cobro con mi tarjeta,pagar_cita,330,True
+1849,quireo reservar una cita,reservar_cita,1,True
+1850,me gustaría anular mi resevra,cancelar_cita,74,True
+1851,"buenas, neceito una cita pronto",reservar_cita,18,True
+1852,quiero agendar mi control el martes,reservar_cita,15,True
+1853,no podré asistir a mi control el sábado,cancelar_cita,70,True
+1854,reséravme control postparto,reservar_cita,29,True
+1855,disponibilidad para el martes,consultar_horarios,97,True
+1856,queiro mi comprobante de pago,consultar_pagos,346,True
+1857,¿cuánto cuesta una consulta?,consultar_precios,372,True
+1858,ver mis pagos realizados,consultar_pagos,353,True
+1859,¿cómo lego al consultorio?,pregunta_frecuente,200,True
+1860,reprograma mi cita el martes en la mañana,reprogramar_cita,43,True
+1861,¿cuantos habitantes tiene Peru?,fuera_de_alcance,308,True
+1862,cuántas citas tengo,consultar_mis_citas,182,True
+1863,¿cuánto cobran por ecografía obstétrica?,consultar_precios,374,True
+1864,¿en qué pate de Carabayllo están?,pregunta_frecuente,204,True
+1865,quiero pedir una piza,fuera_de_alcance,292,True
+1866,comprobante de mi cita mañana,consultar_pagos,358,True
+1867,¿abren el viernes?,consultar_horarios,96,True
+1868,¿qué tipos de aetnción tienen?,consultar_servicios,117,True
+1869,deseo inscribirme en control prenatal mañana,reservar_cita,25,True
+1870,¿puedo llevar a mi parjea a la consulta?,pregunta_frecuente,205,True
+1871,cancela mi mi control del embarazo el 15 de diciembre,cancelar_cita,76,True
+1872,¿también hacen ecografía?,consultar_servicios,130,True
+1873,por favor elmina mi cita,cancelar_cita,66,True
+1874,saudos,saludo_despedida,234,True
+1875,¿cuál es la meor app para escuchar música?,fuera_de_alcance,306,True
+1876,quiero agendar mi control mañana,reservar_cita,15,True
+1877,dame de baja mi rserva,cancelar_cita,85,True
+1878,que me expliquen mis analisis de orina,derivar_revision,273,True
+1879,quiero rservar una cita,reservar_cita,1,True
+1880,deseo programar mi control prenatal,reservar_cita,10,True
+1881,necesito un diagnóstico de lo que tngo,derivar_revision,257,True
+1882,necesito anular mi cita de mañana,cancelar_cita,62,True
+1883,revisar el estado de mi solicitud,consultar_mis_citas,186,True
+1884,quiero resrvar una cita,reservar_cita,1,True
+1885,¿mi cita de ecografía obstétrica está confirmada?,consultar_mis_citas,171,True
+1886,información sobre sus serviicos,consultar_servicios,127,True
+1887,cnacelar cita,cancelar_cita,72,True
+1888,resérvame ecografía,reservar_cita,29,True
+1889,¿qué necesito anets de mi mi control del embarazo?,preparacion_consulta,146,True
+1890,cancelar cita,cancelar_cita,72,True
+1891,pido una cita para mi cnotrol,reservar_cita,31,True
+1892,¿qué hcaen en el consultorio?,consultar_servicios,124,True
+1893,reserva una mesa en un restaurante el martes,fuera_de_alcance,302,True
+1894,preparación para planificacón familiar,preparacion_consulta,159,True
+1895,¿hay turnos el miércoles?,consultar_horarios,112,True
+1896,¿cuánto llevo pagado de mi papanicolaou?,consultar_pagos,363,True
+1897,me llegó el pago que hice,consultar_pagos,356,True
+1898,¿como cambio la contraseña de mi correo?,fuera_de_alcance,293,True
+1899,¿cuál es el coto de la consulta?,consultar_precios,387,True
+1900,¿cuál es la mejor app para escuhar música?,fuera_de_alcance,306,True
+1901,¿qué sevricios ofrecen?,consultar_servicios,116,True
+1902,enséañme mi próxima cita,consultar_mis_citas,189,True
+1903,paagr adelanto,pagar_cita,336,True
+1904,¿cual es el mejor equipo de futbol?,fuera_de_alcance,304,True
+1905,¿puedo etnrar con mi pareja?,pregunta_frecuente,214,True
+1906,adóis,saludo_despedida,228,True
+1907,cuánto cuesta una consulta,consultar_precios,372,True
+1908,me gustaría camiar la fecha de mi cita,reprogramar_cita,36,True
+1909,¿qué días atiende la obstetra?,consultar_horarios,88,True
+1910,enséame a cocinar arroz,fuera_de_alcance,307,True
+1911,quiero pagar la reserva de el jeves,pagar_cita,337,True
+1912,¿cuánto es el adelanto?,consultar_precios,378,True
+1913,me pueden interpretar mis resultados de laboratorio,derivar_revision,259,True
+1914,recomiéndame una seie,fuera_de_alcance,311,True
+1915,cambia mi cita de planificación familiar para el viernes,reprogramar_cita,41,True
+1916,¿puedo levar a mi pareja a la consulta?,pregunta_frecuente,205,True
+1917,qué tratamiento me recomiendas para el flujo,derivar_revision,258,True
+1918,¿cuando me toca ir al consultorio?,consultar_mis_citas,185,True
+1919,¿cuál es mi próixma atención?,consultar_mis_citas,180,True
+1920,¿tienen cupo el lunes?,consultar_horarios,92,True
+1921,¿si es urgente me pudeen atender?,pregunta_frecuente,216,True
+1922,"no asistiré a mi papanicolaou, quítala",cancelar_cita,81,True
+1923,necesito mover la hora de mi seguimiento del puerperio,reprogramar_cita,56,True
+1924,buenas tares,saludo_despedida,222,True
+1925,quiero anular mi cita de papanicolaou,cancelar_cita,78,True
+1926,percios del consultorio,consultar_precios,398,True
+1927,¿tengo hora asgnada esta semana?,consultar_mis_citas,192,True
+1928,tienen precio especial para consulta ginecológica,consultar_precios,396,True
+1929,anula mi consulta hoy,cancelar_cita,82,True
+1930,puedo reservar seguimiento del puerperio para el lunes?,reservar_cita,5,True
+1931,¿cómo conatcto a la obstetra?,pregunta_frecuente,209,True
+1932,¿quien gano el partido de ayer?,fuera_de_alcance,282,True
+1933,reservame control prenatal,reservar_cita,29,True
+1934,reserva planificación familiar el 10/12 después de las 3,reservar_cita,14,True
+1935,¿qué debo trear a la consulta?,preparacion_consulta,160,True
+1936,reserva control postparto el viernes después de las 3,reservar_cita,14,True
+1937,exlícame qué es la inflación,fuera_de_alcance,296,True
+1938,me pueden separar una cita el miércoles por la tarde,reservar_cita,9,True
+1939,¿puedo ir acopañada a mi cita?,pregunta_frecuente,198,True
+1940,¿cuánto debo deajr de adelanto?,consultar_precios,385,True
+1941,quisiera una cita de cnsulta ginecológica el 10/12,reservar_cita,4,True
+1942,¿tengo alguna cita programada?,consultar_mis_citas,170,True
+1943,¿se paga con tarjeta?,consultar_precios,394,True
+1944,quiero programar una consulta pasado mañana a las 4 pm,reservar_cita,19,True
+1945,deseo cancelar la cita del mañana,cancelar_cita,71,True
+1946,¿a qué hora cireran el consultorio?,consultar_horarios,110,True
+1947,apúntame para ecografía obstétrica el lunes,reservar_cita,16,True
+1948,¿dónde esán ubicados?,pregunta_frecuente,210,True
+1949,quiero una cita con la obsettra,reservar_cita,11,True
+1950,estdao de mi cita,consultar_mis_citas,172,True
+1951,procdee con el pago de mi cita,pagar_cita,329,True
+1952,quiero pgaarla ya,pagar_cita,326,True
+1953,mis cmoprobantes,consultar_pagos,362,True
+1954,¿puedes ecribir un poema?,fuera_de_alcance,290,True
+1955,cancela mi cita de cntrol prenatal,cancelar_cita,64,True
+1956,gracias por la inforamción,saludo_despedida,240,True
+1957,¿cuánto debo?,consultar_pagos,354,True
+1958,¿cuál es la poltíica de reembolso?,consultar_precios,383,True
+1959,cómo instalo whatsapp,fuera_de_alcance,301,True
+1960,¿en qué horarios puedo ir?,consultar_horarios,99,True
+1961,hasta qué hora hay atención,consultar_horarios,109,True
+1962,hsitorial de mis pagos,consultar_pagos,348,True
+1963,¿tienen precio especial para ecografía obstétrica?,consultar_precios,396,True
+1964,quiero dejar un adleanto para asegurar mi cita,pagar_cita,319,True
+1965,¿cuantas pastillas anticonceptivas debo tomar?,derivar_revision,260,True
+1966,quiero modifiacr la hora de mi cita,reprogramar_cita,48,True
+1967,horrio de atención por favor,consultar_horarios,101,True
+1968,información sobre sus servicios,consultar_servicios,127,True
+1969,"hola, buenas trades",saludo_despedida,238,True
+1970,¿qué coas atienden aquí?,consultar_servicios,141,True
+1971,¿cómo me preparo para ecografía?,preparacion_consulta,142,True
+1972,¿que especialidades tienen?,consultar_servicios,121,True
+1973,¿está confirmada mi reserva de hoy?,consultar_mis_citas,184,True
+1974,queiro abonar el adelanto,pagar_cita,328,True
+1975,¿cuánto me falta paar de mi cita?,consultar_pagos,347,True
+1976,¿qué días atiedne la obstetra?,consultar_horarios,88,True
+1977,quiero modifciar la hora de mi cita,reprogramar_cita,48,True
+1978,necesito el recibo de mi aelanto,consultar_pagos,350,True
+1979,tengo alguna cita programada,consultar_mis_citas,170,True
+1980,deseo programar mi papanicolaou,reservar_cita,10,True
+1981,quisiera una cita de planificación familiar el miércoles,reservar_cita,4,True
+1982,necesito anular mi cita de la próxima semana,cancelar_cita,62,True
+1983,"me surgió un imprevisto, canela mi cita",cancelar_cita,69,True
+1984,disponibilidad para hoy,consultar_horarios,97,True
+1985,busco un espacio para control postparto el jueves,reservar_cita,8,True
+1986,"ya no iré hoy, cancela por favor",cancelar_cita,84,True
+1987,podría adelantar mi cita pasado mañana,reprogramar_cita,39,True
+1988,¿abren la proxima semana?,consultar_horarios,96,True
+1989,quiero mi comprobatne de pago,consultar_pagos,346,True
+1990,¿a qué hora es mi cita mañana?,consultar_mis_citas,176,True
+1991,¿cuál es mi slado pendiente?,consultar_pagos,349,True
+1992,anula mi consulta la próxima semana,cancelar_cita,82,True
+1993,necesito agendar una cita para planificación familiar,reservar_cita,2,True
+1994,¿a qué hora es mi cita el lunes?,consultar_mis_citas,176,True
+1995,¿trabajan el sábado?,consultar_horarios,108,True
+1996,¿tengo que ir en ayunas para papanicolaou?,preparacion_consulta,144,True
+1997,necesito cambiar el día de mi contol,reprogramar_cita,44,True
+1998,garcias,saludo_despedida,225,True
+1999,agéndame una cita de planificación familiar,reservar_cita,7,True
+2000,¿cuánto tegno que pagar por papanicolaou?,consultar_precios,390,True
+2001,reserva seguimiento del puerperio el jueves a las 10,reservar_cita,14,True
+2002,quiisera reagendar mi cita,reprogramar_cita,46,True
+2003,indicaciones anes de la consulta,preparacion_consulta,148,True
+2004,pido una cita para mi cotnrol,reservar_cita,31,True
+2005,me gustaría concertar una consulta el martes,reservar_cita,28,True
+2006,¿llevo mi DNI para control prenatal?,preparacion_consulta,157,True
+2007,quiero mi comprbante de pago,consultar_pagos,346,True
+2008,¿confirmaron mi pago de mi control del embarazo?,consultar_pagos,351,True
+2009,¿cuál es su hroario de atención?,consultar_horarios,107,True
+2010,¿necesito algo especial para ecografía?,preparacion_consulta,151,True
+2011,¿qué día cae navidad?,fuera_de_alcance,313,True
+2012,"háblame con una persona, es un tema deicado",derivar_revision,268,True
+2013,necesito un diagnóstico de lo que tego,derivar_revision,257,True
+2014,¿necesito algo especial para planificación familiar?,preparacion_consulta,151,True
+2015,dame una receta de lomo salatdo,fuera_de_alcance,287,True
+2016,cancealr cita,cancelar_cita,72,True
+2017,ver mis pagos realiazdos,consultar_pagos,353,True
+2018,"mi cita es muy temprano, ¿la puedo mover después de las 3?",reprogramar_cita,45,True
+2019,"me srugió un imprevisto, cancela mi cita",cancelar_cita,69,True
+2020,quiero apartar hora el 15 de diciembre a las 9:30,reservar_cita,30,True
+2021,dame de baja mi resrva,cancelar_cita,85,True
+2022,¿si es urgente me pueden atender?,pregunta_frecuente,216,True
+2023,¿ya se regisró mi pago?,consultar_pagos,345,True
+2024,¿cómo llgo al consultorio?,pregunta_frecuente,200,True
+2025,no pdoré asistir a mi control el sábado,cancelar_cita,70,True
+2026,deseo pagar mi consulta pasado mañana,pagar_cita,318,True
+2027,¿tienen prcio especial para control postparto?,consultar_precios,396,True
+2028,cancélame el turno el viernes,cancelar_cita,79,True
+2029,¿como contacto a la obstetra?,pregunta_frecuente,209,True
+2030,recomiéndame una sreie,fuera_de_alcance,311,True
+2031,¿que vitaminas debo tomar?,derivar_revision,265,True
+2032,¿eres una perona o un robot?,pregunta_frecuente,199,True
+2033,indicacoines antes de la consulta,preparacion_consulta,148,True
+2034,quiero abonar el adelatno,pagar_cita,328,True
+2035,busco un espacio para control prenatal el lunes,reservar_cita,8,True
+2036,revisar mis pagos pndientes,consultar_pagos,366,True
+2037,¿hay horarios disponibles el miércoles?,consultar_horarios,89,True
+2038,"necesito atenderme en control prenatal el 10/12, quiero reservar",reservar_cita,12,True
+2039,¿qué días atinede la obstetra?,consultar_horarios,88,True
+2040,¿cuánto cuesta control prenatal?,consultar_precios,395,True
+2041,quiero consultar un prbolema de salud con la obstetra,derivar_revision,276,True
+2042,comprobante de mi cita el miercoles,consultar_pagos,358,True
+2043,me gsutaría cambiar la fecha de mi cita,reprogramar_cita,36,True
+2044,¿tengo una infección? me arde al orinar,derivar_revision,253,True
+2045,¿quién es el presdiente del Perú?,fuera_de_alcance,300,True
+2046,me pueden cambiar la cita de el viernes a otro día?,reprogramar_cita,47,True
+2047,qué hacen en el consultorio,consultar_servicios,124,True
+2048,¿si es uregnte me pueden atender?,pregunta_frecuente,216,True
+2049,¿quién ganó el patrido de ayer?,fuera_de_alcance,282,True
+2050,qiero pedir una pizza,fuera_de_alcance,292,True
+2051,hay espacio pasado mañana,consultar_horarios,103,True
+2052,cuánto me falta pagar de mi cita,consultar_pagos,347,True
+2053,"hola, quiero pedir cita para esta semana a las 4 pm",reservar_cita,6,True
+2054,anótame en mi control del embarazo,reservar_cita,26,True
+2055,¿el consultorio aitende urgencias?,pregunta_frecuente,206,True
+2056,me pueden separar una cita el 10/12 a las 9:30,reservar_cita,9,True
+2057,¿qué remedio uso para el dolor de cabeza?,derivar_revision,274,True
+2058,necesito pagar el adelanto de mi cita de ecografía obstétrica,pagar_cita,315,True
+2059,"buenas, nceesito una cita pronto",reservar_cita,18,True
+2060,¿trabajan el jueves?,consultar_horarios,108,True
+2061,¿hay espacio el 10/12?,consultar_horarios,103,True
+2062,deseo cancelar la cita del el miércoles,cancelar_cita,71,True
+2063,¿qué cosas atienden aquí?,consultar_servicios,141,True
+2064,quiero cancelar mi ssucripción de música,fuera_de_alcance,303,True
+2065,necesito una cita nueva el jueves,reservar_cita,22,True
+2066,me inscribo en control prenatal,reservar_cita,32,True
+2067,ver mi cita de ecografía obstétrica,consultar_mis_citas,183,True
+2068,expícame qué es la inflación,fuera_de_alcance,296,True
+2069,quiero que me cambien la cita a pasado mañana,reprogramar_cita,59,True
+2070,¿tengo algo pedniente en la agenda?,consultar_mis_citas,187,True
+2071,ver mi cita de consulta ginecológica,consultar_mis_citas,183,True
+2072,lista de precios por faor,consultar_precios,389,True
+2073,ya no me qeuda bien la fecha de mi cita,reprogramar_cita,57,True
+2074,cancela mi control postparto el jueves,cancelar_cita,76,True
+2075,paagr con tarjeta de crédito,pagar_cita,317,True
+2076,qiero ver mis pagos,consultar_pagos,364,True
+2077,qué dosis de hierro me corresponde,derivar_revision,270,True
+2078,¿hay espacio mañana?,consultar_horarios,103,True
+2079,necesito reprogramar mi ecografía obstétrica,reprogramar_cita,51,True
+2080,quiero apartar hora el martes por la tarde,reservar_cita,30,True
+2081,quiero mi comprobnate de pago,consultar_pagos,346,True
+2082,¿puedes escirbir un poema?,fuera_de_alcance,290,True
+2083,puedo mover mi cita al el martes?,reprogramar_cita,35,True
+2084,dime los dias y horas de atencion,consultar_horarios,104,True
+2085,solicito cambio de horario para mi cita,reprogramar_cita,58,True
+2086,¿hay horarios disponibles el lunes?,consultar_horarios,89,True
+2087,me inscribo en mi control del embarazo,reservar_cita,32,True
+2088,buneas tardes,saludo_despedida,222,True
+2089,¿cuál es el mejor equpo de fútbol?,fuera_de_alcance,304,True
+2090,¿cuánto me falta paagr de mi cita?,consultar_pagos,347,True
+2091,¿puedo paar ahora mi cita?,pagar_cita,340,True
+2092,quiero ver mis pgos,consultar_pagos,364,True
+2093,quiero que me cambien la cita a el martes,reprogramar_cita,59,True
+2094,el consultorio atiende urgencias,pregunta_frecuente,206,True
+2095,¿abren pasado mañana?,consultar_horarios,96,True
+2096,¿cuánto cobran la consulta?,consultar_precios,401,True
+2097,quiro mi comprobante de pago,consultar_pagos,346,True
+2098,¿quién es el prsidente del Perú?,fuera_de_alcance,300,True
+2099,¿mi bebe esta bien segun la ecografia?,derivar_revision,278,True
+2100,¿qué debo trer a la consulta?,preparacion_consulta,160,True
+2101,quiero una cita con la obtetra,reservar_cita,11,True
+2102,quiero pgar todo ahora,pagar_cita,321,True
+2103,¿puedo llevar a mi pareja a la consulta?,pregunta_frecuente,205,True
+2104,quiero consultar un problema de salud con la obsetra,derivar_revision,276,True
+2105,te agardezco,saludo_despedida,242,True
+2106,cómo cambio la contraseña de mi correo,fuera_de_alcance,293,True
+2107,ya no podré ir a mi cita pasado mañana,cancelar_cita,63,True
+2108,anular reserva de consulta ginecológica,cancelar_cita,68,True
+2109,"mi cita pasado mañana no me conviene, quiero otra",reprogramar_cita,53,True
+2110,necesito reprogramar mi seguimiento del puerperio,reprogramar_cita,51,True
+2111,pago completo de mi cita de ecografía obstétrica,pagar_cita,322,True
+2112,"muchas gracias, hsta pronto",saludo_despedida,235,True
+2113,¿cuál es la plítica de reembolso?,consultar_precios,383,True
+2114,¿tienen cupo esta semana?,consultar_horarios,92,True
+2115,¿tengo aluna cita programada?,consultar_mis_citas,170,True
+2116,busco un espacio para planificación familiar hoy,reservar_cita,8,True
+2117,¿hacen cntrol prenatal?,consultar_servicios,118,True
+2118,revisar mis pagos penidentes,consultar_pagos,366,True
+2119,muéstrame mis reervas,consultar_mis_citas,173,True
+2120,resérvame seguimiento del puerperio,reservar_cita,29,True
+2121,cambiar mi cita de consulta ginecológica,reprogramar_cita,49,True
+2122,necesito una receta de acido folico,derivar_revision,267,True
+2123,quiero pagar la reserva de el lunes,pagar_cita,337,True
+2124,¿puedo paar en efectivo?,consultar_precios,384,True
+2125,mis pgaos,consultar_pagos,344,True
+2126,precio de papanicolaou,consultar_precios,373,True
+2127,necesito agendar una cita para mi control del embarazo,reservar_cita,2,True
+2128,¿qué clima hará esta semana?,fuera_de_alcance,283,True
+2129,"me duele al tener relaciones, ¿qué será?",derivar_revision,269,True
+2130,¿cuál es el horrio del consultorio?,consultar_horarios,94,True
+2131,quiero reprorgamar mi cita,reprogramar_cita,33,True
+2132,"listo, gacias",saludo_despedida,230,True
+2133,necesito reprogramar mi mi control del embarazo,reprogramar_cita,51,True
+2134,bueans noches,saludo_despedida,223,True
+2135,información sbre sus servicios,consultar_servicios,127,True
+2136,necesito un taxi a las 10,fuera_de_alcance,299,True
+2137,deseo pagar mi consulta el sábado,pagar_cita,318,True
+2138,¿cuándo es mi próima cita?,consultar_mis_citas,168,True
+2139,ayúdame con mi tarea de maemáticas,fuera_de_alcance,284,True
+2140,¿en qué horarios pedo ir?,consultar_horarios,99,True
+2141,"hola, quiero pedir cita para el sábado a las 10",reservar_cita,6,True
+2142,quiero saber qué atenciones hay,consultar_servicios,120,True
+2143,deseo cancelar la cita del el lunes,cancelar_cita,71,True
+2144,quiero paagr online mi cita,pagar_cita,333,True
+2145,enseñame mi proxima cita,consultar_mis_citas,189,True
+2146,¿llevo mi DNI para consulta ginecológica?,preparacion_consulta,157,True
+2147,¿cómo me preparo para seguimiento del puerperio?,preparacion_consulta,142,True
+2148,cambiar mi cita de control postparto,reprogramar_cita,49,True
+2149,¿qué días atiede la obstetra?,consultar_horarios,88,True
+2150,me peden cambiar la cita de el 10/12 a otro día?,reprogramar_cita,47,True
+2151,¿qué prestciones brindan?,consultar_servicios,134,True
+2152,¿tengo algo pendeinte en la agenda?,consultar_mis_citas,187,True
+2153,¿qué debo llevar a mi cita?,preparacion_consulta,143,True
+2154,necesito anular mi cita de el miércoles,cancelar_cita,62,True
+2155,¿donde queda el consultorio?,pregunta_frecuente,193,True
+2156,¿cuánto me falta pgaar de mi cita?,consultar_pagos,347,True
+2157,¿cómo se lelga a Carabayllo?,pregunta_frecuente,217,True
+2158,muéstrame mis reservas,consultar_mis_citas,173,True
+2159,¿cuál es la mejor app para esucchar música?,fuera_de_alcance,306,True
+2160,¿hay un núero de contacto?,pregunta_frecuente,218,True
+2161,dejar el aelanto con mi tarjeta,pagar_cita,343,True
+2162,esatdo de mi cita,consultar_mis_citas,172,True
+2163,"agradecido, saldos",saludo_despedida,249,True
+2164,esado de mi cita,consultar_mis_citas,172,True
+2165,¿cuánto me qeuda por pagar?,consultar_pagos,371,True
+2166,quiero una cita con la obstetra,reservar_cita,11,True
+2167,¿hay que venir en ayunas para seguimiento del puerperio?,preparacion_consulta,161,True
+2168,¿qué días trabajan?,consultar_horarios,111,True
+2169,¿qué dsois de hierro me corresponde?,derivar_revision,270,True
+2170,hstorial de mis pagos,consultar_pagos,348,True
+2171,¿cuántos habiatntes tiene Perú?,fuera_de_alcance,308,True
+2172,solicito una cita para seguimiento del puerperio,reservar_cita,17,True
+2173,¿llevo mi dni para planificación familiar?,preparacion_consulta,157,True
+2174,¿en qué consiste el servicio de seguimiento del puerperio?,consultar_servicios,128,True
+2175,¿en qué consitse el servicio de mi control del embarazo?,consultar_servicios,128,True
+2176,¿hay turnos esta semana?,consultar_horarios,112,True
+2177,¿es una máqunia quien responde?,pregunta_frecuente,215,True
+2178,¿qué papeels llevo?,preparacion_consulta,167,True
+2179,por favor eliina mi cita,cancelar_cita,66,True
+2180,¿es obligaorio pagar un adelanto?,consultar_precios,397,True
+2181,queiro pedir una pizza,fuera_de_alcance,292,True
+2182,recomiéndame una pelícla,fuera_de_alcance,285,True
+2183,¿que dia me toca?,consultar_mis_citas,191,True
+2184,lista de servicios por fvor,consultar_servicios,123,True
+2185,cuándo atiende la obstetra,consultar_horarios,114,True
+2186,¿si cancelo me devuelven mi dinero?,consultar_precios,391,True
+2187,excelente día,saludo_despedida,247,True
+2188,envíame la boelta de mi pago,consultar_pagos,355,True
+2189,pagar mi ecorafía,pagar_cita,339,True
+2190,quiero pagar onlnie mi cita,pagar_cita,333,True
+2191,quiero cancelar mi turno de el sábado,cancelar_cita,86,True
+2192,necesito una cita nueva hoy,reservar_cita,22,True
+2193,puedo reservar seguimiento del puerperio para el martes?,reservar_cita,5,True
+2194,¿cuál es la poíltica de reembolso?,consultar_precios,383,True
+2195,¿abren el 10/12?,consultar_horarios,96,True
+2196,"necesito atenderme en control prenatal el sábado, quiero reservar",reservar_cita,12,True
+2197,¿qué debo tener a la mano antes de control postparto?,preparacion_consulta,166,True
+2198,pagar la cita que resevé,pagar_cita,342,True
+2199,necesito una rectea de ácido fólico,derivar_revision,267,True
+2200,¿qué debo preparar para mi consulta ginecológica el jueves?,preparacion_consulta,158,True
+2201,¿cuántas ctas tengo?,consultar_mis_citas,182,True
+2202,me gustaría concertar una consulta el viernes,reservar_cita,28,True
+2203,anular reserva de control prenatal,cancelar_cita,68,True
+2204,muy aable,saludo_despedida,245,True
+2205,por favor elimina mi cita,cancelar_cita,66,True
+2206,procede con el pago de mi cita,pagar_cita,329,True
+2207,esto que siento es normal en el embarazo,derivar_revision,271,True
+2208,¿tengo hora asignada el lunes?,consultar_mis_citas,192,True
+2209,es privada mi información,pregunta_frecuente,213,True
+2210,¿tengo dueda con el consultorio?,consultar_pagos,361,True
+2211,cuál es el mejor equipo de fútbol,fuera_de_alcance,304,True
+2212,¿si es urgente me pueen atender?,pregunta_frecuente,216,True
+2213,qué papeles llevo,preparacion_consulta,167,True
+2214,¿puedo ir acompñaada a mi cita?,pregunta_frecuente,198,True
+2215,voy a pgar ahora con yape,pagar_cita,334,True
+2216,ey hola,saludo_despedida,244,True
+2217,¿con cuánto tiempo llego a la consulta?,preparacion_consulta,165,True
+2218,¿si es urente me pueden atender?,pregunta_frecuente,216,True
+2219,me interesa saber que servicios hay,consultar_servicios,131,True
+2220,horario de atecnión por favor,consultar_horarios,101,True
+2221,quiero apartar hora el viernes en la mañana,reservar_cita,30,True
+2222,¿qué horas hay libres para ecografía?,consultar_horarios,98,True
+2223,¿qué tarjtas aceptan?,consultar_precios,400,True
+2224,preparación para ecografía obstétrica,preparacion_consulta,159,True
+2225,quiero aboar mi consulta,pagar_cita,341,True
+2226,qué debo tener a la mano antes de planificación familiar,preparacion_consulta,166,True
+2227,¿qué necesito antes de mi papanicolaou?,preparacion_consulta,146,True
+2228,quiero pagar con yape,pagar_cita,316,True
+2229,¿qué necsito antes de mi ecografía?,preparacion_consulta,146,True
+2230,qué debo traer a la consulta,preparacion_consulta,160,True
+2231,¿cómo cntacto a la obstetra?,pregunta_frecuente,209,True
+2232,quero abonar el adelanto,pagar_cita,328,True
+2233,ofrecen control prenatal aquí,consultar_servicios,122,True
+2234,quireo programar una consulta el 15 de diciembre a las 9:30,reservar_cita,19,True
+2235,¿cuánto cuesta control postparto?,consultar_precios,395,True
+2236,¿qué tipos de aención tienen?,consultar_servicios,117,True
+2237,¿abren esta semana?,consultar_horarios,96,True
+2238,¿cuánto sale consulta ginecológica?,consultar_precios,381,True
+2239,necesito cambiar mi cita para el 10/12,reprogramar_cita,34,True
+2240,deseo programar mi ecografía obstétrica,reservar_cita,10,True
+2241,quiero cambiar de fecha mi cita el 15 de diciembre,reprogramar_cita,52,True
+2242,me gustaría pagar con mi tarjeta,pagar_cita,338,True
+2243,paagr mi cita con tarjeta de débito,pagar_cita,325,True
+2244,¿cuanto cobran por control prenatal?,consultar_precios,374,True
+2245,quiero cambiar de fecha mi cita el lunes,reprogramar_cita,52,True
+2246,¿ya conifrmaron mi consulta?,consultar_mis_citas,188,True
+2247,¿cuánto tengo que pagar por papanicolaou?,consultar_precios,390,True
+2248,¿mi bebé está bien sgeún la ecografía?,derivar_revision,278,True
+2249,quiero anular mi cita de planificación familiar,cancelar_cita,78,True
+2250,¿cuántos habitantes teine Perú?,fuera_de_alcance,308,True
+2251,¿tengo cita hoy?,consultar_mis_citas,179,True
+2252,¿puedo usar este medicamnto en mi embarazo?,derivar_revision,266,True
+2253,quiero saber qué atneciones hay,consultar_servicios,120,True
+2254,¿cómo se llga a Carabayllo?,pregunta_frecuente,217,True
+2255,puedo reservar ecografía para esta semana?,reservar_cita,5,True
+2256,quiero cancelar el slado de mi consulta,pagar_cita,335,True
+2257,quiero paagr mi cita,pagar_cita,314,True
+2258,pagar mi seguimiento del puerperio,pagar_cita,339,True
+2259,¿realizan contorl prenatal?,consultar_servicios,135,True
+2260,buenas tardes,saludo_despedida,222,True
+2261,¿hay alguna preparación previa para consulta ginecológica?,preparacion_consulta,154,True
+2262,qiuero abonar el adelanto,pagar_cita,328,True
+2263,quiero consultar un problema de salud con la osbtetra,derivar_revision,276,True
+2264,¿hay horarios disponibles el 15 de diciembre?,consultar_horarios,89,True
+2265,disponibilidad para el viernes,consultar_horarios,97,True
+2266,quiero correr mi turno para el 10/12,reprogramar_cita,54,True
+2267,¿la cnsulta demora mucho?,pregunta_frecuente,212,True
+2268,"hola, buenas tadres",saludo_despedida,238,True
+2269,¿desde qué hora atienden?,consultar_horarios,113,True
+2270,"no asistiré a mi control postparto, qutala",cancelar_cita,81,True
+2271,quiero agendar mi control hoy,reservar_cita,15,True
+2272,reagéndame para hoy,reprogramar_cita,55,True
+2273,saluos,saludo_despedida,234,True
+2274,¿cuánto ceusta ecografía obstétrica?,consultar_precios,395,True
+2275,"necesito atenderme en seguimiento del puerperio pasado mañana, quiero reservar",reservar_cita,12,True
+2276,ayúdame a escribir un correo para mi jefe,fuera_de_alcance,305,True
+2277,horario de atención por faor,consultar_horarios,101,True
+2278,sludos,saludo_despedida,234,True
+2279,necesito agendar una cita para control postparto,reservar_cita,2,True
+2280,quiero pasar mi cita de ecografía para hoy al mediodía,reprogramar_cita,37,True
+2281,¿debo llevar mis exámenes anteriores?,preparacion_consulta,147,True
+2282,¿tengo que llevar mis analisis?,preparacion_consulta,163,True
+2283,¿cuánto tiempo deora la atención?,pregunta_frecuente,202,True
+2284,¿cuánto cobran por papanicolaou?,consultar_precios,374,True
+2285,cuánto cobran por seguimiento del puerperio,consultar_precios,374,True
+2286,cuánto he pagado hasta ahora,consultar_pagos,360,True
+2287,bueos días,saludo_despedida,221,True
+2288,quiero abonar mi conulta,pagar_cita,341,True
+2289,exceente día,saludo_despedida,247,True
+2290,¿qué tipos de atneción tienen?,consultar_servicios,117,True
+2291,voy a yapar mi consulta,pagar_cita,323,True
+2292,¿que hacen en el consultorio?,consultar_servicios,124,True
+2293,"no voy a poder asistir el miércoles, cancélala",cancelar_cita,65,True
+2294,¿qué antibiótico me sirve?,derivar_revision,261,True
+2295,necesito cambiar el dia de mi control,reprogramar_cita,44,True
+2296,anular reserva de planificación familiar,cancelar_cita,68,True
+2297,reisar el estado de mi solicitud,consultar_mis_citas,186,True
+2298,¿qué atencioes tienen disponibles?,consultar_servicios,140,True
+2299,¿que metodos de pago aceptan?,consultar_precios,375,True
+2300,¿que antibiotico me sirve?,derivar_revision,261,True
+2301,¿qué antibiótcio me sirve?,derivar_revision,261,True
+2302,quiero cancealr mi suscripción de música,fuera_de_alcance,303,True
+2303,me pueden cambiar la cita de el lunes a otro día?,reprogramar_cita,47,True
+2304,¿devuelven el adelnato si cancelo?,consultar_precios,382,True
+2305,quiero saber el estado de mi reserva,consultar_mis_citas,181,True
+2306,"muchas gracias, hsata pronto",saludo_despedida,235,True
+2307,ya no necesito la cita de ecografía,cancelar_cita,73,True
+2308,necesito realizar el pago de mi ecografía obstétrica,pagar_cita,332,True
+2309,¿cuándo es mi próxma cita?,consultar_mis_citas,168,True
+2310,envíame la bloeta de mi pago,consultar_pagos,355,True
+2311,¿cuales son sus servicios?,consultar_servicios,132,True
+2312,¿cuántas pastillas anticonceptivas debo tomar?,derivar_revision,260,True
+2313,quiero pagar mi cita,pagar_cita,314,True
+2314,¿qué ofrecen para mi control del embarazo?,consultar_servicios,139,True
+2315,¿como debo ir vestida a mi control?,preparacion_consulta,150,True
+2316,ver mis pagos raelizados,consultar_pagos,353,True
+2317,¿qué clase de cnosultas hay?,consultar_servicios,137,True
+2318,muy amalbe,saludo_despedida,245,True
+2319,me ayudas a saacr una cita?,reservar_cita,20,True
+2320,¿cuánto cuetsa una consulta?,consultar_precios,372,True
+2321,necesito cancelar la reserva de el sábado,cancelar_cita,77,True
+2322,¿el consultrio atiende urgencias?,pregunta_frecuente,206,True
+2323,¿cuál es el horario del consultorio?,consultar_horarios,94,True
+2324,¿qué debo tener a la mano antes de control prenatal?,preparacion_consulta,166,True
+2325,¿qué hacen en el consultorio?,consultar_servicios,124,True
+2326,cancela mi cita de control prenatal,cancelar_cita,64,True
+2327,me gutsaría anular mi reserva,cancelar_cita,74,True
+2328,¿llevo mi DNI para ecografía?,preparacion_consulta,157,True
+2329,¿hay alguna preparación previa para control postparto?,preparacion_consulta,154,True
+2330,anular reserva de planificacion familiar,cancelar_cita,68,True
+2331,sloicito la cancelación de mi cita,cancelar_cita,83,True
+2332,pgar la cita que reservé,pagar_cita,342,True
+2333,te agradzeco,saludo_despedida,242,True
+2334,¿que atenciones tienen disponibles?,consultar_servicios,140,True
+2335,¿quién ganó el partido de ayer?,fuera_de_alcance,282,True
+2336,¿qué debo preparar para mi papanicolaou el lunes?,preparacion_consulta,158,True
+2337,¿cuánto cobran por ecografía?,consultar_precios,374,True
+2338,quiero agendar mi control pasado mañana,reservar_cita,15,True
+2339,en qué horarios puedo ir,consultar_horarios,99,True
+2340,quiero saber si ya pagué,consultar_pagos,368,True
+2341,quero comprar un celular,fuera_de_alcance,288,True
+2342,¿qué debo hacer antes de ir a mi cita?,preparacion_consulta,149,True
+2343,¿qué vitminas debo tomar?,derivar_revision,265,True
+2344,¿cuándo atinede la obstetra?,consultar_horarios,114,True
+2345,apúntame para planificación familiar pasado mañana,reservar_cita,16,True
+2346,quiero cancelar mi turno de el 15 de diciembre,cancelar_cita,86,True
+2347,¿cuánto llevo pagado de mi mi control del embarazo?,consultar_pagos,363,True
+2348,¿me llgó el pago que hice?,consultar_pagos,356,True
+2349,¿cuanto cuesta la consulta?,consultar_precios,393,True
+2350,"ya no iré el miércoles, cancela por favor",cancelar_cita,84,True
+2351,cambiar mi cita de seguimiento del puerperio,reprogramar_cita,49,True
+2352,puedo mover mi cita al el lunes?,reprogramar_cita,35,True
+2353,"hola, quiero pedir cita para hoy después de las 3",reservar_cita,6,True
+2354,¿qué clase de cosnultas hay?,consultar_servicios,137,True
+2355,¿qué especialidades tienen?,consultar_servicios,121,True
+2356,¿qué horarios tienen el 15 de diciembre?,consultar_horarios,105,True
+2357,¿qué paeles llevo?,preparacion_consulta,167,True
+2358,¿con cuánta anticipación debo llegar?,preparacion_consulta,155,True
+2359,quiero reesrvar una cita,reservar_cita,1,True
+2360,gracais,saludo_despedida,225,True
+2361,me gustría pagar con mi tarjeta,pagar_cita,338,True
+2362,inicaciones antes de la consulta,preparacion_consulta,148,True
+2363,qué servicios ofrecen,consultar_servicios,116,True
+2364,quiero saber los hroarios de atención,consultar_horarios,91,True
+2365,¿puedo tomar paracetamol estado embarazada?,derivar_revision,252,True
+2366,mis pgos,consultar_pagos,344,True
+2367,¿ya se regstró mi pago?,consultar_pagos,345,True
+2368,pago completo de mi cita de control postparto,pagar_cita,322,True
+2369,¿qué debo preparar para mi seguimiento del puerperio esta semana?,preparacion_consulta,158,True
+2370,cancela mi seguimiento del puerperio hoy,cancelar_cita,76,True
+2371,agéndame una cita de seguimiento del puerperio,reservar_cita,7,True
+2372,¿hacen planificación familiar?,consultar_servicios,118,True
+2373,¿puedes escibir un poema?,fuera_de_alcance,290,True
+2374,necesito una receta de ácdio fólico,derivar_revision,267,True
+2375,¿cuándo aitende la obstetra?,consultar_horarios,114,True
+2376,requisitos para mi cita de ecgorafía,preparacion_consulta,153,True
+2377,¿qué debo tarer a la consulta?,preparacion_consulta,160,True
+2378,¿mi bebé está bien sgún la ecografía?,derivar_revision,278,True
+2379,¿qué pretsaciones brindan?,consultar_servicios,134,True
+2380,"mi cita mañana no me conviene, quiero otra",reprogramar_cita,53,True
+2381,quiero mi comprobnte de pago,consultar_pagos,346,True
+2382,me gustaría sacar una cita la próxima semana,reservar_cita,3,True
+2383,quiero saber los horarios de atenicón,consultar_horarios,91,True
+2384,puedo reservar control prenatal para pasado mañana?,reservar_cita,5,True
+2385,quiero saber los precios,consultar_precios,380,True
+2386,"me surgió un imprevisto, cancla mi cita",cancelar_cita,69,True
+2387,información sbore sus servicios,consultar_servicios,127,True
+2388,"me duele al tner relaciones, ¿qué será?",derivar_revision,269,True
+2389,quiero consutlar un problema de salud con la obstetra,derivar_revision,276,True
+2390,deseo cancelar la cita del esta semana,cancelar_cita,71,True
+2391,¿qué medicamento pedo tomar para las náuseas?,derivar_revision,250,True
+2392,¿cuánto cuesta la consulta?,consultar_precios,393,True
+2393,me inscribo en consulta gincológica,reservar_cita,32,True
+2394,¿hay cupos para ecografía el viernes?,consultar_horarios,106,True
+2395,mis datos están protegidos,pregunta_frecuente,197,True
+2396,me ayuads a sacar una cita?,reservar_cita,20,True
+2397,excelente dia,saludo_despedida,247,True
+2398,anula mi consulta el jueves,cancelar_cita,82,True
+2399,¿cuánto debo dear de adelanto?,consultar_precios,385,True
+2400,revisar el etado de mi solicitud,consultar_mis_citas,186,True
+2401,"no puedo ir el jueves, anula mi cita",cancelar_cita,75,True
+2402,¿qué trtaamiento me recomiendas para el flujo?,derivar_revision,258,True
+2403,¿puedo usar este medicamento en mi embarazo?,derivar_revision,266,True
+2404,reserva una mesa en un restaurante el viernes,fuera_de_alcance,302,True
+2405,solicito una cita para papanicolaou,reservar_cita,17,True
+2406,¿cuánto cuestan las consultas?,consultar_precios,399,True
+2407,¿qué hora es en Tokio?,fuera_de_alcance,294,True
+2408,¿realizan ecografía?,consultar_servicios,135,True
+2409,precios del consutlorio,consultar_precios,398,True
+2410,deseo inscribirme en control postparto el miércoles,reservar_cita,25,True
+2411,qué levo a la consulta,preparacion_consulta,156,True
+2412,¿qué clase de consltas hay?,consultar_servicios,137,True
+2413,¿hay citas libres el viernes a las 9:30?,consultar_horarios,93,True
+2414,borra mi reserva de control postparto,cancelar_cita,80,True
+2415,quiero un turno mañana,reservar_cita,23,True
+2416,podría adelantar mi cita el 10/12?,reprogramar_cita,39,True
+2417,¿cuánto me queda por pagar?,consultar_pagos,371,True
+2418,¿qué necesito antes de mi mi control del embarazo?,preparacion_consulta,146,True
+2419,se puede pagar con tarjeta,consultar_precios,377,True
+2420,¿cuánto debo djar de adelanto?,consultar_precios,385,True
+2421,¿debo llevar mis eámenes anteriores?,preparacion_consulta,147,True
+2422,voy a ypear mi consulta,pagar_cita,323,True
+2423,¿mi cita de papanicolaou está confirmada?,consultar_mis_citas,171,True
+2424,me gustaría sacar una cita esta semana,reservar_cita,3,True
+2425,¿cuánto cuesan las consultas?,consultar_precios,399,True
+2426,canclear cita,cancelar_cita,72,True
+2427,¿a qué hora atienden?,consultar_horarios,87,True
+2428,estado de mi pago,consultar_pagos,359,True
+2429,cuánto llevo pagado de mi papanicolaou,consultar_pagos,363,True
+2430,¿dónde está ubicdao el consultorio?,pregunta_frecuente,211,True
+2431,¿que atenciones ofrece el consultorio?,consultar_servicios,133,True
+2432,quiero abonar mi cnosulta,pagar_cita,341,True
+2433,¿trabajan esta semana?,consultar_horarios,108,True
+2434,resérvame mi control del embarazo,reservar_cita,29,True
+2435,¿cuál es el mejor equipo de fútbol?,fuera_de_alcance,304,True
+2436,es normal lo que me salió en mis exámenes,derivar_revision,263,True
+2437,¿es obligatorio paagr un adelanto?,consultar_precios,397,True
+2438,quero pagar online mi cita,pagar_cita,333,True
+2439,ayúame a escribir un correo para mi jefe,fuera_de_alcance,305,True
+2440,feiz día,saludo_despedida,248,True
+2441,tengo que ir en ayunas para ecografía,preparacion_consulta,144,True
+2442,necesito anular mi cita de esta semana,cancelar_cita,62,True
+2443,me interesa saber qué srvicios hay,consultar_servicios,131,True
+2444,precios del consulorio,consultar_precios,398,True
+2445,"ya no iré el 15 de diciembre, cancela por favor",cancelar_cita,84,True
+2446,¿cuánto me qeda por pagar?,consultar_pagos,371,True
+2447,¿qué ppaeles llevo?,preparacion_consulta,167,True
+2448,preparacion para ecografia obstetrica,preparacion_consulta,159,True
+2449,¿puedo ir acompañdaa a mi cita?,pregunta_frecuente,198,True
+2450,¿cuanto he pagado hasta ahora?,consultar_pagos,360,True
+2451,¿puedo entar con mi pareja?,pregunta_frecuente,214,True
+2452,¿si cancleo me devuelven mi dinero?,consultar_precios,391,True
+2453,¿tengo cita mañana?,consultar_mis_citas,179,True
+2454,¿puedo pgar en efectivo?,consultar_precios,384,True
+2455,adós,saludo_despedida,228,True
+2456,quiero hacer una reserva de control postparto,reservar_cita,21,True
+2457,¿qué medicamento pudeo tomar para las náuseas?,derivar_revision,250,True
+2458,¿cuáles son sus servicios?,consultar_servicios,132,True
+2459,¿cuánto tengo que pagar por mi control del embarazo?,consultar_precios,390,True
+2460,qué especialidades tienen,consultar_servicios,121,True
+2461,¿cuál es la cpaital de Francia?,fuera_de_alcance,280,True
+2462,tendré hongos,derivar_revision,275,True
+2463,pago completo de mi cita de ecografía,pagar_cita,322,True
+2464,cita para control prenatal por favor,reservar_cita,13,True
+2465,aceptan tarjeta de débito o solo crédito,consultar_precios,388,True
+2466,quero reprogramar mi cita,reprogramar_cita,33,True
+2467,reserva planificación familiar hoy por la tarde,reservar_cita,14,True
+2468,¿cuánto tiempo dmeora la atención?,pregunta_frecuente,202,True
+2469,¿cuánto tempo demora la atención?,pregunta_frecuente,202,True
+2470,"hola, buenas trdes",saludo_despedida,238,True
+2471,necesito cancelar la reserva de esta semana,cancelar_cita,77,True
+2472,anula mi consulta el 10/12,cancelar_cita,82,True
+2473,"agradecido, salduos",saludo_despedida,249,True
+2474,enséñame a cocinar aroz,fuera_de_alcance,307,True
+2475,pago completo de mi cita de seguimiento del puerperio,pagar_cita,322,True
+2476,"mi cita el jueves no me conviene, quiero otra",reprogramar_cita,53,True
+2477,¿qué debo preparar para mi ecografía obstétrica el miércoles?,preparacion_consulta,158,True
+2478,hazme el cobro con mi tajreta,pagar_cita,330,True
+2479,chao,saludo_despedida,246,True
+2480,cómo instlo WhatsApp,fuera_de_alcance,301,True
+2481,¿cuánto sale planificación familiar?,consultar_precios,381,True
+2482,quiero que me camben la cita a el lunes,reprogramar_cita,59,True
+2483,quiero pagar la reserva de el martes,pagar_cita,337,True
+2484,ver mi cita de ecografía,consultar_mis_citas,183,True
+2485,¿quién es el presidnte del Perú?,fuera_de_alcance,300,True
+2486,¿qué especialidaes tienen?,consultar_servicios,121,True
+2487,¿cuánto tengo que pgaar por seguimiento del puerperio?,consultar_precios,390,True
+2488,anlua mi consulta el lunes,cancelar_cita,82,True
+2489,necesito el recibo de mi adelanto,consultar_pagos,350,True
+2490,comprobante de pago por fvaor,consultar_pagos,370,True
+2491,¿qué anitbiótico me sirve?,derivar_revision,261,True
+2492,necesito cambiar mi cita para mañana,reprogramar_cita,34,True
+2493,"muchas gracias, hasta prnto",saludo_despedida,235,True
+2494,cuánto tiempo demora la atención,pregunta_frecuente,202,True
+2495,pago completo de mi cita de consulta ginecológica,pagar_cita,322,True
+2496,dame una rectea de lomo saltado,fuera_de_alcance,287,True
+2497,¿es nrmal lo que me salió en mis exámenes?,derivar_revision,263,True
+2498,"ya no iré el 10/12, canecla por favor",cancelar_cita,84,True
+2499,hisotrial de mis pagos,consultar_pagos,348,True
+2500,quiero sbaer los precios,consultar_precios,380,True
+2501,rcomiéndame una película,fuera_de_alcance,285,True
+2502,cacnela mi cita de control prenatal,cancelar_cita,64,True
+2503,me duele al tener relaciones qué será,derivar_revision,269,True
+2504,"tegno un retraso, ¿estaré embarazada?",derivar_revision,255,True
+2505,quiero programar una consulta la próxima semana por la tarde,reservar_cita,19,True
+2506,¿es una mqáuina quien responde?,pregunta_frecuente,215,True
+2507,¿cuál es tu color favorito?,fuera_de_alcance,291,True
+2508,enséame mi próxima cita,consultar_mis_citas,189,True
+2509,comprobante de mi cita el 10/12,consultar_pagos,358,True
+2510,¿cuánto cesta la consulta?,consultar_precios,393,True
+2511,¿a que hora atienden?,consultar_horarios,87,True
+2512,tengo una molestia y queiro saber qué es,derivar_revision,262,True
+2513,quiero saer si ya pagué,consultar_pagos,368,True
+2514,me conseguirías hora para control postparto?,reservar_cita,24,True
+2515,¿llevo mi DNI para seguimiento del puerperio?,preparacion_consulta,157,True
+2516,borra mi reserva de ecografía obstétrica,cancelar_cita,80,True
+2517,quiero pagar todo ahora,pagar_cita,321,True
+2518,¿quién ganó el paritdo de ayer?,fuera_de_alcance,282,True
+2519,anótame en seguimiento del puerperio,reservar_cita,26,True
+2520,¿puedo pagar aohra mi cita?,pagar_cita,340,True
+2521,necesto otra hora para mi cita,reprogramar_cita,38,True
+2522,dime los días y horas de ateción,consultar_horarios,104,True
+2523,"mi cita el 10/12 no me conviene, quireo otra",reprogramar_cita,53,True
+2524,apúntame para ecografía obstétrica el jueves,reservar_cita,16,True
+2525,anótame en control prenatal,reservar_cita,26,True
+2526,atienden de noche,consultar_horarios,115,True
+2527,pgar adelanto,pagar_cita,336,True
+2528,¿cuánto tiempo demora la atención?,pregunta_frecuente,202,True
+2529,"mi ecografía saió con un detalle, ¿es grave?",derivar_revision,254,True
+2530,agradecido saludos,saludo_despedida,249,True
+2531,¿qué medicamento puedo toamr para las náuseas?,derivar_revision,250,True
+2532,¿cuánto tengo que pagar por planificación familiar?,consultar_precios,390,True
+2533,¿qué debo preparar para mi planificación familiar el viernes?,preparacion_consulta,158,True
+2534,hola todo bien,saludo_despedida,241,True
+2535,eníame la boleta de mi pago,consultar_pagos,355,True
+2536,¿qué tratameinto me recomiendas para el flujo?,derivar_revision,258,True
+2537,¿hacen consulta ginecológica?,consultar_servicios,118,True
+2538,gacias,saludo_despedida,225,True
+2539,necesito realizar el pago de mi planificación familiar,pagar_cita,332,True
+2540,"ya no iré el lunes, canela por favor",cancelar_cita,84,True
+2541,qiero reservar una cita,reservar_cita,1,True
+2542,pagar con tarjeta de credito,pagar_cita,317,True
+2543,¿hay citas libres el virnes temprano?,consultar_horarios,93,True
+2544,"muchas gracias, hasta prnoto",saludo_despedida,235,True
+2545,revsiar mis citas,consultar_mis_citas,178,True
+2546,¿cual es la politica de reembolso?,consultar_precios,383,True
+2547,recibieron mi adelanto,consultar_pagos,365,True
+2548,¿es privda mi información?,pregunta_frecuente,213,True
+2549,¿esto que siento es normal en el embarazo?,derivar_revision,271,True
+2550,qué lelvo a la consulta,preparacion_consulta,156,True
+2551,¿aceptan trajeta de débito o solo crédito?,consultar_precios,388,True
+2552,"muchas gracias, hasta pronto",saludo_despedida,235,True
+2553,¿cómo cambio la contraseña de mi correo?,fuera_de_alcance,293,True
+2554,¿qué días aitende la obstetra?,consultar_horarios,88,True
+2555,quiero saber los horarios de atencion,consultar_horarios,91,True
+2556,muéstrame mis reesrvas,consultar_mis_citas,173,True
+2557,cambia mi cita de control prenatal para el martes,reprogramar_cita,41,True
+2558,dame de baja mi rseerva,cancelar_cita,85,True
+2559,¿el asistente puede diagnosticarme?,pregunta_frecuente,201,True
+2560,¿es cnofidencial lo que consulto aquí?,pregunta_frecuente,207,True
+2561,¿cuál es el hoarrio del consultorio?,consultar_horarios,94,True
+2562,¿ya me cnfirmaron la cita?,consultar_mis_citas,177,True
+2563,me pueden interpretar mis resultados de laboratrio,derivar_revision,259,True
+2564,qué prestaciones brindan,consultar_servicios,134,True
+2565,¿cuál es mi próxma atención?,consultar_mis_citas,180,True
+2566,cuál es la dirección,pregunta_frecuente,194,True
+2567,¿mis datos esátn protegidos?,pregunta_frecuente,197,True
+2568,quiero abonar el adelanto,pagar_cita,328,True
+2569,¿dónde están ubicados?,pregunta_frecuente,210,True
+2570,necesito un taxi al medidoía,fuera_de_alcance,299,True
+2571,¿es una maquina quien responde?,pregunta_frecuente,215,True
+2572,te aradezco,saludo_despedida,242,True
+2573,tengo algo pendiente en la agenda,consultar_mis_citas,187,True
+2574,¿si cacelo me devuelven mi dinero?,consultar_precios,391,True
+2575,¿cuánto cuesta contol postparto?,consultar_precios,395,True
+2576,"hola, buneas tardes",saludo_despedida,238,True
+2577,¿qué documentos necesto llevar?,preparacion_consulta,145,True
+2578,¿cuál es su hoario de atención?,consultar_horarios,107,True
+2579,muchas gracias por tu ayuda,saludo_despedida,226,True
+2580,¿puedo usar este medicamneto en mi embarazo?,derivar_revision,266,True
+2581,¿tengo una infección? me arde al orniar,derivar_revision,253,True
+2582,¿me piden aglún documento?,preparacion_consulta,162,True
+2583,quiero saebr los precios,consultar_precios,380,True
+2584,¿qué necesito antes de mi consulta ginecológica?,preparacion_consulta,146,True
+2585,deseo cancelar la cita del el sábado,cancelar_cita,71,True
+2586,muy aamble,saludo_despedida,245,True
+2587,¿cuál es el costo de la consulta?,consultar_precios,387,True
+2588,¿cuánto custa una consulta?,consultar_precios,372,True
+2589,¿qué tratamiento me recoimendas para el flujo?,derivar_revision,258,True
+2590,cuentame un chiste,fuera_de_alcance,281,True
+2591,cita para ecografía obstétrica por favor,reservar_cita,13,True
+2592,¿qué cosas atiednen aquí?,consultar_servicios,141,True
+2593,me gustaría anular mi reseva,cancelar_cita,74,True
+2594,¿atienden papanicolaou?,consultar_servicios,119,True
+2595,tienen estacionamiento,pregunta_frecuente,208,True
+2596,¿qué rmedio uso para el dolor de cabeza?,derivar_revision,274,True
+2597,¿qué debo levar a mi cita?,preparacion_consulta,143,True
+2598,necesito un cupo para seguimiento del puerperio pasado mañana,reservar_cita,27,True
+2599,quiero cambar de fecha mi cita el sábado,reprogramar_cita,52,True
+2600,quiero saber que atenciones hay,consultar_servicios,120,True
+2601,quiero cambiar de fecha mi cita el sábdo,reprogramar_cita,52,True
+2602,formas de pago,consultar_precios,386,True
+2603,cómo me preparo para ecografía,preparacion_consulta,142,True
+2604,¿tienen estacionamiento?,pregunta_frecuente,208,True
+2605,qué atenciones ofrece el consultorio,consultar_servicios,133,True
+2606,buneos días,saludo_despedida,221,True
+2607,¿cómo se trata la anemia?,derivar_revision,277,True
+2608,quiro pagar mi cita,pagar_cita,314,True
+2609,¿hasta qué hora hay atención?,consultar_horarios,109,True
+2610,necesito un diagnóstico de lo que tegno,derivar_revision,257,True
+2611,estdao de mi pago,consultar_pagos,359,True
+2612,por favor eliimna mi cita,cancelar_cita,66,True
+2613,¿qué horarios tenen pasado mañana?,consultar_horarios,105,True
+2614,qué me recomiendan tomar para el mareo,derivar_revision,272,True
+2615,anótame en control postparto,reservar_cita,26,True
+2616,quireo dejar un adelanto para asegurar mi cita,pagar_cita,319,True
+2617,ayúdame a escribir un croreo para mi jefe,fuera_de_alcance,305,True
+2618,voy a pagar aora con yape,pagar_cita,334,True
+2619,¿es normal lo que me salió en mis exámenes?,derivar_revision,263,True
+2620,pasar mi control para el viernes,reprogramar_cita,50,True
+2621,pagar la cita que reservé,pagar_cita,342,True
+2622,reagéndame para el viernes,reprogramar_cita,55,True
+2623,"agradecido, sludos",saludo_despedida,249,True
+2624,quiero cambiar de fecha mi cita mañana,reprogramar_cita,52,True
+2625,¿puedo entrar con mi pareja?,pregunta_frecuente,214,True
+2626,preparación para control postparto,preparacion_consulta,159,True
+2627,dónde están ubicados,pregunta_frecuente,210,True
+2628,reserva un vuelo a Cusco,fuera_de_alcance,298,True
+2629,qué debo preparar para mi control prenatal el jueves,preparacion_consulta,158,True
+2630,¿ya cnofirmaron mi consulta?,consultar_mis_citas,188,True
+2631,¿tienen tarifas?,consultar_precios,379,True
+2632,me pueden separar una cita mñana a las 9:30,reservar_cita,9,True
+2633,reserva una mesa en un restaurante pasado mañana,fuera_de_alcance,302,True
+2634,¿me piden algún documento?,preparacion_consulta,162,True
+2635,"no voy a poder asistir el martes, cancélala",cancelar_cita,65,True
+2636,pasar mi control para el sábado,reprogramar_cita,50,True
+2637,pagumeos la cita con yape,pagar_cita,327,True
+2638,¿hay espacio el lunes?,consultar_horarios,103,True
+2639,necesito realizar el pago de mi control postparto,pagar_cita,332,True
+2640,¿cual es su horario de atencion?,consultar_horarios,107,True
+2641,indicaciones antes de la consuta,preparacion_consulta,148,True
+2642,¿qué especialdades tienen?,consultar_servicios,121,True
+2643,necesito camibar el día de mi control,reprogramar_cita,44,True
+2644,dejar el adelanto con mi tarjeta,pagar_cita,343,True
+2645,¿qué atenicones tienen disponibles?,consultar_servicios,140,True
+2646,¿a qué hora es mi cita el sábado?,consultar_mis_citas,176,True
+2647,"mi turno choca con mi trabajo, quiero cambiarlo",reprogramar_cita,60,True
+2648,qué días trabajan,consultar_horarios,111,True
+2649,pgaar mi mi control del embarazo,pagar_cita,339,True
+2650,qué clase de consultas hay,consultar_servicios,137,True
+2651,¿puedes escrbir un poema?,fuera_de_alcance,290,True
+2652,anótame en planificación familiar,reservar_cita,26,True
+2653,quiero haer una reserva de mi control del embarazo,reservar_cita,21,True
+2654,buenas nches,saludo_despedida,223,True
+2655,comprobante de mi cita la próxima semana,consultar_pagos,358,True
+2656,hay citas libres mañana a las 4 pm,consultar_horarios,93,True
+2657,¿dónde esátn ubicados?,pregunta_frecuente,210,True
+2658,¿con cuanta anticipacion debo llegar?,preparacion_consulta,155,True
+2659,fomras de pago,consultar_precios,386,True
+2660,qué cosas atienden aquí,consultar_servicios,141,True
+2661,buenas ncohes,saludo_despedida,223,True
+2662,recomiendame una pelicula,fuera_de_alcance,285,True
+2663,hazme el cboro con mi tarjeta,pagar_cita,330,True
+2664,puedo reservar planificación familiar para el jueves?,reservar_cita,5,True
+2665,qué horarios tienen el lunes,consultar_horarios,105,True
+2666,¿qué métoods de pago aceptan?,consultar_precios,375,True
+2667,¿es confidencial lo que consluto aquí?,pregunta_frecuente,207,True
+2668,¿tengo hora asignada el 15 de diciembre?,consultar_mis_citas,192,True
+2669,¿que dia cae Navidad?,fuera_de_alcance,313,True
+2670,¿ya confiramron mi consulta?,consultar_mis_citas,188,True
+2671,frmas de pago,consultar_precios,386,True
+2672,necesito un taxi temprano,fuera_de_alcance,299,True
+2673,pido una cita para mi conrtol,reservar_cita,31,True
+2674,reserva una mesa en un restaurante el jueves,fuera_de_alcance,302,True
+2675,quiero mi comprobante de pago,consultar_pagos,346,True
+2676,cancélame el turno el 10/12,cancelar_cita,79,True
+2677,¿me legó el pago que hice?,consultar_pagos,356,True
+2678,¿tengo cita el 15 de diciembre?,consultar_mis_citas,179,True
+2679,qiero hacer el pago de mi reserva,pagar_cita,324,True
+2680,quiero cancelar mi suscripción de múisca,fuera_de_alcance,303,True
+2681,dame de baja mi reesrva,cancelar_cita,85,True
+2682,¿es una máquina quien responde?,pregunta_frecuente,215,True
+2683,qué citas tengo pendientes,consultar_mis_citas,174,True
+2684,¿cómo se tata la anemia?,derivar_revision,277,True
+2685,me gustaria anular mi reserva,cancelar_cita,74,True
+2686,deseo inscribirme en consulta ginecológica el miércoles,reservar_cita,25,True
+2687,quiro que la obstetra me llame por una duda de salud,derivar_revision,264,True
+2688,¿realizan control postparto?,consultar_servicios,135,True
+2689,¿quien es el presidente del Peru?,fuera_de_alcance,300,True
+2690,¿aceptan yape?,consultar_precios,376,True
+2691,qué debo hacer antes de ir a mi cita,preparacion_consulta,149,True
+2692,ya no podré ir a mi cita hoy,cancelar_cita,63,True
+2693,horario de atencion por favor,consultar_horarios,101,True
+2694,quiero pagar la reserva de mañnaa,pagar_cita,337,True
+2695,me gustaría sacar una cita el viernes,reservar_cita,3,True
+2696,"mi turno choca con mi trabajo, quiero cambialo",reprogramar_cita,60,True
+2697,¿me pdien algún documento?,preparacion_consulta,162,True
+2698,puedo pagar ahora mi cita,pagar_cita,340,True
+2699,me interesa saer qué servicios hay,consultar_servicios,131,True
+2700,¿qué ppeles llevo?,preparacion_consulta,167,True
+2701,¿me llegó el pago que hice?,consultar_pagos,356,True
+2702,¿la consulta dmora mucho?,pregunta_frecuente,212,True
+2703,cuál es mi saldo pendiente,consultar_pagos,349,True
+2704,dime los días y hras de atención,consultar_horarios,104,True
+2705,ecxelente día,saludo_despedida,247,True
+2706,solicito una cita para mi control del embarazo,reservar_cita,17,True
+2707,reserva un psaaje de bus,fuera_de_alcance,312,True
+2708,¿es confidencial lo que consulto aqui?,pregunta_frecuente,207,True
+2709,reprograma mi cita la próxima semana a las 10,reprogramar_cita,43,True
+2710,¿tengo aguna cita programada?,consultar_mis_citas,170,True
+2711,necesito anular mi cita de el 10/12,cancelar_cita,62,True
+2712,deseo pagar mi consulta el vienes,pagar_cita,318,True
+2713,"mucahs gracias, hasta pronto",saludo_despedida,235,True
+2714,¿necesito algo especial para mi control del embarazo?,preparacion_consulta,151,True
+2715,con cuánta anticipación debo llegar,preparacion_consulta,155,True
+2716,revisar mis ciats,consultar_mis_citas,178,True
+2717,¿atienden ecografía obstétrica?,consultar_servicios,119,True
